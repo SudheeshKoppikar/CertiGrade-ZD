@@ -1,0 +1,78 @@
+{
+  "reviewer": "finish_design_guide",
+  "artifact": "/workspace/scratch/bf2b8176d146/sync_revision/editorial/render_delivery/CertiGrade-ZD_Report.pdf",
+  "pdf_sha256": "e2c8aad20d78f8e3f50c342f13509edda71a2b2440974c794ae4c5aed7d422d8",
+  "document_pages": 292,
+  "assigned_page_range": [
+    226,
+    248
+  ],
+  "reviewed_pages": [
+    230,
+    232,
+    233,
+    234,
+    235,
+    237,
+    238,
+    242,
+    244,
+    245,
+    247,
+    248
+  ],
+  "page_count_reviewed": 12,
+  "method": "Opened every changed assigned page PNG with view_image detail original; unchanged page bodies are explicitly mapped to previously reviewed pages by delivery_page_comparison.json.",
+  "equivalent_page_mapping": {
+    "226": [
+      229
+    ],
+    "227": [
+      230
+    ],
+    "228": [
+      231
+    ],
+    "229": [
+      232
+    ],
+    "231": [
+      234
+    ],
+    "236": [
+      239
+    ],
+    "239": [
+      242
+    ],
+    "240": [
+      243
+    ],
+    "241": [
+      244
+    ],
+    "243": [
+      246
+    ],
+    "246": [
+      249
+    ]
+  },
+  "status": "pass",
+  "material_defects": [],
+  "resolved_defects": [
+    {
+      "prior_pdf_page": 235,
+      "final_pdf_page": 232,
+      "issue": "Mean bars previously rendered as acute accents.",
+      "result": "Visually verified horizontal bars on the original-view mean and all displayed triangular CNFN mean occurrences; inline bootstrap standard-deviation notation remains legible."
+    }
+  ],
+  "visual_findings": [
+    "No visible text, equation, table or caption clipping or overlap in the reviewed pages.",
+    "Piecewise braces, set braces, parenthetical groups, interval brackets and conformal ceiling delimiters are visible and appropriately paired.",
+    "Tables 85-94 in the assigned pages have readable headers, values and form blanks; continued routing table headers are present.",
+    "Landscape linguistic-set sheet is intact and fits its page."
+  ],
+  "edits_made": false
+}

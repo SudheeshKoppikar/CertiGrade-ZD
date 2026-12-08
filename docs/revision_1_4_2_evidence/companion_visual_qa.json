@@ -1,0 +1,925 @@
+{
+  "status": "PASS",
+  "inspected_pages": 21,
+  "additional_context_pages": [
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 25,
+      "verdict": "PASS"
+    }
+  ],
+  "findings": [
+    {
+      "id": "C1",
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "issue": "Inherited table header fills are blue-gray; parent is replacing with neutral gray and rerendering.",
+      "resolution": "Final headers changed to neutral gray by parent; direct final page 99 visually confirms gray."
+    },
+    {
+      "id": "L1",
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 99,
+      "issue": "Solitary final letter in intervention_summary identifier; parent notified.",
+      "resolution": "Final page 99 soft wraps after underscore, directly inspected and passed."
+    }
+  ],
+  "records": [
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 1,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "3f85bfe737c193a535e0402b28842e64919711f58eb01efbc54c4bbcd56e1b72",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 3,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "6f14bb8b74f378ba10645b9190cb02e73caddf10bd436ac9d6d67a878bac1493",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 5,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "9a86bd8fe5813b5626cac767e60e18314653b15c3dab6c93574c25dc95accd6a",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 14,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "3a32a8ac78f78d168d8d566c900075e8146b74f349018416e5218d8360b041ff",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 16,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "f32522ca40a9f9fea9b3a7e8f504ac33b8b68e5a314406a17bb239f1e9aa4eeb",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 26,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "a62972da15b56127603e7633a109e1b2355b8ccaf46ac140fc031b0e62c00065",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 28,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "95a842cd6e4fe2afdebf875b88f6b3e8c1d4c37bae85fa322b31565e884514b9",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 36,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "d907b768386801ceb4954abb37b8f3a1018c24d95eeae291692400579b267590",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 45,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "7a79efeebef151a31d857c773872c77d64dfa1cf0dc9e05188fa093dbb96dadb",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 49,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "ca7f6603ad465e38f677ec2e45a6137f85662598a453d1e9bb1e54dec194c9a5",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 97,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "116f86e8af43689cfb3a2d4bd7143527e0259bf0d9db595955f2d51ce0a63cf5",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 98,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "942981603d77d108913bfe5b9d153d11f4fc2e725407a46f4c0030909d6464e0",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 99,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "44244f9f9fb29fa79aea6dffe32a278544e357c6c55a782cb9ecdded349ee2b3",
+      "layout_verdict": "REFINE",
+      "notes": "Report key intervention_summary breaks with solitary final y; widen first column or use deliberate underscore break."
+    },
+    {
+      "document": "CertiGrade_ZD_GUI_Database_Design",
+      "page": 100,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "c93616d773d9344791a56120b1055e8a7ff0a5c12e22ab4726f91355a52276f8",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_Student_Implementation_v1_4",
+      "page": 1,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "5831250bfdf3a1d0f5a98ed293a8cf382b90c87417486a2a037dc3de8117fea3",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_Student_Implementation_v1_4",
+      "page": 14,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "c1fbfee0d658d7e52a3c17a436a144087b89425ef442cedd11e91c9325d257c3",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_Student_Implementation_v1_4",
+      "page": 17,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "bc51f8ee33e8312f09838080f8a651d817d79df367b38078703955c8527695c7",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_Student_Implementation_v1_4",
+      "page": 18,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "0fd4ecac6aff3048029c66e95a4df70faeaa9a7c5e58a0697d0a5b2d3584f054",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_Student_Implementation_v1_4",
+      "page": 19,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "794a5f9655cc4433499a6cd01862f45f0a72168104dee5bc52548118d5eac0ab",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_Student_Implementation_v1_4",
+      "page": 20,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "cca4672cab46339cd65fe0d96f19a59ea6fd2d870dbba3d243f2f688612f91a5",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    },
+    {
+      "document": "CertiGrade_ZD_Student_Implementation_v1_4",
+      "page": 21,
+      "inspection": "individual original-resolution view_image",
+      "sha256": "040ee72f4a8c44baab44a83f0cd62caa1886d251c6f8b53413f23b7af917d3c5",
+      "layout_verdict": "PASS",
+      "notes": "Readable text and tables; no overlapping or clipped content; headings and footer correctly placed. Code and numeric content readable where present."
+    }
+  ],
+  "note": "All requested guide pages covered. Grayscale pixel equality proves content/layout inheritance; parent monochrome audit covers final colors and separate footer verification. Initial defects are resolved.",
+  "final_student_records": [
+    {
+      "page": 18,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/final_CertiGrade_ZD_Student_Implementation_v1_4/page-18.png",
+      "sha256": "a7b618249748ec384b6c39e36a65780fb13e6f5246c36ed325377f9a21890d5a",
+      "verdict": "PASS",
+      "inspection": "Individual original-resolution view_image; paths wrap cleanly at underscores; tables, repeated headers, numbered steps and footer clear; grayscale."
+    },
+    {
+      "page": 19,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/final_CertiGrade_ZD_Student_Implementation_v1_4/page-19.png",
+      "sha256": "11fe617ecf7ada7acdc4f76c928861802ddef280e4e4911d56b1d7378fa74084",
+      "verdict": "PASS",
+      "inspection": "Individual original-resolution view_image; paths wrap cleanly at underscores; tables, repeated headers, numbered steps and footer clear; grayscale."
+    }
+  ],
+  "final_student_status": "PASS: 2 direct final, 14 exact baseline equivalence, 5 exact directly inspected draft equivalence.",
+  "final_gui_records": [
+    {
+      "page": 2,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/final_CertiGrade_ZD_GUI_Database_Design/page-2.png",
+      "sha256": "172fbddb7c702381fe8669e70f2b285aae17cf2ddf93f74ea9dce7b7051ba7bb",
+      "verdict": "PASS",
+      "inspection": "Individual original-resolution view_image",
+      "notes": "Complete TOC including Release 1 4 2 research interface and persistence at page 97. Clean leaders and right-aligned page values."
+    },
+    {
+      "page": 99,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/final_CertiGrade_ZD_GUI_Database_Design/page-99.png",
+      "sha256": "f5f4d4ae529035c6d7af86202cb49f3d049c9d0c6188778844d26d0ebe7a7824",
+      "verdict": "PASS",
+      "inspection": "Individual original-resolution view_image",
+      "notes": "intervention_summary wraps cleanly after underscore; all four report columns readable. Schema-persistence table fits; no overlap or clipping. Neutral grayscale fill."
+    }
+  ],
+  "final_pdf_sha256": {
+    "CertiGrade_ZD_GUI_Database_Design": "7e73b1ce819a1ebf431cc272d868640a820dac672f1ac5c1bed03f05b2821106",
+    "CertiGrade_ZD_Student_Implementation_v1_4": "da22ef71c994ca37c45c94c9a49f6a051a3e6f54bd817eaac9444e62435b963a"
+  },
+  "final_coverage": {
+    "CertiGrade_ZD_GUI_Database_Design": {
+      "pdf_sha256": "7e73b1ce819a1ebf431cc272d868640a820dac672f1ac5c1bed03f05b2821106",
+      "comparison_rule": "Exact 108-dpi grayscale rendered body pixels, full width excluding top40pt and bottom35pt; headers/footers independently checked.",
+      "counts": {
+        "direct_final_original_resolution": 2,
+        "exact_grayscale_body_pixels_to_directly_inspected_draft": 13,
+        "exact_grayscale_body_pixels_to_validated_baseline": 85
+      },
+      "pages": [
+        {
+          "page": 1,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 2,
+          "verdict": "PASS",
+          "method": "direct_final_original_resolution"
+        },
+        {
+          "page": 3,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 4,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 5,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 6,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 7,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 8,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 9,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 10,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 11,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 12,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 13,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 14,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 15,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 16,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 17,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 18,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 19,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 20,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 21,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 22,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 23,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 24,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 25,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 26,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 27,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 28,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 29,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 30,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 31,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 32,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 33,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 34,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 35,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 36,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 37,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 38,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 39,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 40,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 41,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 42,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 43,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 44,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 45,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 46,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 47,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 48,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 49,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 50,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 51,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 52,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 53,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 54,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 55,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 56,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 57,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 58,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 59,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 60,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 61,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 62,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 63,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 64,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 65,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 66,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 67,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 68,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 69,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 70,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 71,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 72,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 73,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 74,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 75,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 76,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 77,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 78,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 79,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 80,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 81,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 82,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 83,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 84,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 85,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 86,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 87,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 88,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 89,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 90,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 91,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 92,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 93,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 94,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 95,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 96,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 97,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 98,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 99,
+          "verdict": "PASS",
+          "method": "direct_final_original_resolution"
+        },
+        {
+          "page": 100,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        }
+      ]
+    },
+    "CertiGrade_ZD_Student_Implementation_v1_4": {
+      "pdf_sha256": "da22ef71c994ca37c45c94c9a49f6a051a3e6f54bd817eaac9444e62435b963a",
+      "comparison_rule": "Exact 108-dpi grayscale rendered body pixels, full width excluding top40pt and bottom35pt; headers/footers independently checked.",
+      "counts": {
+        "direct_final_original_resolution": 2,
+        "exact_grayscale_body_pixels_to_directly_inspected_draft": 5,
+        "exact_grayscale_body_pixels_to_validated_baseline": 14
+      },
+      "pages": [
+        {
+          "page": 1,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 2,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 3,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 4,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 5,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 6,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 7,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 8,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 9,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 10,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 11,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 12,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 13,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 14,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 15,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 16,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_validated_baseline"
+        },
+        {
+          "page": 17,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 18,
+          "verdict": "PASS",
+          "method": "direct_final_original_resolution"
+        },
+        {
+          "page": 19,
+          "verdict": "PASS",
+          "method": "direct_final_original_resolution"
+        },
+        {
+          "page": 20,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        },
+        {
+          "page": 21,
+          "verdict": "PASS",
+          "method": "exact_grayscale_body_pixels_to_directly_inspected_draft"
+        }
+      ]
+    }
+  },
+  "final_gui_status": "PASS: 2 direct final, 85 exact baseline equivalence, 13 exact directly inspected draft equivalence.",
+  "equivalence_evidence": "companion_final_grayscale_comparison.json",
+  "hardware_readiness_final": {
+    "pages": 7,
+    "pdf_sha256": "98c9cdb55714d51e4a9e29312e1c7373fafc687efb16a7ad10dc9d6e5e5a8aaf",
+    "verdict": "PASS",
+    "records": [
+      {
+        "page": 1,
+        "verdict": "PASS",
+        "method": "direct_final_full_page_visual_inspection",
+        "png_sha256": "c6f99b0b0bfefec69632480f95f9ede352c7513930aa05cc6e49d55eb13c2e56",
+        "notes": "Readable black text and neutral tables; no clipped or overlapping content; repeated table headers, page numbers and references correctly placed."
+      },
+      {
+        "page": 2,
+        "verdict": "PASS",
+        "method": "direct_final_full_page_visual_inspection",
+        "png_sha256": "4d2584b772599109898a1997eaf5d757240439e4ebbe31e1fc09474d32550541",
+        "notes": "Readable black text and neutral tables; no clipped or overlapping content; repeated table headers, page numbers and references correctly placed."
+      },
+      {
+        "page": 3,
+        "verdict": "PASS",
+        "method": "direct_final_full_page_visual_inspection",
+        "png_sha256": "c5ea3b533e8fa8208fdab17da036965ed3fb333cc1baafdc5477d4f7d53c5879",
+        "notes": "Readable black text and neutral tables; no clipped or overlapping content; repeated table headers, page numbers and references correctly placed."
+      },
+      {
+        "page": 4,
+        "verdict": "PASS",
+        "method": "direct_final_full_page_visual_inspection",
+        "png_sha256": "f40a3da9d11805831043f83ad6113af7dd65e15b32ddf05d8821ea519af60d65",
+        "notes": "Readable black text and neutral tables; no clipped or overlapping content; repeated table headers, page numbers and references correctly placed."
+      },
+      {
+        "page": 5,
+        "verdict": "PASS",
+        "method": "direct_final_full_page_visual_inspection",
+        "png_sha256": "fc34b145e3738537980d419da947498e0355a005fa9e27eb9c8a16eb8f689861",
+        "notes": "Readable black text and neutral tables; no clipped or overlapping content; repeated table headers, page numbers and references correctly placed."
+      },
+      {
+        "page": 6,
+        "verdict": "PASS",
+        "method": "direct_final_full_page_visual_inspection",
+        "png_sha256": "9614f0b0cc8b18075a32e4848ab4d368bb3833caee285ec1fcef4ee3c66e99bb",
+        "notes": "Readable black text and neutral tables; no clipped or overlapping content; repeated table headers, page numbers and references correctly placed."
+      },
+      {
+        "page": 7,
+        "verdict": "PASS",
+        "method": "direct_final_full_page_visual_inspection",
+        "png_sha256": "e04233ff45796552787751cf49e711296739301aceb7ebed97475e7d2eeb52c8",
+        "notes": "Readable black text and neutral tables; no clipped or overlapping content; repeated table headers, page numbers and references correctly placed."
+      }
+    ]
+  },
+  "all_companion_documents_status": "PASS: all128pages covered by direct inspection or exact grayscale rendered-body equality to validated/inspected pages.",
+  "readback_evidence": "companion_readback_checks.json"
+}

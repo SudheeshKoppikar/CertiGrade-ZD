@@ -1,0 +1,5 @@
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: certigrade-zd
+  Building wheel for certigrade-zd (pyproject.toml): started

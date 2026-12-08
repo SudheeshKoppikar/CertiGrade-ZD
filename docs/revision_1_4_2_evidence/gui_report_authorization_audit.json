@@ -1,0 +1,1272 @@
+{
+  "report_kind_count": 55,
+  "roles": 8,
+  "checks": [
+    {
+      "check": "gui_report_registry_matches_authorized_role",
+      "role": "admin",
+      "visible": 1,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "marks",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "feedback",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "provisional",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "moderation",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "appeals",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "evidence",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "workload",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "package",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "research",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "errors",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "summary",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "criterion",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "release_history",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "academic_exam",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "academic_course",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "academic_semester",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "academic_co",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "academic_co_detail",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "academic_outcomes",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "academic_survey",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "academic_cumulative",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "transcription_audit",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "ingestion_register",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "integration_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "candidate_requests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "workflow_assignments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "workflow_conflicts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "workflow_issues",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "delivery_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "delivery_attempts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "governance_assets",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "governance_labels",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "governance_monitoring",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "governance_quickchecks",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "curriculum_register",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "curriculum_retrieval_tests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "selective_policies",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "selective_routes",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "selective_checks",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "study_assignments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "study_judgments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "study_events",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "study_feedback",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "study_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "study_protocols",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "assurance_corrections",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "assurance_evidence",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "assurance_monitoring",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "research_runs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "research_predictions",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "research_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "operations_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "intervention_pairs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "admin",
+      "kind": "intervention_summary",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "gui_report_registry_matches_authorized_role",
+      "role": "owner",
+      "visible": 44,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "provisional",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "moderation",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "appeals",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "audit",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "research",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "errors",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "criterion",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "integration_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "candidate_requests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "delivery_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "owner",
+      "kind": "delivery_attempts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "gui_report_registry_matches_authorized_role",
+      "role": "operator",
+      "visible": 34,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "provisional",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "moderation",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "evidence",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "audit",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "package",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "research",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "criterion",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "integration_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "curriculum_retrieval_tests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "study_assignments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "study_judgments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "study_events",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "study_feedback",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "study_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "study_protocols",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "research_runs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "research_predictions",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "research_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "operations_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "intervention_pairs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "operator",
+      "kind": "intervention_summary",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "gui_report_registry_matches_authorized_role",
+      "role": "reviewer",
+      "visible": 13,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "provisional",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "moderation",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "appeals",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "audit",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "research",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "errors",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "release_history",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "academic_exam",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "academic_course",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "academic_semester",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "academic_co",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "academic_co_detail",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "academic_outcomes",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "academic_survey",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "academic_cumulative",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "integration_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "candidate_requests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "workflow_assignments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "workflow_conflicts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "workflow_issues",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "delivery_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "delivery_attempts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "governance_assets",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "governance_labels",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "governance_monitoring",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "governance_quickchecks",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "curriculum_retrieval_tests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "selective_policies",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "selective_routes",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "selective_checks",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "study_assignments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "study_judgments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "study_events",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "study_feedback",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "study_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "study_protocols",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "research_runs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "research_predictions",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "research_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "operations_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "intervention_pairs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "reviewer",
+      "kind": "intervention_summary",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "gui_report_registry_matches_authorized_role",
+      "role": "moderator",
+      "visible": 45,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "audit",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "research",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "integration_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "candidate_requests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "workflow_conflicts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "delivery_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "delivery_attempts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "selective_policies",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "selective_routes",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "moderator",
+      "kind": "selective_checks",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "gui_report_registry_matches_authorized_role",
+      "role": "release",
+      "visible": 38,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "audit",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "research",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "errors",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "workflow_conflicts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "curriculum_retrieval_tests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "study_assignments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "study_judgments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "study_events",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "study_feedback",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "study_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "study_protocols",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "research_runs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "research_predictions",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "research_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "operations_metrics",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "intervention_pairs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "release",
+      "kind": "intervention_summary",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "gui_report_registry_matches_authorized_role",
+      "role": "analyst",
+      "visible": 45,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "moderation",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "appeals",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "audit",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "integration_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "candidate_requests",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "workflow_assignments",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "workflow_conflicts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "workflow_issues",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "delivery_outbox",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "analyst",
+      "kind": "delivery_attempts",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "gui_report_registry_matches_authorized_role",
+      "role": "auditor",
+      "visible": 52,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "auditor",
+      "kind": "provisional",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "auditor",
+      "kind": "research",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "forbidden_report_rejected",
+      "role": "auditor",
+      "kind": "intervention_pairs",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "check": "linked_javascript_exists_and_parses",
+      "file": "certigrade/static/research_ui.js",
+      "passed": true
+    },
+    {
+      "check": "linked_javascript_exists_and_parses",
+      "file": "certigrade/static/curriculum_ui.js",
+      "passed": true
+    },
+    {
+      "check": "linked_javascript_exists_and_parses",
+      "file": "certigrade/static/selective_ui.js",
+      "passed": true
+    },
+    {
+      "check": "linked_javascript_exists_and_parses",
+      "file": "certigrade/static/study_ui.js",
+      "passed": true
+    },
+    {
+      "check": "linked_javascript_exists_and_parses",
+      "file": "certigrade/static/assurance_ui.js",
+      "passed": true
+    },
+    {
+      "check": "linked_javascript_exists_and_parses",
+      "file": "certigrade/static/v13_ui.js",
+      "passed": true
+    },
+    {
+      "check": "linked_javascript_exists_and_parses",
+      "file": "certigrade/static/extension_ui.js",
+      "passed": true
+    },
+    {
+      "check": "linked_javascript_exists_and_parses",
+      "file": "certigrade/static/app.js",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "Actual role-projected GUI state and denied report API requests plus script linkage/syntax. Not rendered-browser acceptance."
+}

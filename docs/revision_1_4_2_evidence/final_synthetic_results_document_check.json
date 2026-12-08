@@ -1,0 +1,12 @@
+{
+  "source_result": "artifacts/sync_experiments_20260920T035517421565_e20fed0b/results.json",
+  "source_result_file_sha256": "b3747c1f4e6d3391249b464dafa3f54678d453787b7eaa7b741cd98536e50ab1",
+  "documentation": "docs/SYNC_SYNTHETIC_RESULTS.json",
+  "method_rows": 8,
+  "table_fields_per_row": 11,
+  "all_table_fields_equal_fresh_result": true,
+  "metrics_changed_from_previous_table": false,
+  "summary_matches_fresh_manifest": true,
+  "source_aggregate_sha256": "ad4d1b109ba6a63a228e547917b3a060a8fd6cf9df87d3bd9d534e3ad4384095",
+  "external_acceptance": false
+}

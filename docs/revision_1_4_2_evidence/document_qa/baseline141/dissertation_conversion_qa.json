@@ -1,0 +1,205 @@
+{
+  "status": "PASS",
+  "pdf": "/workspace/scratch/bf2b8176d146/sync_revision/editorial/render_delivery/CertiGrade-ZD_Report.pdf",
+  "pdf_pages": 292,
+  "pdf_sha256": "e2c8aad20d78f8e3f50c342f13509edda71a2b2440974c794ae4c5aed7d422d8",
+  "docx_sha256": "8cd445a49a158a5b834b21e8a133e1d67db11a7d3fa028b5ad44b9ecac1d8e6c",
+  "canonical_source_sha256": "d2f3325251926b54e278c3dccf0994ff8f2407cd80527783c5ebe371c0a7660a",
+  "ast_sha256": "29c18f51ab1ea0a8f03669d5eaa9de96d5ca5ea1cb97f555eafb24713be9ad25",
+  "text_fragment_check": {
+    "fragments": 60376,
+    "unexpected_missing": 0,
+    "intentionally_replaced_markers": [
+      "CONTENTSINSERT",
+      "FIGURESINSERT",
+      "TABLESINSERT"
+    ],
+    "method": "Presence of every Str/Code/CodeBlock fragment of length3 ormore in whitespace-normalized Word text"
+  },
+  "table_check": {
+    "tables": 111,
+    "cells": 4046,
+    "exact_normalized_matches": 4043,
+    "unexpected_differences": 0,
+    "expected_signature_blank_shortening": [
+      {
+        "table": 2,
+        "row": 2,
+        "column": 2,
+        "source_text": "______________________________",
+        "word_text": "______________________"
+      },
+      {
+        "table": 2,
+        "row": 3,
+        "column": 2,
+        "source_text": "______________________________",
+        "word_text": "______________________"
+      },
+      {
+        "table": 2,
+        "row": 4,
+        "column": 2,
+        "source_text": "______________________________",
+        "word_text": "______________________"
+      }
+    ],
+    "all_row_and_column_counts_match": true
+  },
+  "macro_content": {
+    "partially_correct_incomplete": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "insufficient_evidence": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "awaiting_quick_verify": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "awaiting_full_review": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "functionally_reproduced": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "module=Transactions": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "effective_date <= examination_date": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "exploratory-insufficient-N": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "suppressed-for-privacy": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    },
+    "not-approved/not-collected": {
+      "ast": true,
+      "word": true,
+      "pdf": true
+    }
+  },
+  "ordered_list_starts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    9,
+    1,
+    1,
+    5,
+    1,
+    2,
+    4,
+    5,
+    1,
+    1
+  ],
+  "ordered_list_starts_match_canonical": true,
+  "math_objects": 505,
+  "delimiter_properties": {
+    "checked": 275,
+    "all_in_compatible_order": true,
+    "closing_counts": {
+      ")": 231,
+      "}": 1,
+      "|": 9,
+      "]": 28,
+      "": 6
+    }
+  },
+  "accents": {
+    "combining_overlines": 17,
+    "remaining_spacing_overlines": 0,
+    "hats": 26,
+    "tildes": 15,
+    "all17_bars_visually_checked_pages": [
+      45,
+      103,
+      232
+    ],
+    "subscript_bars_checked_at6x": true
+  },
+  "pdf_error_glyph_counts": {
+    "¿": 0,
+    "�": 0,
+    "´": 0
+  },
+  "footer_check": {
+    "pages_checked": 292,
+    "cover": "Counted as roman i; displayed page number intentionally suppressed",
+    "front_matter_displayed": "ii–xxv",
+    "main_text_displayed": "1–267",
+    "unexpected_mismatches": 0
+  },
+  "final_pages_visually_inspected": [
+    45,
+    103,
+    107,
+    232,
+    237,
+    282,
+    284,
+    285,
+    286
+  ],
+  "render_probe_classes": [
+    "parentheses",
+    "absolute-value bars",
+    "square brackets",
+    "curly braces",
+    "ceiling brackets",
+    "one-sided tall cases brace",
+    "overline",
+    "hat",
+    "tilde"
+  ],
+  "known_limits": [
+    "The fragment check establishes presence, not unique positional alignment of every prose token. Table text uses per-cell comparison.",
+    "All505 math objects and275 delimiter structures were retained and structurally checked. Every changed bar accent and representative delimiter classes were visually inspected; this audit does not claim a separate visual inspection of every math object.",
+    "Full-document visual page coverage is recorded separately.",
+    "Document conversion checks do not establish live-model validity, browser acceptance, empirical grading accuracy or VCET institutional acceptance."
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "created_utc": "2026-09-20T04:29:02.264039+00:00",
+  "files": [
+    {
+      "path": "current/changed_pages.json",
+      "sha256": "2a65f1f79bc0839254412b3fab01ede5165106e1c39cb4a26df4036f49fe0c7a",
+      "bytes": 686
+    },
+    {
+      "path": "current/chunk-01.json",
+      "sha256": "959d8d5b92a6607bd5a75be069a595d25df3fc3333b2e4ba99025350d9e8a9d3",
+      "bytes": 3654
+    },
+    {
+      "path": "current/chunk-02.json",
+      "sha256": "d52589f7e51be30841ac539e024b4f57f1dea7b72cd161027eb0f4b2e7b36f8c",
+      "bytes": 3671
+    },
+    {
+      "path": "current/chunk-03.json",
+      "sha256": "4dc0d4b44c1b200e834b834406d9632c976a7bbbef72b1d6d71c6664aceb9448",
+      "bytes": 3671
+    },
+    {
+      "path": "current/chunk-04.json",
+      "sha256": "a0e2aa1682bf7662febc08e3f1922d797d891c2ffae58d979c3140a4a1bf22a1",
+      "bytes": 3671
+    },
+    {
+      "path": "current/page_comparison.json",
+      "sha256": "4e51686fe9e3d3cac3b033022024a6f422fdd8eb72fd8860feeec039aa7aca77",
+      "bytes": 335564
+    },
+    {
+      "path": "current/qa_chunk01_final313.json",
+      "sha256": "716913a99d105aeb8082530de3245aa41d31e4d6adad99d215ce694fb8f1ef31",
+      "bytes": 23519
+    },
+    {
+      "path": "current/qa_chunk02.json",
+      "sha256": "aee73e2b176c1a65c46af5efcfa3e77c7884cf8c56334cdb63ba51fe982ddfe2",
+      "bytes": 15355
+    },
+    {
+      "path": "current/qa_chunk03.json",
+      "sha256": "6f8b2aefd838261e5c66f1991038dc05640c06bf131611777e96ce79fe2c5262",
+      "bytes": 12318
+    },
+    {
+      "path": "current/qa_chunk04.json",
+      "sha256": "e8623299ad9de10e100d3a2fb38eb37f71ac0f4eb49f4dd3c4cc494380daf181",
+      "bytes": 12447
+    },
+    {
+      "path": "snapshot316/changed_pages.json",
+      "sha256": "3e7cb1f18b75bbf7f99c77ce60199fd75fbd24b2dcb4f696caa98bd0ed78aefa",
+      "bytes": 1479
+    },
+    {
+      "path": "snapshot316/chunk-01.json",
+      "sha256": "13a34c55f45f766448c646a453e6ab99dd6b86bf303d44d0275875de7c76434a",
+      "bytes": 7683
+    },
+    {
+      "path": "snapshot316/chunk-02.json",
+      "sha256": "1192113fb3afde736fb6800fc0ee68dd64e3841c571b93a4dd1532781c1acada",
+      "bytes": 7734
+    },
+    {
+      "path": "snapshot316/chunk-03.json",
+      "sha256": "96569feef0f0a757f4df1a3591f737dd56b81e7edcbc1682a91f036dfbeb6167",
+      "bytes": 7744
+    },
+    {
+      "path": "snapshot316/chunk-04.json",
+      "sha256": "125a027f0cc6e2fc7b15d156a2e8ec0eef71d59533e9fa769dc8406c10aadc63",
+      "bytes": 7861
+    },
+    {
+      "path": "snapshot316/page_comparison.json",
+      "sha256": "ef06632c4e43fd71989b4036404c2b3156e3572674eefd18136abdbac5e50a42",
+      "bytes": 367235
+    },
+    {
+      "path": "snapshot316/qa_chunk01_snapshot316.json",
+      "sha256": "e028b45dd95c7251b5c7dbac4695478a26bbcb45b837e8abfd8bff4004c9f5ef",
+      "bytes": 31920
+    },
+    {
+      "path": "snapshot316/qa_chunk02.json",
+      "sha256": "7ceeb1b684fc7fcd5505e91c9447df8c1ca1b5021805d4ef1be2ba6a868261cd",
+      "bytes": 34628
+    },
+    {
+      "path": "snapshot316/qa_chunk03.json",
+      "sha256": "37a08302d3d36891883f2ac8a0b350a56456b07058011d12319ea33ae23d7e39",
+      "bytes": 38045
+    },
+    {
+      "path": "snapshot316/qa_chunk04_snapshot316.json",
+      "sha256": "bc3a18d305b72097eaf56022207dbd5ca7220148f47a0c45b55bc0c09cac55c6",
+      "bytes": 1524
+    },
+    {
+      "path": "baseline141/delivery_page_comparison.json",
+      "sha256": "007ffc2c940f50b32da878ccc7338cca991541f75711c227566defc82bc465bb",
+      "bytes": 5769
+    },
+    {
+      "path": "baseline141/design_guide_qa.json",
+      "sha256": "45219c06d6b68bbf43bbbd0e0525362c3beff5c1a067130773045028530e316b",
+      "bytes": 1854
+    },
+    {
+      "path": "baseline141/dissertation_conversion_qa.json",
+      "sha256": "4bcd33a6300572910419c20dbd6689b169302f43fddb15fc2774b9dabed53a18",
+      "bytes": 4682
+    },
+    {
+      "path": "baseline141/final_archive_assurance.json",
+      "sha256": "7ba28c15a5524a30069b7f5e07b7af4314bb98024efcd256c49016844212213b",
+      "bytes": 8209
+    },
+    {
+      "path": "baseline141/qa_end_delivery.json",
+      "sha256": "67d44aabd50045f35c32dd8040dffd02f5ae2107ab70019e9d03f2f90d7998d9",
+      "bytes": 25157
+    },
+    {
+      "path": "baseline141/qa_front_delivery.json",
+      "sha256": "229df2d21ae307e40f696ebd1e1a4e2f7f3936d2ac38321fc57ca7c235ebcdca",
+      "bytes": 8651
+    },
+    {
+      "path": "baseline141/qa_late_delivery.json",
+      "sha256": "1e73269a8afc18156b059a1f8f369d7dbb05463e73c94470f0c525b48d7c310d",
+      "bytes": 9944
+    },
+    {
+      "path": "baseline141/qa_middle_delivery.json",
+      "sha256": "87d1f29381e94fbf2013f14f61d6fd7b18cea0d05e84cab03f6f60e1dee30171",
+      "bytes": 10549
+    },
+    {
+      "path": "baseline141/qa_root_delivery.json",
+      "sha256": "7e87d99c8b15d8fb93f5a49a584d30c12bb57343130e88081041d5e44d1c39b8",
+      "bytes": 1930
+    },
+    {
+      "path": "baseline141/student_guide_qa.json",
+      "sha256": "68046de22b5a6f5c550c85c7396f28bf5dfe21ea9408dca0ac7e854b6edab31e",
+      "bytes": 720
+    },
+    {
+      "path": "document_structural_readback.json",
+      "sha256": "9550c38038b38c862a9a27ad9a99c8c10e02f9cfc4f01b7fba097205be5b0b8d",
+      "bytes": 11412
+    },
+    {
+      "path": "companion_visual_qa.json",
+      "sha256": "0f44e6aa73058b708e271fb2fb58a952d19362f7c1bd062b57e47179a821709b",
+      "bytes": 34260
+    },
+    {
+      "path": "companion_final_grayscale_comparison.json",
+      "sha256": "4fdd9142fe3e5554fd14e37a3aaba085cbb6e6050eee9614064fcfc7c350b7a1",
+      "bytes": 26375
+    },
+    {
+      "path": "companion_readback_checks.json",
+      "sha256": "2774ff8612fefea5342f87329d8161f99d5d638405096b8c050b997d33bb72d7",
+      "bytes": 2668
+    },
+    {
+      "path": "companion_page_comparison.json",
+      "sha256": "159992b59f12a4d8abb1227d77967cd1cfd7d76847585cb003a2c93d314b42e3",
+      "bytes": 10236
+    },
+    {
+      "path": "figure_visual_monochrome_audit.json",
+      "sha256": "6551344d14db072410c220710d87ce5e33d1a1ae39583de4437da0dcc4d1433d",
+      "bytes": 27062
+    },
+    {
+      "path": "latex_build_v142_validation.json",
+      "sha256": "3164b1858dac898950ba4bbe388dea64e4a19174388bdab73e80046e0c2272ef",
+      "bytes": 1858
+    },
+    {
+      "path": "document_page_map.json",
+      "sha256": "45cb9900dc7ef137594880253dfed40681389a0a1b537b86fb6096db9396d147",
+      "bytes": 30740
+    },
+    {
+      "path": "document_verification_summary.json",
+      "sha256": "e4794e4b18932787ae002c4aad3ccc86f82d84066f01dee409734190e70dd2b9",
+      "bytes": 133300
+    }
+  ],
+  "note": "Historical audit records preserve original paths and statuses. Only explicitly accepted page bodies contribute to current coverage; final summary records the accepted union. Rendered PNGs are not included in this compact evidence bundle."
+}

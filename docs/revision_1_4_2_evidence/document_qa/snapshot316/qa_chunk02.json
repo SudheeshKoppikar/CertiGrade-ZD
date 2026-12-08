@@ -1,0 +1,858 @@
+{
+  "reviewer": "controller_design",
+  "created_utc": "2026-09-20T04:09:43.566791+00:00",
+  "chunk": 2,
+  "pdf_sha256": "e3965d1b2e408426512e5fe30b5e7ef82a94ad9f055f800200a587fcb75a0dd8",
+  "source_manifest": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/chunk-02.json",
+  "source_manifest_sha256": "1192113fb3afde736fb6800fc0ee68dd64e3841c571b93a4dd1532781c1acada",
+  "status": "PASS_WITH_NONBLOCKING_LAYOUT_NOTES",
+  "assigned_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    99,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    125,
+    126,
+    131,
+    135,
+    136,
+    139,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164
+  ],
+  "contact_sheet_viewed_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    99,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    125,
+    126,
+    131,
+    135,
+    136,
+    139,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164
+  ],
+  "individually_viewed_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    99,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    125,
+    126,
+    131,
+    135,
+    136,
+    139,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164
+  ],
+  "unviewed_assigned_pages": [],
+  "viewed_contact_sheets": [
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/contact_sheets/chunk-02-01.png",
+      "png_sha256": "f090934f26abf306ed27fe557bfde6938a0d2d418232c7d7c5c6a11be9ecf83e"
+    },
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/contact_sheets/chunk-02-02.png",
+      "png_sha256": "e203ed078efb1e9b6a4a97e326966c833e2742cba8f7178fbc11163679d83f48"
+    },
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/contact_sheets/chunk-02-03.png",
+      "png_sha256": "79592f818a0396399abf077e5ac4a97367cbd6136611a32714d806224dacf2c0"
+    },
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/contact_sheets/chunk-02-04.png",
+      "png_sha256": "4a7f369caca643bb995b1858b5ddb0b85d0b320ab14e4828e3c60573da7ad0bc"
+    },
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/contact_sheets/chunk-02-05.png",
+      "png_sha256": "ba62979d2bb96313e77ebf13b6e6eb8e54ab16884631782e4aca0b50c61c2fbe"
+    },
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/contact_sheets/chunk-02-06.png",
+      "png_sha256": "9b51ae0728026edf86e027868a82268dba8a5feb381115d759461270baf4f029"
+    },
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/contact_sheets/chunk-02-07.png",
+      "png_sha256": "0081e2d4ff2c69f23d6e147771468202195bbd17d2c3aefccdcb7d88115ca565"
+    }
+  ],
+  "reviewed_page_images": [
+    {
+      "pdf_page": 87,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0087.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "84a2f57128275e00e0b0abc28b37e844bf70f72c155c9798cbdf4451cc724757",
+      "pixel_rgb_sha256": "157384b7ea7df285544de1a5e3198f9a4197ffba92da0351abe09b7805dd494d",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 88,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0088.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "19cbbe39de2cf6ad2178b5b4ecf136febb4c379b01afed9a0ee1e6d26078002a",
+      "pixel_rgb_sha256": "96d4577e460bf8db8d151b0c1b72a9292661684d9a7dafa7f713e79558c90c57",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 89,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0089.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "d2e18d11573b27048cd3352a341637b9e67b4d502f2dc4c726171768476dd8d6",
+      "pixel_rgb_sha256": "6790d3496fc5aeb7f3818887882ea990d709a23d044b1dd9c2f2abb73637d452",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 90,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0090.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "585c4805cce63dba4b77c49db7dda0769ef577943a11b02da6bcbe91de27bb02",
+      "pixel_rgb_sha256": "47659223beec3b8fed002b4c68e90491fc8c127a3ce69632e885e1efd5c4f6f7",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 91,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0091.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "df551409370371beccf412860b9653219a79603f13ad8790e8c8abf2c3598a7d",
+      "pixel_rgb_sha256": "1e92133f77f58ff67293854a259af519da0dc10cb1d60a186525b296c1e53d32",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 92,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0092.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "803816713de0de1706836ae32fed3f8e9606512866c2df2ec77341fed68a20ad",
+      "pixel_rgb_sha256": "122669004d6aeba83688de992be477806d2781b747f3eed79f349dd53490dd5b",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 93,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0093.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "ebce0214b3a6b273c0de3d902f5e93c3ad21ca932dfa5f4d82bd44c87cd2a179",
+      "pixel_rgb_sha256": "ddca9b70aba6ca88f35ef583dc7fa8553cf0dba188d0897e61b80bd20b3e34dc",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 94,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0094.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "1f1b0acec8df83edc7d7fcfd3c016e6d8cdb93850591da4a739a4e0d4264a1f9",
+      "pixel_rgb_sha256": "f2f7fcfb4ba02397deef7b4216107bfe13b482aa87dbeb69a4e60efda9267974",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 95,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0095.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "8eb53aed74dbab0add07ecfd59e8ca380a4561a130ee76c06273211204519d78",
+      "pixel_rgb_sha256": "eeaa91ebde662368cc630969e5480b4b4dcf92729f5d53583a3f4f603b4a06a3",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 99,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0099.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "664523f762b6f1bbc8a7258d1a2275efb3620a82da40f4f85927e09e51187c37",
+      "pixel_rgb_sha256": "3288856c9c909a57302ddb4d4acf56efa260740b536a99e439632c942875b93a",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 106,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0106.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "d4ef8b55018c938d6d41256b7c441e94aec4b6f09659086107fe27ca9225c491",
+      "pixel_rgb_sha256": "b2fd1697685fa3e37dd6cd103fd9239940a5c9ad56d1b87a8a9048bd1981516e",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 107,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0107.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "c2e5ba5724f3c7083d8a0b8795c397b05c323cbb497a1c7738c6feb548260b4e",
+      "pixel_rgb_sha256": "680ee071548928bc288b63fdd9cc7de6a794b205d28daa331aadb50027851055",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 108,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0108.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "fc674929a631299846625a5d3b8dc4ea75f26d7da5603e9b77b70b124c1bcf51",
+      "pixel_rgb_sha256": "62f5db3f7a322231c481a45724b9938ab1a69dd21651d9cacb050d83ac277ffa",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 109,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0109.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "e5e341f3b8a4548938631b465723164638640a3339da26d0a53d10fd87da8945",
+      "pixel_rgb_sha256": "f1a3b031f878bc89357a2c1e49b0c0ab16f253532b675473a2b60d67f9bc0d41",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 110,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0110.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "5f31a0850980c9342374cc317efa560a74bcd14e998c417e537ab95a2b1f021e",
+      "pixel_rgb_sha256": "cd143bcef0e2c972d16b3127a38f6e603e752d837827ffc56431320a55aa1ee6",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 111,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0111.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "56d4bdc034415060726aaa49ae748217e386c552eb37992d0165c098515fa7ea",
+      "pixel_rgb_sha256": "f6818795b923a3768e67e385cc99d1b402827da97496e546b7c5565c7cce14bd",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 112,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0112.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "206d536cc9087ba1727354dc7f76cb5b1ad023f9660b78d2d566c9d9557a17bf",
+      "pixel_rgb_sha256": "13be7b39844f1fceb433f8c0adadf03efe6e713f662ca831c8139c0b46b864a4",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 113,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0113.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "b2704a9ee1c8b956a59e5208eea87d5624309301a3ac4e69d4dda7c700d8605b",
+      "pixel_rgb_sha256": "4ab78b15c9a107262e4049affb6ca51a645760d0347bb1b692e9705bf26c0617",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 114,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0114.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "bd5756305df51005dac2b07cfaccd7d918983631db1ea0969f0e14402eca9afa",
+      "pixel_rgb_sha256": "49e85d755e8879684557a68599ddded1a3f592523ad2f2534a35b49e9b7f970b",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 115,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0115.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "78b4642a02979674a95a614ae9ba63c6175a0eb81406f2e9ae33c9510d163f2a",
+      "pixel_rgb_sha256": "d16e24f9b7cb6f8b2168c7a23036c3d88d84dc3ac39d0cfa3aef8e2011bf9d9f",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 116,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0116.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "3038d3c2675eeb42df932f64b43d46c3207832d08982f05bc39363ac63ae21f8",
+      "pixel_rgb_sha256": "4076d799b59a6576f60593ebb2bb2af757f477fa0a67c2fb95d70e0332859df3",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 117,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0117.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "569f6be1d8aa976d30c70dfc95be1b76a770b0e87b8a0d5e0c5d061e628ecc11",
+      "pixel_rgb_sha256": "4907d2b4c1c69baef656941d3de62aec8267d1bc15adf64c88164ecb3890a1d2",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 118,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0118.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "108240ce1e26c74098e1268915be2efddef6396edaef1894f220efa5b9ad922e",
+      "pixel_rgb_sha256": "64cda0dfe51d404d48585ff45fc35b522ffc6aa4ca72e0d3917c63dec4bf4f8f",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 119,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0119.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "48d926e5f3160b084d14e87730eab6eafebe4d6371cd82be31468b392df1eaea",
+      "pixel_rgb_sha256": "d8192f018a928f56d3ba8f098ad12de14f35c8099233d5171262d527b825df38",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 120,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0120.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "4bae2ffcdb0554ffe29b34b6732285f41e85c4099b84224405e4798597f83f76",
+      "pixel_rgb_sha256": "2ec5eac4e7e3bea08330de5a9bd1c8eef02476ead66d593e31f49598c9e5ff45",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 121,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0121.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "063ab917a12d3a0dac445772db33d930ec913203ec55315cc8b1ec6bab2153cb",
+      "pixel_rgb_sha256": "efc1db3864861d3f47c187b2fad7a704717a8f34d95420fec2d1ca7bb7145bba",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 122,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0122.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "3311974080661f3a457237c80e2c24db54f5b07491441bf7a5cb2ac85ca2e0ac",
+      "pixel_rgb_sha256": "5255673842d13dd00ff68fae59b6e70febfecb6ea0c429c476093b18a055fd3a",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 123,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0123.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "a5fdb3aa243456ff921ac34c10bd3bdd5e47b4f832f948a57001af378750d6c1",
+      "pixel_rgb_sha256": "e3eb7eb7889ef4704e540fcd19874f987188360bc2e01ca834b5621fb14d3fc0",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 125,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0125.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "31f07b6e9480e17509feece6cf714ef924d2e2b750d462d7336d695fe319b3db",
+      "pixel_rgb_sha256": "95f535f928299c30d0cb4e0e410015d2dde1e53bc816c0cb15ceb4a5ed3f9267",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 126,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0126.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "7096c63e2d0af73467ae812f6db5a69b028353e5aebc0d1185aca66d65ac49b9",
+      "pixel_rgb_sha256": "0dc623f993d10a5aa052d202c5508bae771283240d3f06a1358279f2a4f79147",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 131,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0131.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "67a4386cf02e0812d703db9dd893c4f461e9ebf8751a85db95f6be01aebd6c74",
+      "pixel_rgb_sha256": "3c39915bf58165faa9cfec31d089b7821612f6a4eaa626251ef92e0b04af1c54",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 135,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0135.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "6e373ee62537563bc4bfab9f0455f45d6894999e351ccae7ffd341b2279459ca",
+      "pixel_rgb_sha256": "f9bb28e40472f6232df0b12b19ce2a1e7613024555259cb6da37f036f515b8d4",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 136,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0136.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "41ea8305e07504057008206b27cbb8dafd714776583b4e0655a290fbddffa4bb",
+      "pixel_rgb_sha256": "3ebf0a06684ffd4a726a7c81cd8c8c56517521313a49c8e3c41fad22d684d134",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 139,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0139.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "32fa149d5ad378ed9dab6dc47c00ce7afbe9d8d053b8379d2ddb248bb4496526",
+      "pixel_rgb_sha256": "f748cfa7811ac5acd99a18d637d1887e8f636b0d1bed803f8673d7cf0a6c930a",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 142,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0142.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "ea7ee33783101b92f57449be108e65e79fe7c4b9ba4918d018058a6051a40459",
+      "pixel_rgb_sha256": "73688abbb0a51a8df2cac5a0122d326df515cf0df0fd81bbb726c59b6958a3d6",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 143,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0143.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "9b853265f100c3c935c0835ef63bb13d9df81cdf073ad66bb0b287ea59626a78",
+      "pixel_rgb_sha256": "db8f6f51cce00de8f31a128e645ca10ad44390c65e5bf819e55b749e9fdd0059",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 144,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0144.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "a5fdba7333936c9053c37423017f10ee616fea414cb18e9673e50812cc38d97e",
+      "pixel_rgb_sha256": "47784efc8d68fb913d683267315146964385fabbaa86007a9b337a84383a6808",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 145,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0145.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "6e2a7f9da340b7bb2497658e7d950d7db20713adcf02744c8af850d4d096f904",
+      "pixel_rgb_sha256": "25c400d6b1ca702b9fd40a8928cadba9118c87529bf159d665507585d20a94f4",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 146,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0146.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "c74ef3a1c7e648d94b8951bf178fca7ac80dcfe11c3bd24e61c1fecbe5b5b2cb",
+      "pixel_rgb_sha256": "80b8e3ec244eab9ab535ec8ad79f8246116e52c882330d1acfb4217173f8642d",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 147,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0147.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "f0dad6748c3ca1ac9a58223b9fd2d9f84dda8147247b3e4a3bb581155b444958",
+      "pixel_rgb_sha256": "92ff525a05c71416edc37c41d12d6b6e2da16bc13a147970fc7166f35607fcf6",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 148,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0148.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "2f9967962de8340c26a71c491b4fadd322ff05a39fc3f291f8f07629409987f8",
+      "pixel_rgb_sha256": "e7aa2357c454a2c58c0833c93afb774161ca4012705aabe92fc332e6eca6edfa",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 149,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0149.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "ea9489ec96faff01c09eca21ae9d6bb3c7e9b6eb5035cb70493dda9657bd6bc7",
+      "pixel_rgb_sha256": "099647907758be47188e58df1541a4d59035aefb8e1040edbfc247d1dbf93723",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 152,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0152.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "52b8955c3d5ceb78f2788ed3a851219674537b83d7d332ed25d60a612d68f00b",
+      "pixel_rgb_sha256": "5eeac40cc600568315d4868b142da972ec43da22aece94b0a534f4f12fed4aa3",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 153,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0153.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "fc1df559f39210e863304ad352d8fdb28be7329bf225158f6a54677f1dccaf4d",
+      "pixel_rgb_sha256": "a7593443043abc271097080b8447ab9adc8917e2324cb946652cdb060a9a8e86",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 154,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0154.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "36f13b3fb67954c1340c3740e1641347d474e8ddb2bc850c93dcba0db850066f",
+      "pixel_rgb_sha256": "45a985bff1bc3da1808a648ef79441254861031bc1b7c0680b542f227f9eeb68",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 155,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0155.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "d6cc35f4cfc889bf0f9c2bc8c002cbc7efaae34b7a147ba43fd5386748cd1443",
+      "pixel_rgb_sha256": "3516765ff5bac74966022c0126d996f332e75c7054402bd9c12d0eadd9a975ac",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 156,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0156.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "8492753708fe1b8e1a9d6a64d2098ff1b2b731b5cb7ec6620675b88d5a8d1953",
+      "pixel_rgb_sha256": "fc9b04ed6b8993660f4a3c593b0f4e63781dcc4780362e873deaab60febfdd54",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 157,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0157.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "a18d9636d16219967a74532beb51fd8ca8d5e88366e862032b5c5cc4c33eb470",
+      "pixel_rgb_sha256": "181872a94026abd3e0bb377aa229e5c2c95ef19d83651f8d95367b1dec370b0a",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 158,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0158.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "ca2e470c16a2e6e1831eead6f149d1129aee23df33553d1b426dc5d7c01181f3",
+      "pixel_rgb_sha256": "154096690cb04cfeb656ecee90581a8863388e3bc259128ccb80c304896440e9",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 159,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0159.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "4355c999209a2018361facb193f0c1e4095a8bb2d9c9ffb6f33b5ecad4be9f90",
+      "pixel_rgb_sha256": "d9727e7a44ddee95aa160ac661110e03a8e99307f354b63a9443d2b5414d54c0",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 160,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0160.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "6cc0596facc318695a8c026a1f372c5d087d2e03765e5fa7e3fcd4a56f33bfd3",
+      "pixel_rgb_sha256": "e2fdea618f14709e35537f073a772decb6b0754b0b3daa833d82dea58616515e",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 161,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0161.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "043f53119a556c69b72b75cd4033733aa91b2371f394fcd1c4baebd3021770c4",
+      "pixel_rgb_sha256": "898e953d7ce478f292fe963129d708256654d6f73769e1c42230814a16ee6195",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 162,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0162.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "1ab436225b8d771419c8e258a1501a8c339a8b15b739b442a2e905b30a60d361",
+      "pixel_rgb_sha256": "b659fcf077073c77ce4f8ee6044dc18cb932d6116e555c8db787b9a25b1918f2",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 163,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0163.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "8b88e88c6099edf3be95bbf56502e51b0a0db24d8334339d980683f0200db107",
+      "pixel_rgb_sha256": "3ace04f5b284d254c1cd38edf2f50a827387e2af1b93508f32e9439655a3bde9",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 164,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0164.png",
+      "method": "Individual page opened at original 144dpi resolution with view_image; also reviewed in contact sheet overview.",
+      "png_sha256": "55de34fcc713c5e462b55afcc21025fbb1292260c4fb3d0f9072a60f3ab31ccd",
+      "pixel_rgb_sha256": "b59f51b2300c387fa2453c8fc46cebacc8bec23a03b0238e0946267a58cbe1e3",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    }
+  ],
+  "checks": [
+    "Page margins and clipping",
+    "Dense text and table legibility",
+    "Displayed mathematics and symbols",
+    "Figure content, arrows, captions and monochrome presentation",
+    "Table row flow and repeated headers",
+    "Caption and heading continuity"
+  ],
+  "blocking_problems": [],
+  "nonblocking_notes": [
+    {
+      "pdf_pages": [
+        117,
+        118
+      ],
+      "printed_pages": [
+        91,
+        92
+      ],
+      "issue": "The short lead-in For C1: ends page 117 while the associated displayed equations begin page 118.",
+      "recommendation": "If making layout refinements, keep this lead-in with the next equation.",
+      "severity": "minor"
+    },
+    {
+      "pdf_pages": [
+        157,
+        158
+      ],
+      "printed_pages": [
+        131,
+        132
+      ],
+      "issue": "Table 54 Test ID column is narrow: UT-NUM-01 and subsequent numeric IDs wrap over three lines, separating the final digit. Content remains visible and readable.",
+      "recommendation": "Slightly widen the Test ID column if practical; no text loss is present.",
+      "severity": "minor"
+    }
+  ],
+  "findings": "All 55 assigned pages were inspected individually and in overview. No material clipping, overlap, missing diagram/table content or unreadable mathematical notation was observed. Figures are monochrome and page-flow table headers repeat. Two minor typographic/flow refinements are recorded without blocking delivery.",
+  "reuse_condition": "This report applies to the exact supplied PDF hash and retained PNG/RGB pixel hashes. Reuse after a rerender requires exact page-pixel matching; changed pages need renewed visual inspection.",
+  "limits": "Visual QA only; this report does not independently rerun software tests, validate scientific claims or assert institutional acceptance."
+}

@@ -1,0 +1,20 @@
+{
+  "original": {
+    "valid": true,
+    "pairs": 2,
+    "arms": 4,
+    "operational_authorization": false
+  },
+  "pair_mark_changed_without_engine_change": {
+    "valid": false,
+    "reason": "paired outcome projection mismatch"
+  },
+  "whole_pair_removed_no_protocol_change": {
+    "valid": false,
+    "reason": "pair population differs from frozen case roster"
+  },
+  "unrecomputed_common_input_hash": {
+    "valid": false,
+    "reason": "arm input snapshot or seed mismatch"
+  }
+}

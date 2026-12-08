@@ -1,0 +1,23 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-m",
+    "experiments.interventions_v142",
+    "verify",
+    "artifacts/intervention_teaching_run.json"
+  ],
+  "exit_code": 0,
+  "verification": {
+    "arms": 48,
+    "operational_authorization": false,
+    "pairs": 24,
+    "valid": true
+  },
+  "result_sha256": "bdf3449f3014858ae7046a98c780c4e01f6d407815c628a64d3a0767f33bd2ed",
+  "runner_sha256": "14669500a5f9b97081b1bfba05df275b2535900ba0a8c72606e3b1071bc647a3",
+  "engine_code_sha256": "65c66ecd7e6ed63c433eadf0b3f69e28d86828c76fa5236a01ce3ef4fe27e196",
+  "protocol_sha256": "c5919594ec2e3ed1a17bf5b15bf6e2ce4a8d8cad4a12cb3d71155048ab3a48ba",
+  "frozen_source_sha256": "f6c599317e5268059b2e0fbb32e3569f318a03db85713d51374fb3c8dbd4afa6",
+  "matches_current_frozen_source": true,
+  "scope": "Synthetic teaching fixture only; no real-model, participant, accuracy or novelty outcome"
+}

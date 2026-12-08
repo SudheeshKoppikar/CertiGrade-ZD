@@ -1,0 +1,285 @@
+{
+  "schema": "certigrade-frozen-verification-v1",
+  "version": "1.4.1",
+  "started_at": "2026-09-19T17:23:40.238884+00:00",
+  "source_sha256": "6b00087000ab62e18da7c9710b7037c91d684464be1540d95e6a91aaccea9612",
+  "source_scope": "Application, experiments, tests, tools and build/dependency metadata; documents/artifacts are generated outputs.",
+  "steps": [
+    {
+      "name": "unittest",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/run_tests.py"
+      ],
+      "started_at": "2026-09-19T17:23:40.247583+00:00",
+      "finished_at": "2026-09-19T17:25:04.055077+00:00",
+      "seconds": 83.808,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "unittest_summary.json": "8fb5e45e30a65256a64bb2256de530b744a4561f198c5a2db009931e50da81a5",
+        "unittest_source_manifest.json": "25d50be9c42e175168167d9b90704d1c363fcd8d24ca8a8ea6d881c6fa18ac50",
+        "unittest_output.txt": "b3674a30b6ac70926c11ddfe329e1854e20ed6e077e2c38c5b641c59bad65516"
+      },
+      "log": "artifacts/sync_verification_logs/unittest.txt",
+      "log_sha256": "c63c52cefc4ac0b84a3a2e9670c7d62031228eb911d8d94e719a446e312d86f4",
+      "passed": true
+    },
+    {
+      "name": "system",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/verify_system.py"
+      ],
+      "started_at": "2026-09-19T17:25:04.070765+00:00",
+      "finished_at": "2026-09-19T17:25:05.899905+00:00",
+      "seconds": 1.829,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "system_verification.json": "657dd40d8a82f20b68b61843a32bb97a98409b7b9e7f87e8faa41d53f43b833a"
+      },
+      "log": "artifacts/sync_verification_logs/system.txt",
+      "log_sha256": "a44f540c8d418627b994e6f3d15091d0e3a81a71284da85e9e7f4c9e6451fbc5",
+      "passed": true
+    },
+    {
+      "name": "exports_core",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/verify_exports.py"
+      ],
+      "started_at": "2026-09-19T17:25:05.914754+00:00",
+      "finished_at": "2026-09-19T17:25:08.046791+00:00",
+      "seconds": 2.132,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "export_readback.json": "55f5723621dd89a7613bdd0e32257d70f6d4faef5f7509056b4e8c51311198c5"
+      },
+      "log": "artifacts/sync_verification_logs/exports_core.txt",
+      "log_sha256": "fa7c3167ebadb2ca45136a02a95365386f26bf432c2320191355ffe16788ef09",
+      "passed": true
+    },
+    {
+      "name": "exports_extension",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/verify_extensions.py"
+      ],
+      "started_at": "2026-09-19T17:25:08.062791+00:00",
+      "finished_at": "2026-09-19T17:25:11.401646+00:00",
+      "seconds": 3.339,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "extension_verification.json": "2c4921395c7c1cebd2f8df47018ea957c5fd9e276fe725fd21b9f8c8fa2ae629"
+      },
+      "log": "artifacts/sync_verification_logs/exports_extension.txt",
+      "log_sha256": "77e455459ce6978160d8e14acec8a49aeca8e616bba6dfedb9bde4ae0732fb1e",
+      "passed": true
+    },
+    {
+      "name": "exports_v13",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/verify_v13.py"
+      ],
+      "started_at": "2026-09-19T17:25:11.418138+00:00",
+      "finished_at": "2026-09-19T17:25:15.310604+00:00",
+      "seconds": 3.892,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "v13_verification.json": "682b6bd5c60c03c69eeaa583de96ade343b2ce473cbaceb2f7bde50a59479669"
+      },
+      "log": "artifacts/sync_verification_logs/exports_v13.txt",
+      "log_sha256": "f943e567a6d77c09810c9c35c3ea1f1a4d3f89275e18e9774f3f79e8988abb2f",
+      "passed": true
+    },
+    {
+      "name": "exports_v14",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/verify_v14.py"
+      ],
+      "started_at": "2026-09-19T17:25:15.326337+00:00",
+      "finished_at": "2026-09-19T17:25:20.869348+00:00",
+      "seconds": 5.543,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "v14_verification.json": "80482b6219eaa425e6196643a836fc7c46a37b92337c28eff6137f6add174156"
+      },
+      "log": "artifacts/sync_verification_logs/exports_v14.txt",
+      "log_sha256": "8e090b9af84e2e236dfb34c87de2005fbd15bb46cfe98cd2ce6c5a115eda9ea4",
+      "passed": true
+    },
+    {
+      "name": "load",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/verify_load.py",
+        "--responses",
+        "200",
+        "--workers",
+        "8"
+      ],
+      "started_at": "2026-09-19T17:25:20.885986+00:00",
+      "finished_at": "2026-09-19T17:25:27.749002+00:00",
+      "seconds": 6.863,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "load_verification.json": "eb485b8b657cea299f490b43b0a4eaaaf321a1347d068e28663510a804ea7f9e"
+      },
+      "log": "artifacts/sync_verification_logs/load.txt",
+      "log_sha256": "eb485b8b657cea299f490b43b0a4eaaaf321a1347d068e28663510a804ea7f9e",
+      "passed": true
+    },
+    {
+      "name": "catalogue",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/verify_use_cases.py"
+      ],
+      "started_at": "2026-09-19T17:25:27.771111+00:00",
+      "finished_at": "2026-09-19T17:25:28.045024+00:00",
+      "seconds": 0.274,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "use_case_verification.json": "e8cad993790331a342d3331a9537a38d90cfc99bbf70a7878b68d114b71c30ae"
+      },
+      "log": "artifacts/sync_verification_logs/catalogue.txt",
+      "log_sha256": "cf00e3419129704722960638ae37083e1bc3230bdc790fb858cbebdcc232178a",
+      "passed": true
+    },
+    {
+      "name": "wheel_build",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "pip",
+        "wheel",
+        "--no-deps",
+        "--no-build-isolation",
+        "--no-cache-dir",
+        "--wheel-dir",
+        "dist",
+        "."
+      ],
+      "started_at": "2026-09-19T17:25:28.065102+00:00",
+      "finished_at": "2026-09-19T17:25:28.740796+00:00",
+      "seconds": 0.676,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "../dist/certigrade_zd-1.4.1-py3-none-any.whl": "5760c2c256b07c9a59ea81a1f6a47135d9ba2c8d72459adaae0ca349118860e0"
+      },
+      "log": "artifacts/sync_verification_logs/wheel_build.txt",
+      "log_sha256": "7e65f15ed7f600b1f766b631f22a58c23830b65fc36623a8259f6f4c0e4d0320",
+      "passed": true
+    },
+    {
+      "name": "wheel_install",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/verify_install.py",
+        "dist/certigrade_zd-1.4.1-py3-none-any.whl"
+      ],
+      "started_at": "2026-09-19T17:25:28.759357+00:00",
+      "finished_at": "2026-09-19T17:25:29.184864+00:00",
+      "seconds": 0.426,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "install_verification.json": "ce97e642bbda39ef77784540bf0ddf648134a2d78adf2d41f0868964a83f9787"
+      },
+      "log": "artifacts/sync_verification_logs/wheel_install.txt",
+      "log_sha256": "ce97e642bbda39ef77784540bf0ddf648134a2d78adf2d41f0868964a83f9787",
+      "passed": true
+    },
+    {
+      "name": "research_demo",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "experiments.workflow",
+        "demo",
+        "--out",
+        "/workspace/scratch/bf2b8176d146/sync_revision/project/certigrade/artifacts/sync_experiments_20260919T172340",
+        "--n",
+        "40"
+      ],
+      "started_at": "2026-09-19T17:25:29.204481+00:00",
+      "finished_at": "2026-09-19T17:25:34.214411+00:00",
+      "seconds": 5.01,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "sync_experiments_20260919T172340/dataset.json": "68c21e8a24b0ea3042851b520798cb6cde0d12480dd0c20ec1fa395ee9ddb3b4",
+        "sync_experiments_20260919T172340/config.json": "4d0125ffe7ba4b62f3dcbac82155e1dd36fd6a06392a917de38bc1bed61fdfbb",
+        "sync_experiments_20260919T172340/results.json": "ac453252b79175f72dc20c428996b892918db9a64bec84c52267274ebf016eb4"
+      },
+      "log": "artifacts/sync_verification_logs/research_demo.txt",
+      "log_sha256": "ab32671661ab7e5d459f31dd03b5e5cca6bc4e9f14667bdb7a76d882ac505299",
+      "passed": true
+    },
+    {
+      "name": "benchmark_demo",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "tools/v14_benchmark.py",
+        "--package",
+        "examples/dissertation_package_v14.json",
+        "--cases",
+        "examples/v14_benchmark_cases.json",
+        "--mode",
+        "demo",
+        "--output",
+        "artifacts/v14_benchmark_demo.json"
+      ],
+      "started_at": "2026-09-19T17:25:34.230977+00:00",
+      "finished_at": "2026-09-19T17:25:34.353890+00:00",
+      "seconds": 0.123,
+      "return_code": 0,
+      "error": null,
+      "source_unchanged": true,
+      "artifacts": {
+        "v14_benchmark_demo.json": "48f8f118bd8b6388c7a0cd5e92f9e08ff0eb3e8efd834857a7189d131f696934"
+      },
+      "log": "artifacts/sync_verification_logs/benchmark_demo.txt",
+      "log_sha256": "0f81e830bafe7cad4f99bb91869034d24372f8327ddbbbb0c5ec2420d1e51642",
+      "passed": true
+    },
+    {
+      "name": "javascript",
+      "command": [
+        "node",
+        "--check",
+        "<each recorded file>"
+      ],
+      "passed": true,
+      "source_unchanged": true,
+      "artifacts": {
+        "javascript_syntax_v14.json": "6af623baab791a83808a393cf0aa5d0b6d1aff05ad64bb84205593cc659bb4c0"
+      }
+    }
+  ],
+  "scope": "Local software, package and synthetic fixture verification; external acceptance is recorded separately.",
+  "finished_at": "2026-09-19T17:25:34.958347+00:00",
+  "source_unchanged": true,
+  "passed": true
+}

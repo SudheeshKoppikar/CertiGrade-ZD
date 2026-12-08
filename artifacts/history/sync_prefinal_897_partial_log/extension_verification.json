@@ -1,0 +1,346 @@
+{
+  "data_status": "SYNTHETIC SOFTWARE TEST ONLY; no real VCET marks or external ERP transmission",
+  "elapsed_seconds": 3.026,
+  "report_kinds": 9,
+  "format_combinations": 36,
+  "passed": 36,
+  "failed": 0,
+  "every_report_populated": true,
+  "checks": [
+    {
+      "check": "actual synthetic synthetic.png OCR",
+      "passed": true,
+      "word_count": 23,
+      "mean_confidence": 95.98119569565218
+    },
+    {
+      "check": "actual synthetic synthetic-scanned.pdf OCR",
+      "passed": true,
+      "word_count": 23,
+      "mean_confidence": 95.81841413043477
+    },
+    {
+      "check": "diagram retained for faculty; text worker blocked",
+      "passed": true
+    },
+    {
+      "check": "hand-reconciled all/best-of exam, absent/exempt, semester and CO denominator",
+      "expected_exam_percent": {
+        "VERIFY001": 86.0,
+        "VERIFY002": 72.0,
+        "VERIFY003": 70.0,
+        "VERIFYABS": 0.0
+      },
+      "co_attainment_percent": 75,
+      "passed": true
+    },
+    {
+      "check": "candidate appeal, withheld aggregate, fresh review/rerelease and stale ERP protection",
+      "passed": true
+    },
+    {
+      "check": "cross-course original, academic report and candidate token access blocked",
+      "passed": true
+    },
+    {
+      "check": "backup retains original bytes, academic reports and valid audit chain",
+      "passed": true
+    }
+  ],
+  "exports": [
+    {
+      "kind": "academic_exam",
+      "format": "json",
+      "row_count": 5,
+      "bytes": 2574,
+      "sha256": "12bb2fb1dde745c7af8cc7dbec98a8dfa27a4e9834124c61e9373ec9f8d7a40e",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_exam",
+      "format": "csv",
+      "row_count": 5,
+      "bytes": 331,
+      "sha256": "83a269bba24e27a034484e32272eea7fefcf6aaae0c98304aaefd8268490f88f",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_exam",
+      "format": "xlsx",
+      "row_count": 5,
+      "bytes": 2819,
+      "sha256": "59443cc878e8564a7f33649910b88e6359913680067d49a0b01c2289334cf864",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_exam",
+      "format": "pdf",
+      "row_count": 5,
+      "bytes": 24711,
+      "sha256": "9dab90fa849e942aa8ef7765a2b181ef020eab34cb89e44fea1a2ce60cbdfbee",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_course",
+      "format": "json",
+      "row_count": 5,
+      "bytes": 2619,
+      "sha256": "883d25bca1dcb04d1c066bc9eb2cfd2dd3713dbe4ae22f77127904096d57d36d",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_course",
+      "format": "csv",
+      "row_count": 5,
+      "bytes": 368,
+      "sha256": "6a6d07c275dc52cde2fdb861151e5fe1406627e2ff938a09d46abb6aa9e6eb05",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_course",
+      "format": "xlsx",
+      "row_count": 5,
+      "bytes": 2832,
+      "sha256": "e84e5c79851e09e482a9a3b0a4b0b35388d4dbc057e1162f1993b47db9c1228a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_course",
+      "format": "pdf",
+      "row_count": 5,
+      "bytes": 24741,
+      "sha256": "82780b77d172764ab7dfeb177627fffac325a0cf26152c251362f6d770363d3a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_semester",
+      "format": "json",
+      "row_count": 5,
+      "bytes": 2705,
+      "sha256": "71b3fb0509cc7be555bb55315a108f7ee89607ed181827a0a088d5fb01c7fa66",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_semester",
+      "format": "csv",
+      "row_count": 5,
+      "bytes": 336,
+      "sha256": "20d025b04b72b5f716c566cc715856b617a063337772753f43207f41dd028853",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_semester",
+      "format": "xlsx",
+      "row_count": 5,
+      "bytes": 2814,
+      "sha256": "8632d1b74cb219f7c19888e7d2af4de265bbea57149080b32196910dfa6c0592",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_semester",
+      "format": "pdf",
+      "row_count": 5,
+      "bytes": 24737,
+      "sha256": "a45421b29935bd3eee4dcdde0fa55c9a1e2a56cbd6aa71e838bfd9d3cf44fe86",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_co",
+      "format": "json",
+      "row_count": 2,
+      "bytes": 2034,
+      "sha256": "ae5fc2f52d82e21907c7dd3aa44ae69d3373c6ab3db35ed7b354b223024f5a40",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_co",
+      "format": "csv",
+      "row_count": 2,
+      "bytes": 270,
+      "sha256": "6164d42b758839fe312f4438450b5893ad09b158257c07aeb7e256512f6af1ba",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_co",
+      "format": "xlsx",
+      "row_count": 2,
+      "bytes": 2733,
+      "sha256": "f2b208a6db091bcd7ab183fa5e3406383ea348ae2db241f806805d8435dbb875",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_co",
+      "format": "pdf",
+      "row_count": 2,
+      "bytes": 23799,
+      "sha256": "1b76d8a428a6028c4aa77a453372556820353a59f5e1b1f5a262f812424e00c0",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_co_detail",
+      "format": "json",
+      "row_count": 10,
+      "bytes": 4213,
+      "sha256": "71676fdb6ad3fdf9fee1cd1e4abb5b7dc223a7be1376296cf6134a58a7f1be9b",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_co_detail",
+      "format": "csv",
+      "row_count": 10,
+      "bytes": 634,
+      "sha256": "2727eb2b15d88ce6393c9e23da25dba4fb3a01bb6f2947eda548b045ba62bae2",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_co_detail",
+      "format": "xlsx",
+      "row_count": 10,
+      "bytes": 3082,
+      "sha256": "6bb4fa78bad972a7b9354c7889471c0b0645dad0583106b809bfa1de56390a00",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_co_detail",
+      "format": "pdf",
+      "row_count": 10,
+      "bytes": 25962,
+      "sha256": "31f18106fa7ae0378bb5b5745ff7a8a646ceaa0c2e8f3029743c772deace3a80",
+      "read_back": "passed"
+    },
+    {
+      "kind": "ingestion_register",
+      "format": "json",
+      "row_count": 3,
+      "bytes": 2056,
+      "sha256": "5a686acfb8c2ec8883fae88564a5727cfdb52bc9cd897a1abe3a389d7186fbfd",
+      "read_back": "passed"
+    },
+    {
+      "kind": "ingestion_register",
+      "format": "csv",
+      "row_count": 3,
+      "bytes": 662,
+      "sha256": "6bb4d33d12bcb695a51e5856786c0eff0fe753264bffd90f7bbe81b1f978a5ed",
+      "read_back": "passed"
+    },
+    {
+      "kind": "ingestion_register",
+      "format": "xlsx",
+      "row_count": 3,
+      "bytes": 2638,
+      "sha256": "fbd38c08ea47b1476bc7dc127d93aca32518b80f750c2f1287a2f55f2f47d5b6",
+      "read_back": "passed"
+    },
+    {
+      "kind": "ingestion_register",
+      "format": "pdf",
+      "row_count": 3,
+      "bytes": 23702,
+      "sha256": "f7cea15195d305cfd0404c433ca0fd25dece904528abde962a3dac022bbf7cda",
+      "read_back": "passed"
+    },
+    {
+      "kind": "transcription_audit",
+      "format": "json",
+      "row_count": 10,
+      "bytes": 5395,
+      "sha256": "488d7fab5e56b82e92c93644697bf58d0a342d238aa834a9e044d6064140f3b8",
+      "read_back": "passed"
+    },
+    {
+      "kind": "transcription_audit",
+      "format": "csv",
+      "row_count": 10,
+      "bytes": 1645,
+      "sha256": "b9281d9da663f4ed8b539d4f8166e5f3ea6769a1c82e36cb264c21175e36473d",
+      "read_back": "passed"
+    },
+    {
+      "kind": "transcription_audit",
+      "format": "xlsx",
+      "row_count": 10,
+      "bytes": 3081,
+      "sha256": "1e497babf3713ed3336e640b98344cc4010722f0858b442721f0db88d38ed20d",
+      "read_back": "passed"
+    },
+    {
+      "kind": "transcription_audit",
+      "format": "pdf",
+      "row_count": 10,
+      "bytes": 26503,
+      "sha256": "b7512e7c52f2ccac5e9705eeab709c4cbbb2057941e82d0185c4fa9171b12922",
+      "read_back": "passed"
+    },
+    {
+      "kind": "integration_outbox",
+      "format": "json",
+      "row_count": 2,
+      "bytes": 1240,
+      "sha256": "6cfd6c95aeee0027769f7f72d4c7bc1fc86c2513fabc8eda9d0e4b5cefd2f145",
+      "read_back": "passed"
+    },
+    {
+      "kind": "integration_outbox",
+      "format": "csv",
+      "row_count": 2,
+      "bytes": 402,
+      "sha256": "a9bfeb4ce88a4543e4a38963e83e19f9a73e09d8dc7f654ab2881f773bb817c2",
+      "read_back": "passed"
+    },
+    {
+      "kind": "integration_outbox",
+      "format": "xlsx",
+      "row_count": 2,
+      "bytes": 2450,
+      "sha256": "571a701460ea2601195af6e225909268d6551b97dccf73947ea206cdd836217f",
+      "read_back": "passed"
+    },
+    {
+      "kind": "integration_outbox",
+      "format": "pdf",
+      "row_count": 2,
+      "bytes": 23403,
+      "sha256": "bf9437376d335680fc7fbf5e3447858685cb8ea6e7e86599669efa4951609c44",
+      "read_back": "passed"
+    },
+    {
+      "kind": "candidate_requests",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 965,
+      "sha256": "fc7b9455ed7ab9750574c6640cd15ed4008adb8bfc33d7cdb8df2e757015c96a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "candidate_requests",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 291,
+      "sha256": "605c3b66f8aa1797877a0abe12ca106225822a76d2aa2d00488de9dff4acadc6",
+      "read_back": "passed"
+    },
+    {
+      "kind": "candidate_requests",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2333,
+      "sha256": "dfffcc97e20e20a14e042c875177b2c4b093eae90c203a87cba481cae3390e76",
+      "read_back": "passed"
+    },
+    {
+      "kind": "candidate_requests",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23194,
+      "sha256": "581b255f8fe078c2515cdbb81bd6ef7359a2674ef740617b191db55ce8ff641a",
+      "read_back": "passed"
+    }
+  ],
+  "readers": {
+    "python": "3.12.14",
+    "openpyxl": "3.1.5",
+    "pypdf": "6.10.0"
+  },
+  "limits": "OCR uses clean generated English print, not handwriting. PDF read-back checks text and record count, not every visual property. No live model, browser interaction, real ERP or VCET policy acceptance is asserted."
+}

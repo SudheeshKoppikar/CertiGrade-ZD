@@ -1,0 +1,73 @@
+{
+  "recorded_at": "2026-09-19T17:25:34.363082+00:00",
+  "scope": "Node syntax only; no rendered GUI interaction.",
+  "files": [
+    {
+      "file": "certigrade/static/app.js",
+      "sha256": "b1a6e1c4091862241d60c2076b85b2c4fe21b960fec2f52f413a7ae88b46e7a1",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "certigrade/static/assurance_ui.js",
+      "sha256": "860c5eeb66150f6c2ee85f60a1bb59bb0b2e315bfaf36acbf1a88d54708c32e1",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "certigrade/static/curriculum_ui.js",
+      "sha256": "574fed303559f41ac198ddbeb1d2098c11015df997cd3ce80850ed2036397c5a",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "certigrade/static/extension_ui.js",
+      "sha256": "af11c39c4c23eccb379a7f3efde5b88fb0b65d8d69327d7e0d3dd229aeeeb90a",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "certigrade/static/research_ui.js",
+      "sha256": "cb495ad4824b9b3b379ac39cbe93be61105c993730323e08ac6fb70787fff1fb",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "certigrade/static/selective_ui.js",
+      "sha256": "8afb0d297db5d392fb44c28d94366d427f0cdb89b973446c2ff3964bbd5a9ee2",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "certigrade/static/study_ui.js",
+      "sha256": "d44526706da4f9513a46fcf032315d64dd675dd9046ca82df6f78e5ef9da7d93",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "certigrade/static/v13_ui.js",
+      "sha256": "0add79943429dc200ffb7b63b4295e8f3c304fb3d3d66a88bc609387e20d48d9",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "tools/browser_extension_smoke.mjs",
+      "sha256": "4413256fe23d301506dc078337a5919fb09e799a37c50c1d7d7233c5791edc9e",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "tools/browser_smoke.mjs",
+      "sha256": "77f217126952cca2860b81968f5ea99f0b4510fba047c737ebe2b29474c49862",
+      "passed": true,
+      "error": ""
+    },
+    {
+      "file": "tools/browser_v14_smoke.mjs",
+      "sha256": "1292ee62d4a02fbd0f6e42991fa2d490a2f85929e4bee441f0c8f0a410159c02",
+      "passed": true,
+      "error": ""
+    }
+  ],
+  "passed": true
+}

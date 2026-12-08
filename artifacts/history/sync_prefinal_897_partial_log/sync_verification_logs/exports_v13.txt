@@ -1,0 +1,1 @@
+48/48 v1.3 report-format checks passed. Evidence: /workspace/scratch/bf2b8176d146/sync_revision/project/certigrade/artifacts/v13_verification.json

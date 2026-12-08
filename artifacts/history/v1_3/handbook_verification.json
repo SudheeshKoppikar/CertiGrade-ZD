@@ -1,0 +1,645 @@
+{
+  "application_version": "1.3.0",
+  "completed_at": "2026-09-19T13:10:14.752156+00:00",
+  "pages": 116,
+  "original_render_pages_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118
+  ],
+  "second_render_changed_pages_visually_inspected": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    62,
+    63,
+    64,
+    72,
+    73,
+    74,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116
+  ],
+  "final_changed_pages_visually_inspected": [
+    57,
+    58
+  ],
+  "final_unchanged_exact_word_text_and_coordinates_excluding_footer": {
+    "1": {
+      "render": "v13_handbook_release",
+      "page": 1
+    },
+    "2": {
+      "render": "v13_handbook_release",
+      "page": 2
+    },
+    "3": {
+      "render": "v13_handbook_release",
+      "page": 3
+    },
+    "4": {
+      "render": "v13_handbook_release",
+      "page": 4
+    },
+    "5": {
+      "render": "v13_handbook_release",
+      "page": 5
+    },
+    "6": {
+      "render": "v13_handbook_release",
+      "page": 6
+    },
+    "7": {
+      "render": "v13_handbook_release",
+      "page": 7
+    },
+    "8": {
+      "render": "v13_handbook_release",
+      "page": 8
+    },
+    "9": {
+      "render": "v13_handbook_release",
+      "page": 9
+    },
+    "10": {
+      "render": "v13_handbook_release",
+      "page": 10
+    },
+    "11": {
+      "render": "v13_handbook_release",
+      "page": 11
+    },
+    "12": {
+      "render": "v13_handbook_release",
+      "page": 12
+    },
+    "13": {
+      "render": "v13_handbook_release",
+      "page": 13
+    },
+    "14": {
+      "render": "v13_handbook_release",
+      "page": 14
+    },
+    "15": {
+      "render": "v13_handbook_release",
+      "page": 15
+    },
+    "16": {
+      "render": "v13_handbook_release",
+      "page": 16
+    },
+    "17": {
+      "render": "v13_handbook_release",
+      "page": 17
+    },
+    "18": {
+      "render": "v13_handbook_release",
+      "page": 18
+    },
+    "19": {
+      "render": "v13_handbook_release",
+      "page": 19
+    },
+    "20": {
+      "render": "v13_handbook_release",
+      "page": 20
+    },
+    "21": {
+      "render": "v13_handbook_release",
+      "page": 21
+    },
+    "22": {
+      "render": "v13_handbook_release",
+      "page": 22
+    },
+    "23": {
+      "render": "v13_handbook_release",
+      "page": 23
+    },
+    "24": {
+      "render": "v13_handbook_release",
+      "page": 24
+    },
+    "25": {
+      "render": "v13_handbook_release",
+      "page": 25
+    },
+    "26": {
+      "render": "v13_handbook_release",
+      "page": 26
+    },
+    "27": {
+      "render": "v13_handbook_release",
+      "page": 27
+    },
+    "28": {
+      "render": "v13_handbook_release",
+      "page": 28
+    },
+    "29": {
+      "render": "v13_handbook_release",
+      "page": 29
+    },
+    "30": {
+      "render": "v13_handbook_release",
+      "page": 30
+    },
+    "31": {
+      "render": "v13_handbook_release",
+      "page": 31
+    },
+    "32": {
+      "render": "v13_handbook_release",
+      "page": 32
+    },
+    "33": {
+      "render": "v13_handbook_release",
+      "page": 33
+    },
+    "34": {
+      "render": "v13_handbook_release",
+      "page": 34
+    },
+    "35": {
+      "render": "v13_handbook_release",
+      "page": 35
+    },
+    "36": {
+      "render": "v13_handbook_release",
+      "page": 36
+    },
+    "37": {
+      "render": "v13_handbook_release",
+      "page": 37
+    },
+    "38": {
+      "render": "v13_handbook_release",
+      "page": 38
+    },
+    "39": {
+      "render": "v13_handbook_release",
+      "page": 39
+    },
+    "40": {
+      "render": "v13_handbook_release",
+      "page": 40
+    },
+    "41": {
+      "render": "v13_handbook_release",
+      "page": 41
+    },
+    "42": {
+      "render": "v13_handbook_release",
+      "page": 42
+    },
+    "43": {
+      "render": "v13_handbook_release",
+      "page": 43
+    },
+    "44": {
+      "render": "v13_handbook_release",
+      "page": 44
+    },
+    "45": {
+      "render": "v13_handbook_release",
+      "page": 45
+    },
+    "46": {
+      "render": "v13_handbook_release",
+      "page": 46
+    },
+    "47": {
+      "render": "v13_handbook_release",
+      "page": 47
+    },
+    "48": {
+      "render": "v13_handbook_release",
+      "page": 48
+    },
+    "49": {
+      "render": "v13_handbook_release",
+      "page": 49
+    },
+    "50": {
+      "render": "v13_handbook_release",
+      "page": 50
+    },
+    "51": {
+      "render": "v13_handbook_release",
+      "page": 51
+    },
+    "52": {
+      "render": "v13_handbook_release",
+      "page": 52
+    },
+    "53": {
+      "render": "v13_handbook_release",
+      "page": 53
+    },
+    "54": {
+      "render": "v13_handbook_release",
+      "page": 54
+    },
+    "55": {
+      "render": "v13_handbook_release",
+      "page": 55
+    },
+    "56": {
+      "render": "v13_handbook_release",
+      "page": 56
+    },
+    "59": {
+      "render": "v13_handbook_release",
+      "page": 59
+    },
+    "60": {
+      "render": "v13_handbook_release",
+      "page": 60
+    },
+    "61": {
+      "render": "v13_handbook_release",
+      "page": 61
+    },
+    "62": {
+      "render": "v13_handbook_release",
+      "page": 62
+    },
+    "63": {
+      "render": "v13_handbook_release",
+      "page": 63
+    },
+    "64": {
+      "render": "v13_handbook_release",
+      "page": 64
+    },
+    "65": {
+      "render": "v13_handbook_release",
+      "page": 65
+    },
+    "66": {
+      "render": "v13_handbook_release",
+      "page": 66
+    },
+    "67": {
+      "render": "v13_handbook_release",
+      "page": 67
+    },
+    "68": {
+      "render": "v13_handbook_release",
+      "page": 68
+    },
+    "69": {
+      "render": "v13_handbook_release",
+      "page": 69
+    },
+    "70": {
+      "render": "v13_handbook_release",
+      "page": 70
+    },
+    "71": {
+      "render": "v13_handbook_release",
+      "page": 71
+    },
+    "72": {
+      "render": "v13_handbook_release",
+      "page": 72
+    },
+    "73": {
+      "render": "v13_handbook_release",
+      "page": 73
+    },
+    "74": {
+      "render": "v13_handbook_release",
+      "page": 74
+    },
+    "75": {
+      "render": "v13_handbook_release",
+      "page": 75
+    },
+    "76": {
+      "render": "v13_handbook_release",
+      "page": 76
+    },
+    "77": {
+      "render": "v13_handbook_release",
+      "page": 77
+    },
+    "78": {
+      "render": "v13_handbook_release",
+      "page": 78
+    },
+    "79": {
+      "render": "v13_handbook_release",
+      "page": 79
+    },
+    "80": {
+      "render": "v13_handbook_release",
+      "page": 80
+    },
+    "81": {
+      "render": "v13_handbook_release",
+      "page": 81
+    },
+    "82": {
+      "render": "v13_handbook_release",
+      "page": 82
+    },
+    "83": {
+      "render": "v13_handbook_release",
+      "page": 83
+    },
+    "84": {
+      "render": "v13_handbook_release",
+      "page": 84
+    },
+    "85": {
+      "render": "v13_handbook_release",
+      "page": 85
+    },
+    "86": {
+      "render": "v13_handbook_release",
+      "page": 86
+    },
+    "87": {
+      "render": "v13_handbook_release",
+      "page": 87
+    },
+    "88": {
+      "render": "v13_handbook_release",
+      "page": 88
+    },
+    "89": {
+      "render": "v13_handbook_release",
+      "page": 89
+    },
+    "90": {
+      "render": "v13_handbook_release",
+      "page": 90
+    },
+    "91": {
+      "render": "v13_handbook_release",
+      "page": 91
+    },
+    "92": {
+      "render": "v13_handbook_release",
+      "page": 92
+    },
+    "93": {
+      "render": "v13_handbook_release",
+      "page": 93
+    },
+    "94": {
+      "render": "v13_handbook_release",
+      "page": 94
+    },
+    "95": {
+      "render": "v13_handbook_release",
+      "page": 95
+    },
+    "96": {
+      "render": "v13_handbook_release",
+      "page": 96
+    },
+    "97": {
+      "render": "v13_handbook_release",
+      "page": 97
+    },
+    "98": {
+      "render": "v13_handbook_release",
+      "page": 98
+    },
+    "99": {
+      "render": "v13_handbook_release",
+      "page": 99
+    },
+    "100": {
+      "render": "v13_handbook_release",
+      "page": 100
+    },
+    "101": {
+      "render": "v13_handbook_release",
+      "page": 101
+    },
+    "102": {
+      "render": "v13_handbook_release",
+      "page": 102
+    },
+    "103": {
+      "render": "v13_handbook_release",
+      "page": 103
+    },
+    "104": {
+      "render": "v13_handbook_release",
+      "page": 104
+    },
+    "105": {
+      "render": "v13_handbook_release",
+      "page": 105
+    },
+    "106": {
+      "render": "v13_handbook_release",
+      "page": 106
+    },
+    "107": {
+      "render": "v13_handbook_release",
+      "page": 107
+    },
+    "108": {
+      "render": "v13_handbook_release",
+      "page": 108
+    },
+    "109": {
+      "render": "v13_handbook_release",
+      "page": 109
+    },
+    "110": {
+      "render": "v13_handbook_release",
+      "page": 110
+    },
+    "111": {
+      "render": "v13_handbook_release",
+      "page": 111
+    },
+    "112": {
+      "render": "v13_handbook_release",
+      "page": 112
+    },
+    "113": {
+      "render": "v13_handbook_release",
+      "page": 113
+    },
+    "114": {
+      "render": "v13_handbook_release",
+      "page": 114
+    },
+    "115": {
+      "render": "v13_handbook_release",
+      "page": 115
+    },
+    "116": {
+      "render": "v13_handbook_release",
+      "page": 116
+    }
+  },
+  "resolved": [
+    "Course plan heading and opening code kept together",
+    "API endpoint kept with request body",
+    "Single-line command kept with its instruction without binding unrelated prose",
+    "Sparse delivery closing page removed",
+    "Source identifier column widened",
+    "Numeric count table widths corrected"
+  ],
+  "remaining_layout_defects": [],
+  "scope": "Visual QA of implementation handbook PDF/DOCX. This does not validate browser GUI rendering or every generated report layout.",
+  "deliverable_sha256": {
+    "pdf": "0fa9cf773a1fea911abec76c0c5b463e13017889d474c86a7c7b803d807ffa27",
+    "docx": "5a36fe55cabb8b2036b1d263eefc0ad2bf63c34351d61c8fcd8ee81f3b4d0f5d"
+  }
+}

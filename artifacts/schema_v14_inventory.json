@@ -1,0 +1,8 @@
+{
+  "tables": 96,
+  "columns": 759,
+  "foreign_key_columns": 234,
+  "triggers": 234,
+  "schema_objects": 349,
+  "report_kinds": 53
+}

@@ -1,0 +1,60 @@
+{
+  "test_type": "JavaScript syntax, not browser execution",
+  "results": [
+    {
+      "path": "certigrade/static/app.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "certigrade/static/assurance_ui.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "certigrade/static/curriculum_ui.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "certigrade/static/extension_ui.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "certigrade/static/research_ui.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "certigrade/static/selective_ui.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "certigrade/static/study_ui.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "certigrade/static/v13_ui.js",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "tools/browser_extension_smoke.mjs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "tools/browser_smoke.mjs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "path": "tools/browser_v14_smoke.mjs",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

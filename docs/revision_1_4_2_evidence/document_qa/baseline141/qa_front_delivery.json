@@ -1,0 +1,288 @@
+{
+  "reviewer": "dissertation_sync_review",
+  "review_utc": "2026-09-19T18:28:01.918340+00:00",
+  "artifact": "/workspace/scratch/bf2b8176d146/sync_revision/editorial/render_delivery/CertiGrade-ZD_Report.pdf",
+  "sha256": "e2c8aad20d78f8e3f50c342f13509edda71a2b2440974c794ae4c5aed7d422d8",
+  "pdf_page_count": 292,
+  "scope": {
+    "first_pdf_page": 1,
+    "last_pdf_page": 75,
+    "coverage_count": 75
+  },
+  "status": "PASS: no material visual defects remaining in assigned pages",
+  "independent_visual_review": {
+    "method": "Viewed each listed final-delivery page PNG individually at original full-page resolution using view_image. Inspected legibility, clipping, figures, formulas, tables, captions, headers and footers. Image calls were batched only for tool efficiency; each page was inspected separately.",
+    "pages": [
+      2,
+      3,
+      4,
+      10,
+      11,
+      13,
+      17,
+      18,
+      19,
+      20,
+      23,
+      24,
+      29,
+      30,
+      32,
+      36,
+      38,
+      39,
+      41,
+      45,
+      47,
+      48,
+      53,
+      54,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "count": 41,
+    "page_png_sha256": {
+      "2": "5b47a41922f3ac0fedc184949735526a654f3a7a70843b61ab8348165553722c",
+      "3": "508981ee884b2cccf11bc93fe641967f00c94d8932771bbc4adab6dbe408332b",
+      "4": "eb6e55f5d0eb4215433c5c5e55792ce12c43a92a37cd7c80f548c740dbe2a114",
+      "10": "0606117b395a6941b42681638667f552cf2dd23eb86d6f7098b0a2a715150092",
+      "11": "1bec46420ae08a762196a8cb5d772e29006972ceffea4d355aad21564f326825",
+      "13": "16438c17f8ad227d876be2adeab7019ab4f68c39602dccfb9f937f1d66906479",
+      "17": "3dd4691f4dec9f50d7fd44f2fe4a445f87e7140fd8eb93d7a74bd0f09ce7a5c3",
+      "18": "7afb0f96e74246dbb5b3e3a8bec282c7048c0a36446e3c3231914b655303b93a",
+      "19": "932fe5a1fc76b5cfb933232197fd7a767d0fe2c2fc57fc563c5d7798de5dce7e",
+      "20": "c36eab6f9afd043562574ef509960bc25f44b13a63d6000394a02387bae13ba8",
+      "23": "a0e5e3ac69d348ed3699388d93305e98acb77225a51194a1ecb208fed24f9337",
+      "24": "78b9fb352672f17f0d20b16cecbf65451e16bb90f0b3558dbff72ee38cdb8335",
+      "29": "76ce80f27ddbd7c7187617abf366d94f32d7774b8c8454800ed4921347ab0fb9",
+      "30": "1914a5fc35b70d516dd90c287683f8850bc833fc931c559c78874a4d7f2e238f",
+      "32": "b5fc0673cc13d95cf46d5fa91323c5e8fd996f9eaaf19b8e26fc9985e8ee9eb2",
+      "36": "acc2d20ecaea5d116926be460829125acc0ab761c31efa35e2e4b8428bd214c8",
+      "38": "72cf23a820fca66fbf0cb2d3362c5170a4e624ace51aa4388f88e1789ec144c8",
+      "39": "2e9ef96b728bf403af071d4a78bd74101a87e082ae7f64c0f228217200a55f0a",
+      "41": "01e8b9e88dbf8698a0ee6204cd8e88723f0c1c61baacdfdebc8abe9c820ff440",
+      "45": "1bc77725abdb8f3c8fb0204558133167caf17021f279ca9acfeb7b6eaa9ef83a",
+      "47": "3ba4c9563c60bbfb55edbf8ce1d136b280e6887c296f01dfec813c054bb6e2a2",
+      "48": "0020834fbf8484c0f500c905281277a1193e1354bbda7246916cf60cabf5c20c",
+      "53": "4eac7d289e34672a5e7d8285e958b64f6eed6973342ba7a5fd1bb7fff157a512",
+      "54": "8647b9e569444a9795ffdb3bddd1b6003dd1079e34b09951dcd4ec539f376f22",
+      "58": "b4405c981f74a84e971be68a8db106513c63067dadc8034bd6097b9c0ecafa71",
+      "59": "393268b77d3de3f819fdd50c9f18bab966d045fe84b599faa6f29443fd80d6b2",
+      "60": "78f4a119f9f702fcf9ecabc78a05ff342a816de00539ce2518409c974e299268",
+      "61": "b0c7d03589a546c53f50ee27ba01597add3181277a981d4ab736911037ad5895",
+      "62": "32f4e3c4972b8e0df59e2a924c4d0018272fbd292f6a46871f7ef8818483eab9",
+      "63": "955e9300065070deb78881535b55e75c97455a56fd7dca775af3e4928539ccb6",
+      "64": "e8723638b194fecd78dde9b22a66186345e785dbc12b0699a291551ac5e93541",
+      "65": "e6f010329ed7ad4fd7be37c034efa88104decb57ae7f476d229aa26668d91e49",
+      "66": "79245c77893a065375a2f0c22daee6f6e2bc7fe36c18eb85a9acb9ae379549da",
+      "67": "da51d1d714dc03fca32a140be497ae5b0448aa51b304b67180e20fcf5c5a0fa1",
+      "68": "f1a2ba87de959abfdf35b603d299184461fc059cd926c2e9429c74d238951bce",
+      "69": "42b0ae050cffa25db9ea5735f211eafe06ac55f7a6748c058c1e244d873cd12d",
+      "71": "5e8a127d1c01d304714d992973f56cff5b45f2e38ec5705ae6cb170f7fe1b9ba",
+      "72": "807844065c08a9364de708afa04a41f1524842898c5c0a9ed3ed479a0cd041de",
+      "73": "f2f9cb9ffbec459f780ca5c13e8c88f225c0c120567b85b68454eed182d4a65c",
+      "74": "55987520a1688f2fa652a39aa6d3bef57482862f3e582af50525b347388a9ece",
+      "75": "60ab92d7fe22d888fa2af28b8dba3f16f12e71104e46001fb13b162c0f014dce"
+    }
+  },
+  "reused_prior_review": {
+    "method": "Exact fitz RGB page-body pixels at 108 dpi, excluding only the bottom 60 pt footer band; footer numbering checked separately by final page map. Supports cross-page equivalence after removal of empty heading pages.",
+    "comparison_manifest": "/workspace/scratch/bf2b8176d146/sync_revision/editorial/delivery_page_comparison.json",
+    "comparison_manifest_sha256": "007ffc2c940f50b32da878ccc7338cca991541f75711c227566defc82bc465bb",
+    "prior_pdf_sha256": "08e89800f31cccedee11ff5a1491a7c29d25fa61f829c28097767d16b9824f64",
+    "prior_review_manifest": "/workspace/scratch/bf2b8176d146/sync_revision/editorial/qa_front_verified.json",
+    "prior_review_manifest_sha256": "0407014406335e702871cb7b525197f3e1be0732f215e3c07aa86a1653044db2",
+    "original_review_manifest": "/workspace/scratch/bf2b8176d146/sync_revision/editorial/qa_front.json",
+    "original_review_manifest_sha256": "225798d3bf96720f102b1131b5f363c215295c2a88b5472c219572ee35915c34",
+    "final_page_to_prior_reviewed_page": {
+      "1": [
+        1
+      ],
+      "5": [
+        5
+      ],
+      "6": [
+        6
+      ],
+      "7": [
+        7
+      ],
+      "8": [
+        8
+      ],
+      "9": [
+        9
+      ],
+      "12": [
+        12
+      ],
+      "14": [
+        14
+      ],
+      "15": [
+        15
+      ],
+      "16": [
+        16
+      ],
+      "21": [
+        21
+      ],
+      "22": [
+        22
+      ],
+      "25": [
+        25
+      ],
+      "26": [
+        26
+      ],
+      "27": [
+        27
+      ],
+      "28": [
+        28
+      ],
+      "31": [
+        31
+      ],
+      "33": [
+        33
+      ],
+      "34": [
+        34
+      ],
+      "35": [
+        35
+      ],
+      "37": [
+        37
+      ],
+      "40": [
+        40
+      ],
+      "42": [
+        42
+      ],
+      "43": [
+        43
+      ],
+      "44": [
+        44
+      ],
+      "46": [
+        46
+      ],
+      "49": [
+        49
+      ],
+      "50": [
+        50
+      ],
+      "51": [
+        51
+      ],
+      "52": [
+        52
+      ],
+      "55": [
+        55
+      ],
+      "56": [
+        56
+      ],
+      "57": [
+        57
+      ],
+      "70": [
+        70
+      ]
+    },
+    "count": 34,
+    "qualification": "These 34 pages reuse the prior full-page visual review on exact matching page-body pixels. Footer numbering equivalence is recorded by the release page-map check, not inferred from the excluded footer band."
+  },
+  "resolved_material_items_checked": [
+    {
+      "pages": [
+        3
+      ],
+      "result": "Approval/signature fields fit without underscore wrap."
+    },
+    {
+      "pages": [
+        13
+      ],
+      "result": "TOC preserves alpha in the alpha-cut inconsistency entry and now gives page 21."
+    },
+    {
+      "pages": [
+        23,
+        24
+      ],
+      "result": "List-of-tables math and corrected report captions are legible."
+    },
+    {
+      "pages": [
+        40,
+        41,
+        65,
+        66
+      ],
+      "result": "Previously separated table captions now accompany their tables; page 40 body-equivalent to prior corrected review."
+    },
+    {
+      "pages": [
+        45
+      ],
+      "result": "Mean accents display as bars in the checked notation."
+    },
+    {
+      "pages": [
+        46
+      ],
+      "result": "Corrected exact empirical-bootstrap wording preserved through body equivalence."
+    },
+    {
+      "pages": [
+        53
+      ],
+      "result": "Probability formula fits completely and is legible."
+    },
+    {
+      "pages": [
+        58,
+        60,
+        62,
+        65,
+        66,
+        68
+      ],
+      "result": "Literature table first numbered records and headers are retained."
+    },
+    {
+      "pages": [
+        66
+      ],
+      "result": "All five table headings clearly present. Earlier missing-header concern was a withdrawn false positive."
+    }
+  ],
+  "remaining_material_defects": [],
+  "limitations": [
+    "This manifest certifies visual QA coverage for PDF pages 1\u201375 only; it does not claim whole-document or software acceptance testing."
+  ]
+}

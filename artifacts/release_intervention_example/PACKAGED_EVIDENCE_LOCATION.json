@@ -1,0 +1,15 @@
+{
+  "reason": "Retain executed evidence without occupying the student guide first-run output filename. Bytes are unchanged; historical recorded command paths describe original execution.",
+  "files": [
+    {
+      "original_execution_path": "artifacts/intervention_teaching_run.json",
+      "packaged_evidence_path": "artifacts/release_intervention_example/intervention_teaching_run.json",
+      "sha256": "bdf3449f3014858ae7046a98c780c4e01f6d407815c628a64d3a0767f33bd2ed"
+    },
+    {
+      "original_execution_path": "artifacts/intervention_teaching_verification.json",
+      "packaged_evidence_path": "artifacts/release_intervention_example/intervention_teaching_verification.json",
+      "sha256": "f63ca3d19a6a3e53802f4e0072a0cbb4f59cf410a681bbfdb0545417c84f4502"
+    }
+  ]
+}

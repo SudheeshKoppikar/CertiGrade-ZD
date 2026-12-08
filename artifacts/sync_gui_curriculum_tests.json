@@ -1,0 +1,9 @@
+{
+  "command": "python -m unittest tests.test_curriculum_v14 tests.test_retrieval tests.test_web -q",
+  "test_count": 132,
+  "curriculum_test_count": 60,
+  "status": "passed",
+  "browser_acceptance": "not_run",
+  "model_quality_acceptance": "not_claimed",
+  "scope": "synthetic regression, actual loopback HTTP, actual local parser and fixture model HTTP adapter"
+}

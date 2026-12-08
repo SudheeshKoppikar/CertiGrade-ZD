@@ -1,0 +1,411 @@
+{
+  "data_status": "SYNTHETIC SOFTWARE TEST ONLY; no real VCET marks",
+  "report_kinds": 14,
+  "format_combinations": 56,
+  "passed": 56,
+  "failed": 0,
+  "every_report_populated": true,
+  "workflow": "two reviews, adjudication/release, appeal, two fresh reviews, independent moderator, rerelease",
+  "readers": {
+    "python": "3.12.14",
+    "openpyxl": "3.1.5",
+    "pypdf": "6.10.0",
+    "csv": "Python standard library",
+    "json": "Python standard library"
+  },
+  "checks": [
+    {
+      "kind": "marks",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 987,
+      "read_back": "passed"
+    },
+    {
+      "kind": "marks",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 193,
+      "read_back": "passed"
+    },
+    {
+      "kind": "marks",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2407,
+      "read_back": "passed"
+    },
+    {
+      "kind": "marks",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23261,
+      "read_back": "passed"
+    },
+    {
+      "kind": "provisional",
+      "format": "json",
+      "row_count": 5,
+      "bytes": 2368,
+      "read_back": "passed"
+    },
+    {
+      "kind": "provisional",
+      "format": "csv",
+      "row_count": 5,
+      "bytes": 570,
+      "read_back": "passed"
+    },
+    {
+      "kind": "provisional",
+      "format": "xlsx",
+      "row_count": 5,
+      "bytes": 2691,
+      "read_back": "passed"
+    },
+    {
+      "kind": "provisional",
+      "format": "pdf",
+      "row_count": 5,
+      "bytes": 24575,
+      "read_back": "passed"
+    },
+    {
+      "kind": "feedback",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 848,
+      "read_back": "passed"
+    },
+    {
+      "kind": "feedback",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 148,
+      "read_back": "passed"
+    },
+    {
+      "kind": "feedback",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2348,
+      "read_back": "passed"
+    },
+    {
+      "kind": "feedback",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23199,
+      "read_back": "passed"
+    },
+    {
+      "kind": "moderation",
+      "format": "json",
+      "row_count": 6,
+      "bytes": 3059,
+      "read_back": "passed"
+    },
+    {
+      "kind": "moderation",
+      "format": "csv",
+      "row_count": 6,
+      "bytes": 1159,
+      "read_back": "passed"
+    },
+    {
+      "kind": "moderation",
+      "format": "xlsx",
+      "row_count": 6,
+      "bytes": 2773,
+      "read_back": "passed"
+    },
+    {
+      "kind": "moderation",
+      "format": "pdf",
+      "row_count": 6,
+      "bytes": 24806,
+      "read_back": "passed"
+    },
+    {
+      "kind": "appeals",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 953,
+      "read_back": "passed"
+    },
+    {
+      "kind": "appeals",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 199,
+      "read_back": "passed"
+    },
+    {
+      "kind": "appeals",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2385,
+      "read_back": "passed"
+    },
+    {
+      "kind": "appeals",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23239,
+      "read_back": "passed"
+    },
+    {
+      "kind": "evidence",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1222,
+      "read_back": "passed"
+    },
+    {
+      "kind": "evidence",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 428,
+      "read_back": "passed"
+    },
+    {
+      "kind": "evidence",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2534,
+      "read_back": "passed"
+    },
+    {
+      "kind": "evidence",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23455,
+      "read_back": "passed"
+    },
+    {
+      "kind": "workload",
+      "format": "json",
+      "row_count": 3,
+      "bytes": 1140,
+      "read_back": "passed"
+    },
+    {
+      "kind": "workload",
+      "format": "csv",
+      "row_count": 3,
+      "bytes": 140,
+      "read_back": "passed"
+    },
+    {
+      "kind": "workload",
+      "format": "xlsx",
+      "row_count": 3,
+      "bytes": 2365,
+      "read_back": "passed"
+    },
+    {
+      "kind": "workload",
+      "format": "pdf",
+      "row_count": 3,
+      "bytes": 23511,
+      "read_back": "passed"
+    },
+    {
+      "kind": "audit",
+      "format": "json",
+      "row_count": 48,
+      "bytes": 21529,
+      "read_back": "passed"
+    },
+    {
+      "kind": "audit",
+      "format": "csv",
+      "row_count": 48,
+      "bytes": 11804,
+      "read_back": "passed"
+    },
+    {
+      "kind": "audit",
+      "format": "xlsx",
+      "row_count": 48,
+      "bytes": 8284,
+      "read_back": "passed"
+    },
+    {
+      "kind": "audit",
+      "format": "pdf",
+      "row_count": 48,
+      "bytes": 39493,
+      "read_back": "passed"
+    },
+    {
+      "kind": "package",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 2788,
+      "read_back": "passed"
+    },
+    {
+      "kind": "package",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 1780,
+      "read_back": "passed"
+    },
+    {
+      "kind": "package",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 3120,
+      "read_back": "passed"
+    },
+    {
+      "kind": "package",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 24271,
+      "read_back": "passed"
+    },
+    {
+      "kind": "research",
+      "format": "json",
+      "row_count": 5,
+      "bytes": 20633,
+      "read_back": "passed"
+    },
+    {
+      "kind": "research",
+      "format": "csv",
+      "row_count": 5,
+      "bytes": 17953,
+      "read_back": "passed"
+    },
+    {
+      "kind": "research",
+      "format": "xlsx",
+      "row_count": 5,
+      "bytes": 5525,
+      "read_back": "passed"
+    },
+    {
+      "kind": "research",
+      "format": "pdf",
+      "row_count": 5,
+      "bytes": 36428,
+      "read_back": "passed"
+    },
+    {
+      "kind": "errors",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1010,
+      "read_back": "passed"
+    },
+    {
+      "kind": "errors",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 260,
+      "read_back": "passed"
+    },
+    {
+      "kind": "errors",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2429,
+      "read_back": "passed"
+    },
+    {
+      "kind": "errors",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23296,
+      "read_back": "passed"
+    },
+    {
+      "kind": "summary",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1190,
+      "read_back": "passed"
+    },
+    {
+      "kind": "summary",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 267,
+      "read_back": "passed"
+    },
+    {
+      "kind": "summary",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2443,
+      "read_back": "passed"
+    },
+    {
+      "kind": "summary",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23336,
+      "read_back": "passed"
+    },
+    {
+      "kind": "criterion",
+      "format": "json",
+      "row_count": 12,
+      "bytes": 5411,
+      "read_back": "passed"
+    },
+    {
+      "kind": "criterion",
+      "format": "csv",
+      "row_count": 12,
+      "bytes": 1294,
+      "read_back": "passed"
+    },
+    {
+      "kind": "criterion",
+      "format": "xlsx",
+      "row_count": 12,
+      "bytes": 3023,
+      "read_back": "passed"
+    },
+    {
+      "kind": "criterion",
+      "format": "pdf",
+      "row_count": 12,
+      "bytes": 26845,
+      "read_back": "passed"
+    },
+    {
+      "kind": "release_history",
+      "format": "json",
+      "row_count": 2,
+      "bytes": 1375,
+      "read_back": "passed"
+    },
+    {
+      "kind": "release_history",
+      "format": "csv",
+      "row_count": 2,
+      "bytes": 267,
+      "read_back": "passed"
+    },
+    {
+      "kind": "release_history",
+      "format": "xlsx",
+      "row_count": 2,
+      "bytes": 2477,
+      "read_back": "passed"
+    },
+    {
+      "kind": "release_history",
+      "format": "pdf",
+      "row_count": 2,
+      "bytes": 23415,
+      "read_back": "passed"
+    }
+  ],
+  "limits": "PDF verifies extracted title, record count and pseudonymous keys; visual QA covers representative narrow/wide/empty outputs separately. Excel application interoperability beyond openpyxl was not executed."
+}

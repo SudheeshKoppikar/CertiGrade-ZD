@@ -1,0 +1,20 @@
+{
+  "original": {
+    "valid": true,
+    "pairs": 1,
+    "arms": 2,
+    "operational_authorization": false
+  },
+  "all_recorded_reference_labels_changed": {
+    "valid": false,
+    "reason": "expert reference metadata differs from frozen roster"
+  },
+  "answer_hash_changed": {
+    "valid": false,
+    "reason": "arm input snapshot or seed mismatch"
+  },
+  "synthetic_relabeled_as_local": {
+    "valid": false,
+    "reason": "manifest origin, version or authority mismatch"
+  }
+}

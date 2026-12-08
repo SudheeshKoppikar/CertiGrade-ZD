@@ -1,0 +1,152 @@
+{
+  "evidence_status": "SYNTHETIC SOFTWARE DEMONSTRATION ONLY",
+  "source_result": "artifacts/sync_experiments_20260920T035517421565_e20fed0b/results.json",
+  "source_result_file_sha256": "b3747c1f4e6d3391249b464dafa3f54678d453787b7eaa7b741cd98536e50ab1",
+  "summary": {
+    "origin": "SYNTHETIC_DEMONSTRATION",
+    "dataset_origin": "SYNTHETIC",
+    "rows": 40,
+    "predictions": 320,
+    "failed": 0,
+    "abstained": 0,
+    "execution_origins": [
+      "MEASURED_ALGORITHM_RUN",
+      "SYNTHETIC_JUDGE_FIXTURE"
+    ],
+    "dataset_sha256": "9ec6026f71cbf9d3d189457cd241ac1c864f7daad60414007033611d5f180ef1",
+    "configuration_sha256": "ee9560969b9e87fc84847c8fb1dfd949486ed26b13b372c92e7cb2eebea19c40",
+    "source_provenance": {
+      "files_sha256": {
+        "__init__.py": "4ac62dc97a17b03b568df37fa9d5a13cf663a3adadeae5c03710fb7f1dd85117",
+        "ablation_catalog.py": "9fdf0fc9fdf933883d6478e81c1902cecca336e829d008495c338ddd19ff8d2e",
+        "calibration_v14.py": "e5ca273ef13431af8179c9bc34c26e438c3f891ff6e0f9a08939e2b2905e8686",
+        "datasets.py": "eeaede6cb525b091a19cf519e279bbb13912fb73225e379409d30596b863ceaa",
+        "interventions_v142.py": "14669500a5f9b97081b1bfba05df275b2535900ba0a8c72606e3b1071bc647a3",
+        "metrics_v14.py": "55cfbc17648a52f2429e0b28811f4c2b865cf7b6db1fb90296262665f33f9fae",
+        "no_context_v14.py": "3588a485f399b7e650865ffab0002477bc89d909e8b71f148a604a936d3d941c",
+        "predictors.py": "6bb81c382ab005d07dff3e771c0fd5627f1ac126a78a15e3291dfdb36d53d41c",
+        "pretrained_v14.py": "2af7ae061a23d39071e311827638fe8818b9112ff437d5c448e5db781e621ade",
+        "run.py": "0d5f79de916040c995448f758e69b0788f5e030a671bd3e32692eb83fec882c0",
+        "workflow.py": "9f61bcbc647dedcbb35d79f6999be0a376e0792bacd9bb32adef456c280c726c"
+      },
+      "aggregate_sha256": "ad4d1b109ba6a63a228e547917b3a060a8fd6cf9df87d3bd9d534e3ad4384095",
+      "installed_dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "torch": null,
+        "transformers": null,
+        "safetensors": null
+      }
+    },
+    "trained_B1_initial_loss": 0.6110579778015329,
+    "trained_B1_final_loss": 0.46974421590420407,
+    "external_acceptance": false,
+    "pretrained_transformer_execution": "NOT_RUN_OPTIONAL_DEPENDENCIES_AND_ASSET_UNAVAILABLE"
+  },
+  "table": [
+    {
+      "method": "B0",
+      "test_n": 10,
+      "predicted_n": 10,
+      "mae_per_10": 1.8133582010456664,
+      "rmse_per_10": 2.48079243545164,
+      "qwk_0_to_10": 0.235127478753541,
+      "probability_evaluation_n": 10,
+      "brier": 0.16938775510204082,
+      "full_cohort_aurc": 0.55,
+      "interval_student_n": 10,
+      "interval_student_coverage": 1
+    },
+    {
+      "method": "B1",
+      "test_n": 10,
+      "predicted_n": 10,
+      "mae_per_10": 2.6585732325093234,
+      "rmse_per_10": 3.0240114953148565,
+      "qwk_0_to_10": 0.0,
+      "probability_evaluation_n": 10,
+      "brier": 0.1625,
+      "full_cohort_aurc": 0.8,
+      "interval_student_n": 10,
+      "interval_student_coverage": 0.6
+    },
+    {
+      "method": "B2",
+      "test_n": 10,
+      "predicted_n": 10,
+      "mae_per_10": 0.75,
+      "rmse_per_10": 1.1937336386313322,
+      "qwk_0_to_10": 0.8766603415559773,
+      "probability_evaluation_n": 0,
+      "brier": null,
+      "full_cohort_aurc": null,
+      "interval_student_n": 0,
+      "interval_student_coverage": null
+    },
+    {
+      "method": "B3",
+      "test_n": 10,
+      "predicted_n": 10,
+      "mae_per_10": 0.75,
+      "rmse_per_10": 1.1937336386313322,
+      "qwk_0_to_10": 0.8766603415559773,
+      "probability_evaluation_n": 0,
+      "brier": null,
+      "full_cohort_aurc": null,
+      "interval_student_n": 0,
+      "interval_student_coverage": null
+    },
+    {
+      "method": "B4",
+      "test_n": 10,
+      "predicted_n": 10,
+      "mae_per_10": 0.75,
+      "rmse_per_10": 1.1937336386313322,
+      "qwk_0_to_10": 0.8766603415559773,
+      "probability_evaluation_n": 10,
+      "brier": 0.26,
+      "full_cohort_aurc": 0.5,
+      "interval_student_n": 10,
+      "interval_student_coverage": 1
+    },
+    {
+      "method": "B5",
+      "test_n": 10,
+      "predicted_n": 10,
+      "mae_per_10": 0.75,
+      "rmse_per_10": 1.1937336386313322,
+      "qwk_0_to_10": 0.8766603415559773,
+      "probability_evaluation_n": 10,
+      "brier": 0.26,
+      "full_cohort_aurc": 0.5,
+      "interval_student_n": 10,
+      "interval_student_coverage": 1
+    },
+    {
+      "method": "B6",
+      "test_n": 10,
+      "predicted_n": 10,
+      "mae_per_10": 1.5,
+      "rmse_per_10": 1.8439088914585775,
+      "qwk_0_to_10": 0.801762114537445,
+      "probability_evaluation_n": 10,
+      "brier": 0.28,
+      "full_cohort_aurc": 0.6,
+      "interval_student_n": 10,
+      "interval_student_coverage": 1
+    },
+    {
+      "method": "B7",
+      "test_n": 10,
+      "predicted_n": 10,
+      "mae_per_10": 1.5,
+      "rmse_per_10": 1.8439088914585775,
+      "qwk_0_to_10": 0.801762114537445,
+      "probability_evaluation_n": 10,
+      "brier": 0.28,
+      "full_cohort_aurc": 0.6,
+      "interval_student_n": 10,
+      "interval_student_coverage": 1
+    }
+  ]
+}

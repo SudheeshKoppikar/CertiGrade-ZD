@@ -1,0 +1,779 @@
+{
+  "scope": "19 dissertation schematic/plot assets; not browser screenshots",
+  "manual_visual_review": {
+    "method": "Each of the 19 original 300 dpi PNGs was displayed individually with view_image(detail=original). Figures 07 and 19 were inspected again after their wording corrections.",
+    "result": "PASS: no visible clipping, overlapping labels, broken glyphs, or illegible labels.",
+    "semantic_changes": {
+      "fig07_zd_fuzzy_calibration": "Explicitly applies approved frozen assets fitted from independent reference data; no calibrator-to-runtime-retry feedback is drawn.",
+      "fig18_hardware_integration": "New exact diagram: optional capture via file upload, WSGI, SQLite, local workers, CPU B1 training, loopback Ollama with optional GPU.",
+      "fig19_paired_intervention": "New exact diagram: two reference-blind paired execution arms followed by frozen-reference analysis; no automatic calibration or release activation. Resource labels correctly distinguish reserved calls and observed time from universal measured network-call counts."
+    },
+    "reviewed_existing_semantics": "Figures 03 and 07 distinguish completed score/confidence/calibration from formative routing and official release. Figure 14 already specifies pinned local model inference via loopback Ollama.",
+    "png_metadata_correction": "The renderer generated 300 dpi pixel dimensions but retained default 96 dpi metadata. The generator and all 19 PNGs now explicitly record 300 dpi; pixel arrays were verified unchanged during correction."
+  },
+  "figures": [
+    {
+      "name": "fig01_research_lineage",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig01_research_lineage.pdf",
+          "bytes": 2660,
+          "sha256": "e4e83a23afb0f69735692581c857c46709c998e94c1b6e4674593e8acff86eaf"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig01_research_lineage.svg",
+          "bytes": 4597,
+          "sha256": "7847e181bfeca9027021c469974632af967a41e88e4dc0abaccd168528cae11c"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig01_research_lineage.png",
+          "bytes": 143391,
+          "sha256": "bc47954e30c3a33d885a72b38d96f3d640d998836d4559113b1be4bc73a14461"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig01_research_lineage.eps",
+          "bytes": 26126,
+          "sha256": "5408a3a9c026f567edafb4b006f79d5fab4d8d15517b9f1c13ad35f8aa9e5eb7"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1238
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig02_problem_context",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig02_problem_context.pdf",
+          "bytes": 2616,
+          "sha256": "239a23c6ab36f5656dca85e35a18648e554344d9887fa04d7011f21a90ac1cf3"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig02_problem_context.svg",
+          "bytes": 4902,
+          "sha256": "21ab3faeae229b45af980931922c00a9720e67a99c6a30ca489952c98594846f"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig02_problem_context.png",
+          "bytes": 146180,
+          "sha256": "6e2d7ad223a75295af1bf34abc1d05f4b9e0bbf712bfddce66b822c248302052"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig02_problem_context.eps",
+          "bytes": 26342,
+          "sha256": "76f25f846c54b7397b25f28c957469b0b249667a7305fef7594bbd7ebc45b74c"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1434
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig03_system_architecture",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig03_system_architecture.pdf",
+          "bytes": 2860,
+          "sha256": "8730d955005ae19080d990fcacaaa67f49fcd95e35cbaa1d267a52a3b6c46ff4"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig03_system_architecture.svg",
+          "bytes": 5479,
+          "sha256": "44b91f90e054f177c7e9f05add252579cbb1f496adfbc2f8595690a0c81b005b"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig03_system_architecture.png",
+          "bytes": 169496,
+          "sha256": "031249abff9b063f9efc308fec5e5e3d9a7c11724f529e1fc4abc57b0af4ac1c"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig03_system_architecture.eps",
+          "bytes": 27532,
+          "sha256": "96be6bdc5285bc42e2e71a8efc7f818fd732bf7adc19697ae8d4b9e58830ba8e"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1800
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.5
+    },
+    {
+      "name": "fig04_curriculum_evidence_model",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig04_curriculum_evidence_model.pdf",
+          "bytes": 2800,
+          "sha256": "9ea34ac208e4c66e160f615a0ea8f13c4a74f1f753d4bc7edf21504170c19649"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig04_curriculum_evidence_model.svg",
+          "bytes": 6223,
+          "sha256": "340418d92435c8eae66496b9960433c52d011f30e420afe391745598a52b458f"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig04_curriculum_evidence_model.png",
+          "bytes": 171706,
+          "sha256": "3cb8d59694bf2462d6074ff3d1db74abb0c85b18a5ad9643cc382a2efe3b83c0"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig04_curriculum_evidence_model.eps",
+          "bytes": 27236,
+          "sha256": "fa68ea7a12d00645c8be8478362395877b354565ab3a7722a6c611e386ed0714"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1638
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig05_rag_pipeline",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig05_rag_pipeline.pdf",
+          "bytes": 2784,
+          "sha256": "061f7ac7bc2b062f581b8c2f9a5015f68a0747af83d19831bb7a4952c82c2337"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig05_rag_pipeline.svg",
+          "bytes": 5360,
+          "sha256": "79521ae6a9efcd276d14467f1c3f741eb3610d1c03557152934bbce146bb300e"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig05_rag_pipeline.png",
+          "bytes": 166531,
+          "sha256": "3b30a12a9b45e4a0dbb6ab94a429be0225c1d183ac26c1a559abfab0214e15c3"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig05_rag_pipeline.eps",
+          "bytes": 27188,
+          "sha256": "91b8877a9270e1433c257172a20a5ab1098e42764c196a858718b2abb93056c7"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1809
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.5
+    },
+    {
+      "name": "fig06_criterion_scoring",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig06_criterion_scoring.pdf",
+          "bytes": 2784,
+          "sha256": "f9cf98d03a2b6ea0b1256a5ec96bc41878e9ec3849a60c6eaa558b78b58df0b7"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig06_criterion_scoring.svg",
+          "bytes": 5011,
+          "sha256": "07d3725767e59ad3ced3046c6173a20c00d87bf72b97af597912642ada6672ec"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig06_criterion_scoring.png",
+          "bytes": 160451,
+          "sha256": "4b1e2e2f881d38f879fccfd485ac1195c18dd511282c2c491d311b9a8530f1d6"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig06_criterion_scoring.eps",
+          "bytes": 27283,
+          "sha256": "a32c7442d0f9b3469b5d48c3aefca225e97d5433157410cb19a0bbed8ffe311b"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1625
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.5
+    },
+    {
+      "name": "fig07_zd_fuzzy_calibration",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig07_zd_fuzzy_calibration.pdf",
+          "bytes": 3094,
+          "sha256": "c0291efbc9deac3dd074d561dec4587368fa23f72e4820a7cc0953ee81869587"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig07_zd_fuzzy_calibration.svg",
+          "bytes": 6892,
+          "sha256": "4008f81b19edf39c8e6187127b6d2b72a529f4dcaad4c4dbcc7b47e772e3da54"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig07_zd_fuzzy_calibration.png",
+          "bytes": 210746,
+          "sha256": "e51cee9bce451eab66aea194b6729c75af5dfec2bcdb3704182a47d6f705e832"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig07_zd_fuzzy_calibration.eps",
+          "bytes": 30405,
+          "sha256": "8b4e49731abb75f50f285ffdcb90f2cda426a22be6377927cd165368c667e667"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1821
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig08_human_review_state",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig08_human_review_state.pdf",
+          "bytes": 3108,
+          "sha256": "b05d1dc1d1e315508df2d1fc5ad49d14fcf82f7cc21e3290dc4d39bb9e77be60"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig08_human_review_state.svg",
+          "bytes": 7755,
+          "sha256": "7d86d2fd13ff0be775f2a55d9b7da3fb022f662872c9c3376b3b986932e5b92a"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig08_human_review_state.png",
+          "bytes": 224693,
+          "sha256": "46b44b15673771851a202ca87aa8bd6c9265b9b0e416c400a63e45161cc4559f"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig08_human_review_state.eps",
+          "bytes": 30798,
+          "sha256": "da37c2d837455c3e256508db6444c58463275d24b356c37fff8a7b8fc818eea2"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1971
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig09_data_model",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig09_data_model.pdf",
+          "bytes": 2846,
+          "sha256": "35d2fa4d8d854e0e6facebf01ce56f1858a58fda62531d7e454784f43b58352c"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig09_data_model.svg",
+          "bytes": 7411,
+          "sha256": "304ec48516fb770306b0bb5f7e988f8ee5450688d254b886ee70b145682eae49"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig09_data_model.png",
+          "bytes": 157446,
+          "sha256": "f0b6a7425b2da5e3c4eb06b25b0846d6a510a5cb5f2488c043f570e903462454"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig09_data_model.eps",
+          "bytes": 27516,
+          "sha256": "07de6d31deb515e01f73d36eadb9219fcef5f708cefdd232bcf0e58e38015bb5"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1609
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig10_membership_functions",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig10_membership_functions.pdf",
+          "bytes": 2389,
+          "sha256": "170c8fd5b1a79ab1fff67230615269a963d09384d057c38057713dbef5a209ca"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig10_membership_functions.svg",
+          "bytes": 4709,
+          "sha256": "019b5c1aee121791a4704d81b5b078846fbf1790178449e092a1336c907a1424"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig10_membership_functions.png",
+          "bytes": 134387,
+          "sha256": "883bfeb9e14a07117ded4e7a7fa1d505edf287d55c7e3bb2c7030399500b28a5"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig10_membership_functions.eps",
+          "bytes": 23125,
+          "sha256": "a4522a01057b9f1303a4df91c980847e8063444a9766b4b7f045ff43e761c5a6"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1300
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig11_numerical_trace",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig11_numerical_trace.pdf",
+          "bytes": 3097,
+          "sha256": "54538f45b67445208e4c9aaff894af45b4af2fe6dfe26c01fe92ac77798975ac"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig11_numerical_trace.svg",
+          "bytes": 5817,
+          "sha256": "6c63dba90d25997f04332b146d682bf06653cb149ec4c40b2a9929003d023041"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig11_numerical_trace.png",
+          "bytes": 248473,
+          "sha256": "002814da4d79436edbc25a601397832f97177efd7332333e1799fb523d1992d2"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig11_numerical_trace.eps",
+          "bytes": 30503,
+          "sha256": "8bda607e3defb3e5b382fdd2c89b47fceb69fbbf25bb9ac500cd08094dbd12a3"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1959
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig12_calibration_selection",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig12_calibration_selection.pdf",
+          "bytes": 2935,
+          "sha256": "bab1363b200eb253e2d6dc28bac7e0e0e04604e3f11ce081f121313346e2bf74"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig12_calibration_selection.svg",
+          "bytes": 5697,
+          "sha256": "7515e38817277eab53de4a978b4a66decf93709c95c3a44851a413edd6f87fff"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig12_calibration_selection.png",
+          "bytes": 183814,
+          "sha256": "39ce6b6d596fed9ab50a904c04ca87be1518401cecc86be6b52c1a35d409f968"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig12_calibration_selection.eps",
+          "bytes": 29407,
+          "sha256": "8c9a94af8f086f44385cd9691c06587e059dbd50cd09493602c6299ac040901b"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1467
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig13_experimental_design",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig13_experimental_design.pdf",
+          "bytes": 2890,
+          "sha256": "790af329899b5c2f2ee6f7b68b4e6a22f00e4f3d1ca2bfa91792b927e7f358be"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig13_experimental_design.svg",
+          "bytes": 5232,
+          "sha256": "fb67e781de382ee0b24a03831bf9891c1d76dabbd5f74d24560e35ff7737f9b4"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig13_experimental_design.png",
+          "bytes": 194985,
+          "sha256": "65d62b688a47e7798362ec9fb5df34f92cf456edf01c78e96e9abce42f10cbb4"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig13_experimental_design.eps",
+          "bytes": 28269,
+          "sha256": "d43d5b5ab243065e9190969ff2f2e8a2a54736d1229f4e338872005f05973923"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1680
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig14_deployment_topology",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig14_deployment_topology.pdf",
+          "bytes": 2896,
+          "sha256": "7976c9a1c32d00c19c9a28f8270e18756c9eaaaf6d8861e5258e22aeacff0fba"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig14_deployment_topology.svg",
+          "bytes": 5570,
+          "sha256": "b6b2324ef00c8adfba3af20423cfeef13896bde2da6af63cd50b4125b9ac74e1"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig14_deployment_topology.png",
+          "bytes": 182633,
+          "sha256": "8f854e8ccade2909ca82b4d79f9936bd9421fb155f3d34f2550d8d3b17621380"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig14_deployment_topology.eps",
+          "bytes": 27645,
+          "sha256": "211d8bfe499f55e3701164ec97c12fb8a9f01733f7336c0d62be3d0b358f28a2"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1759
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig15_threat_model",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig15_threat_model.pdf",
+          "bytes": 2875,
+          "sha256": "69476549868a442f24060614a3e3b5a2d795d865068074cd6129a55d0842032c"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig15_threat_model.svg",
+          "bytes": 5705,
+          "sha256": "52afb200d4b3575fc9576b5a5fe4179c5dc685be798da3d144356db37045b5f7"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig15_threat_model.png",
+          "bytes": 197439,
+          "sha256": "90b4726dfc31663a1fb1e8c06233b8a2c5e84607d82c9c777489b3c2e402354b"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig15_threat_model.eps",
+          "bytes": 27564,
+          "sha256": "8a18bda064858989ee1d83b5425ca9931e4842023b46c2e737900e8c3ac8e223"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1700
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig16_project_timeline",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig16_project_timeline.pdf",
+          "bytes": 2865,
+          "sha256": "e5398d6d3b362aada250e2906a0e94d5750d0d4f691c30fecfd40faa03845b2c"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig16_project_timeline.svg",
+          "bytes": 7175,
+          "sha256": "77ace84e2e075c3cd52c78c90e15e8d61c44a63e439f2a47776e5ea86e480854"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig16_project_timeline.png",
+          "bytes": 205823,
+          "sha256": "3b92b612b2f239d306fdd37efcf3b467b36dc7ed500fd74ef67beed0934e136a"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig16_project_timeline.eps",
+          "bytes": 29487,
+          "sha256": "ff83c4f14d7cbf6e8dfc5b6262e49fdf365d31178da5d3478a23accc4a31033b"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1630
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig17_review_console",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig17_review_console.pdf",
+          "bytes": 2902,
+          "sha256": "3cf2ded672517725a274478675de3d93fec79f859a00d46dd5c1d856f4561559"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig17_review_console.svg",
+          "bytes": 5860,
+          "sha256": "218b541fa2d4e2bdde31573721df4ee49458a61dec83ae82e04ee5c49e43171e"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig17_review_console.png",
+          "bytes": 187888,
+          "sha256": "8b6d8bbd396f277aa219f631c41b5cc6f5d30f42a069868aba59f2ef6be61c3a"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig17_review_console.eps",
+          "bytes": 28402,
+          "sha256": "3ae729f5d60f5eb9bff42a49466e57bdf1f77d08bfa672916e1327f9af4a9265"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        1700
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    },
+    {
+      "name": "fig18_hardware_integration",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig18_hardware_integration.pdf",
+          "bytes": 3330,
+          "sha256": "6b613316b2d07b7d0e6a828f4556b0798e9dec4fd59dd2ce701c543ffaafab0f"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig18_hardware_integration.svg",
+          "bytes": 7838,
+          "sha256": "2895592db27caaf773630429c4a0a1e904c4dcdae2c39f6dce5af143b5d85584"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig18_hardware_integration.png",
+          "bytes": 257177,
+          "sha256": "66604b762b731fec3de02600c81fd354bc22ec7bda19dbc336f519be24333076"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig18_hardware_integration.eps",
+          "bytes": 32344,
+          "sha256": "1b766e50bae81d36356629cee929b5e4416a5bebeb85fe63e6f1f5a1943431ba"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        2321
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 9.699999809265137
+    },
+    {
+      "name": "fig19_paired_intervention",
+      "manually_viewed": true,
+      "assets": {
+        "pdf": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig19_paired_intervention.pdf",
+          "bytes": 3052,
+          "sha256": "d6d779c03d864553743b9d253ff0f6271a2ae028fef2e43506b4a13b65731e4c"
+        },
+        "svg": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig19_paired_intervention.svg",
+          "bytes": 6304,
+          "sha256": "0b2a68560df68ba6f200e4aad8ea81deb59c1856fad034965fdc0cc18e9a2e3f"
+        },
+        "png": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig19_paired_intervention.png",
+          "bytes": 228043,
+          "sha256": "b21f85d354cc4d674a10af7065e668326cee9fde529e17b700818dffe6448193"
+        },
+        "eps": {
+          "path": "source/CertiGrade-ZD_LaTeX_Project/figures/fig19_paired_intervention.eps",
+          "bytes": 30683,
+          "sha256": "c3ac7c710c28312890b1dde6662bac9a87965dd46942c6d9433d710a55f2ffc8"
+        }
+      },
+      "png_dimensions": [
+        1800,
+        2217
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "result": "PASS",
+      "pdf_pages": 1,
+      "typeface": "Times",
+      "monochrome": true,
+      "pdf_text_within_page": true,
+      "min_pdf_font_size_pt": 10.0
+    }
+  ],
+  "result": "PASS",
+  "figure_count": 19,
+  "asset_count": 76
+}

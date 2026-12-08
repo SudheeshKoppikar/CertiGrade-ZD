@@ -1,0 +1,3404 @@
+{
+  "status": "PASS_WITH_NONBLOCKING_LAYOUT_NOTE",
+  "created_utc": "2026-09-20T04:29:02.264039+00:00",
+  "authoritative_delivery": "Word dissertation and its313-page exported PDF",
+  "documents": {
+    "pdf": {
+      "file": "CertiGrade-ZD_Report.pdf",
+      "sha256": "8492bc9f048428ae588552fff91c427cb9093cda746db5a68fe29d987a2d43d5",
+      "physical_pages": 313
+    },
+    "docx": {
+      "file": "CertiGrade-ZD_Report.docx",
+      "sha256": "b905ff0513c6fd054701b41839dd2607e4ee7d8988afcf0518ed7cdc0a95c809"
+    },
+    "tex_source": {
+      "file": "CertiGrade-ZD_Report.tex",
+      "sha256": "acae5f8a54abb1b5e736da77e5fa13fc4eeebaec73f5541c74175efc43206250"
+    }
+  },
+  "coverage": {
+    "final_pages": 313,
+    "direct_current_full_pages": 100,
+    "exact_accepted_body_reuse": 213,
+    "uncovered_pages": [],
+    "direct_review_records": [
+      {
+        "path": "current/qa_chunk01_final313.json",
+        "sha256": "716913a99d105aeb8082530de3245aa41d31e4d6adad99d215ce694fb8f1ef31",
+        "reviewer": "indian_ip_review",
+        "pages": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          37,
+          40,
+          72,
+          73,
+          107,
+          116,
+          117,
+          118,
+          119,
+          122,
+          124,
+          125
+        ],
+        "status": "PASS_WITH_NONBLOCKING_LAYOUT_NOTE"
+      },
+      {
+        "path": "current/qa_chunk02.json",
+        "sha256": "aee73e2b176c1a65c46af5efcfa3e77c7884cf8c56334cdb63ba51fe982ddfe2",
+        "reviewer": "controller_design",
+        "pages": [
+          144,
+          156,
+          157,
+          158,
+          159,
+          160,
+          169,
+          170,
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          186,
+          188,
+          190,
+          191,
+          192,
+          202,
+          247,
+          252,
+          253,
+          254
+        ],
+        "status": "PASS"
+      },
+      {
+        "path": "current/qa_chunk03.json",
+        "sha256": "6f8b2aefd838261e5c66f1991038dc05640c06bf131611777e96ce79fe2c5262",
+        "reviewer": "companion_visual_qa",
+        "pages": [
+          255,
+          256,
+          257,
+          258,
+          259,
+          269,
+          270,
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288
+        ],
+        "status": "PASS"
+      },
+      {
+        "path": "current/qa_chunk04.json",
+        "sha256": "e8623299ad9de10e100d3a2fb38eb37f71ac0f4eb49f4dd3c4cc494380daf181",
+        "reviewer": "root",
+        "pages": [
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299,
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313
+        ],
+        "status": "PASS"
+      }
+    ],
+    "body_comparison": "Exact108dpi RGB pixels, full width excluding bottom60pt; equality retained only from validated baseline or explicitly accepted manually reviewed316-page snapshot bodies.",
+    "footer_bands_visually_viewed": 313,
+    "footer_sheets_visually_viewed": 8,
+    "footer_number_mismatches": [],
+    "text_spans_outside_page": []
+  },
+  "structure": {
+    "figure_captions": 19,
+    "numbered_table_captions": 116,
+    "word_table_objects": 119,
+    "verbatim_blocks": 51,
+    "word_omml_objects": 505,
+    "source_math_markers": 275,
+    "code_lines_readback_checked": 386,
+    "missing_code_blocks": [],
+    "missing_code_lines": [],
+    "page_map_entries": 546,
+    "page_map_stability": {
+      "changed_entries": 0,
+      "missing_captions": 0,
+      "source": "Final map_document_pages.py build execution reported by root; saved546-entry page map is included."
+    }
+  },
+  "appearance": {
+    "text": "black000000",
+    "table_fills": "neutralE8E8E8",
+    "color_pages_at_36dpi": [],
+    "figure_assets_individually_inspected": 19,
+    "figure_asset_formats": [
+      "SVG",
+      "PDF",
+      "PNG",
+      "EPS"
+    ],
+    "figure_audit": "figure_visual_monochrome_audit.json"
+  },
+  "minor_layout_note": {
+    "pages": [
+      72,
+      73
+    ],
+    "item": "Table16 narrow headers",
+    "detail": "Aggregation and correction/adaptation wrap across lines. All text and rows remain readable; first-column and isolated-row defects were corrected. Accepted as nonblocking, without claiming typographic perfection."
+  },
+  "companions": {
+    "total_pages": 128,
+    "documents": [
+      {
+        "document": "CertiGrade_ZD_GUI_Database_Design",
+        "pages": 100,
+        "pdf_sha256": "7e73b1ce819a1ebf431cc272d868640a820dac672f1ac5c1bed03f05b2821106",
+        "docx_sha256": "563659d7f5aaaf378b5fa4ae2c07c95304403945c7c48714a48402dfa5685d15"
+      },
+      {
+        "document": "CertiGrade_ZD_Student_Implementation_v1_4",
+        "pages": 21,
+        "pdf_sha256": "da22ef71c994ca37c45c94c9a49f6a051a3e6f54bd817eaac9444e62435b963a",
+        "docx_sha256": "b133c1642e4e50b03444a69dc95e14b4bef8a60c43cb2f4fb38daeaa4afbbe8a"
+      },
+      {
+        "document": "CertiGrade_ZD_Hardware_Research_Readiness",
+        "pages": 7,
+        "pdf_sha256": "98c9cdb55714d51e4a9e29312e1c7373fafc687efb16a7ad10dc9d6e5e5a8aaf",
+        "docx_sha256": "daff042103cda63d18a96bb70e282802a1890f1fd30385cba34a77e8ff98afc6"
+      }
+    ],
+    "coverage": "11directfinal+18exactinspected-draft+99exactvalidated-baseline bodies; all headers/footers independently checked.",
+    "records": [
+      "companion_visual_qa.json",
+      "companion_final_grayscale_comparison.json",
+      "companion_readback_checks.json"
+    ]
+  },
+  "alternate_latex": {
+    "pages": 341,
+    "compile_exit_code": 0,
+    "overfull_boxes": 0,
+    "individually_inspected_page_scope": [
+      1,
+      11,
+      28,
+      29,
+      175,
+      282,
+      302,
+      308,
+      327,
+      328,
+      337,
+      341
+    ],
+    "visual_review_pages": 12,
+    "scope": "Successful compilation and text-bound/readback checks; only12selectedpages visually reviewed. Alternate PDF is not the primary delivered PDF and is not packaged.",
+    "record": "latex_build_v142_validation.json"
+  },
+  "pages": [
+    {
+      "physical_page": 1,
+      "body_rgb_sha256": "aaaf001abebfb3510cf00348cffac6280f49bf9ff5fd91593489b3c2d2cefd20",
+      "whole_rgb_sha256": "09cf15abc59b535cba37e10d7080af8d29464940f9da05a21660db973d906b3e",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        1
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 2,
+      "body_rgb_sha256": "4867d4cbb58783c670cc043147aa9e33c1e5689fd70fe9f1937de2a70ac20fe9",
+      "whole_rgb_sha256": "2e52c207aca78eff7fabb77c3f68832445612116e50f175d05c3bf9fb85ab25a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        2
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 3,
+      "body_rgb_sha256": "a42faf40045585e5ce813785350c2ef74a8103cf5e3cf46852e05876231fe33c",
+      "whole_rgb_sha256": "47b4c468442d3507f3b70ac5cf563eb00bbdb9bb75314efb0382a90c25f87836",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        3
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 4,
+      "body_rgb_sha256": "e0466621e22529cdf4c23a4e344f34649c0d8204e518e6d906ae5da70b17c155",
+      "whole_rgb_sha256": "8a7479be15e75ab8f5c45ce3f6108783be253d5a8ca1a43cf7effa8bdc85a7a2",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        4
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 5,
+      "body_rgb_sha256": "85df839cc64cd35203111d3b0ddb54d9c5bc2983688843d15c4a323cb42ff756",
+      "whole_rgb_sha256": "136dfe2e2642ab3d8cd887aa631985512f74ebc78f72987cdb60a04ce75ff0c6",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        5
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 6,
+      "body_rgb_sha256": "37d34b496c4b66559b8543caddf73863b3ebb48e4b55ae34d0b567516ecc4dc2",
+      "whole_rgb_sha256": "2841a393becf36886dc1a13135e2b9a419794c6a8a65d89cdc15297b31eee697",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        6
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 7,
+      "body_rgb_sha256": "e93b0c736fe69253b2619aa39f13c3de7cf5a13eddf3936cf202ebd550b97bdf",
+      "whole_rgb_sha256": "0d098381a3d2878c542fc35810b8747d764dbdbe0bece9385602c3881b58c422",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        7
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 8,
+      "body_rgb_sha256": "e147d6f29c07e6c87cc1adc6b75c7e3663100cc62c08d97bc718c247ebf635e2",
+      "whole_rgb_sha256": "f02d0447861d00103dcddb14057baba5be358ff7cc943abd09f1f030720f3a17",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        8
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 9,
+      "body_rgb_sha256": "9b6aac463f1ca7d63f4c9cfe8662291cd85814784489ae2b4e0e1e1b9cc92942",
+      "whole_rgb_sha256": "46d23171312c4f4dde9b6f40a1b9f5907bd114410fd0c5ef3a2409270aec09a2",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        9
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 10,
+      "body_rgb_sha256": "9b7ca8affd1125acd013419c2fdcad346344331bd4b8ac92c9cfa09ce360411d",
+      "whole_rgb_sha256": "8a6f3047b9609b8bdb9090a9f4fef25284bce5c1f62cd0b4f0ac0307e479c833",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        10
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 11,
+      "body_rgb_sha256": "6a7cf8072ca4c6fa102e7b8d11079e6e748ed887356b76a8a2a8d5f83b9c6f45",
+      "whole_rgb_sha256": "07f2edaa6ee99379f64c07f68d80a7df3dcf6d016af5d1349d50213ae8af70c0",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        11
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 12,
+      "body_rgb_sha256": "40cbe741fc1b0591a16130e456739925b12f20756c7eb3c0a7013070d7ee002f",
+      "whole_rgb_sha256": "0655746dd7daadf5e3c12abef08e67d661e461a22525ce5912e07d804cd39064",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        12
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 13,
+      "body_rgb_sha256": "4157c731a5c68164a92b1fdbe369a9bfdd35333cfbb4f8a7988e5500accfe0f9",
+      "whole_rgb_sha256": "4e81a1d8760e7f2bea0309daefc74f288aa0b512b18e24c720bd8bd16b6b7d91",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 14,
+      "body_rgb_sha256": "eec1defad839ec1312bd866f7ec2c0d1f897d3ab9db1e9dab3bc184ca368ef53",
+      "whole_rgb_sha256": "6b32a02e7febb4ccefe01794cda2524d530fbf0fff8ff18a8584fa33efdfc72a",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 15,
+      "body_rgb_sha256": "2d7c273594b68b42d104655136a1e2f9a7299d0cb817c2c6008d220fc81f5afb",
+      "whole_rgb_sha256": "5a7ac6ebe929d51ee7f9f26a63f72ce3c658b4ae22d490d6dd09b91e79addffa",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 16,
+      "body_rgb_sha256": "120c1cd145df353d00370a28097e5289190eecf3c438028c91dd1a6d0dad44e1",
+      "whole_rgb_sha256": "88242cab075558a766c5be00f97de1625926ee95d73edd2715fb5de936ddf2a0",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 17,
+      "body_rgb_sha256": "529f83b0280e0b26ad17730b47b2ee2c33c2646bc1b6ae070f0666a836fbeff0",
+      "whole_rgb_sha256": "ca152e947d1bdb786e3ac08249a312114fdc51f047935a7336db867121beffce",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 18,
+      "body_rgb_sha256": "dae1cebc343684f03652f8e20c75aa73e0b60c81085ef8b31a4979fb438ee623",
+      "whole_rgb_sha256": "4d5979dc6fc5305f5d5472e8fe6b8f2d19c47bcacfe8d0a2af3eed952c6259f0",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 19,
+      "body_rgb_sha256": "45ffe6473dae98fc97c1a9bea2414c6dadae43a1a9ec670081dcbf332d5e03de",
+      "whole_rgb_sha256": "0c122a713647b044dceb6ffd35a4deb0bba5e3649990c46bdac92305361eb4f9",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 20,
+      "body_rgb_sha256": "07c1b458b8314de4110b2e1fcc9050ee90f4ea24a4e707c8e47735707735da31",
+      "whole_rgb_sha256": "e365ddc48a770a965aca73d2473183afe59e8bc23711595902d546ac8f996197",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 21,
+      "body_rgb_sha256": "3aaffe4e7abaa447c442207ffec618eb1c585468ca314d4f81512c6ab7d70d54",
+      "whole_rgb_sha256": "410f1f1f89da674a1a3f60a2159d76abdae840bf67aa221e54619269d66b9de0",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 22,
+      "body_rgb_sha256": "ede8cc5e0f86d728257a6f35a585a35700ad054910f46dd3911d3aefa9b2c585",
+      "whole_rgb_sha256": "a37a2ebbfee3586dea3f3d2921777527869dbf5006e16d7634f119765b310719",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 23,
+      "body_rgb_sha256": "c7d6c0bfe03726fa65439239a6bf7f0c453a81a5de3190247ed9254a0b8b08f3",
+      "whole_rgb_sha256": "3f6760febac2e36a2cbb6e9316961eece623a6ddfd943a34cad1d45060aee3f6",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 24,
+      "body_rgb_sha256": "46d4bd6a189613e81fe68ab6ea8dc640a4a7a378b1c0694307e3978c33f9b0bd",
+      "whole_rgb_sha256": "a920c7769ef8b63b9273e157988087ba9884d5a18852b4c98372356472f148da",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 25,
+      "body_rgb_sha256": "7574c46abc4456735b3dca4100dc9ecb987b0725469a1cea2f4d0cde0af9b528",
+      "whole_rgb_sha256": "80bb8f80d7d14481e4eac4f6f839c8808e4b1c2cde259d832edbf108e6e70090",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 26,
+      "body_rgb_sha256": "1833895287e17694968e06025d6b48f45efe6651d6f847953dab7e073c642402",
+      "whole_rgb_sha256": "6435e6044b9c224e43a378158549d81be864115ff2c657c9d6d391809cdf27e3",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        26
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 27,
+      "body_rgb_sha256": "ae6d3937ed64cd9c477ef14903dbaba8e31f6c3a587e538aba30f4763fb668e5",
+      "whole_rgb_sha256": "c7578fdb81562534ca3baef93c5833bde1c1283a3d5968a88c4d8b07fda29c53",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        27
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 28,
+      "body_rgb_sha256": "a05eb4f430cece500381211a194f80148f077e1cf33eff4709a704f1e98b1688",
+      "whole_rgb_sha256": "3a30625013dfb840db3edcf98835138db4d384b85e18edf3f714e2055debbac0",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        28
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 29,
+      "body_rgb_sha256": "608bb55b0a6a072344fb7ad5651b7aaf3a23b8997b2e85b8c8cc33b87d1c34ce",
+      "whole_rgb_sha256": "4589b8c7e5d7166569cad529e9810486a887021f02370a6240c6ff11b5f0f79e",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        29
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 30,
+      "body_rgb_sha256": "f144b666fc0a924ab5d37d0a4bd67c57cfa2c9ac0e350aed135ddc8b8030ffbd",
+      "whole_rgb_sha256": "3722cd326ac9d2d46670fbea4af87bd0fd7bf961b376dd150b6f654baca895d2",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        30
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 31,
+      "body_rgb_sha256": "3da5703649e9a882e2577891cd5742ee6b7b079ef65012ab178d347967c2eab0",
+      "whole_rgb_sha256": "2269b7b3f560c6025015d45c890a276c549081d5473040506edb290c415ed57b",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        31
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 32,
+      "body_rgb_sha256": "d89fcae75329dce3267f30e011bf4c0355671c78d40160c3444123e85da4c566",
+      "whole_rgb_sha256": "7ed5477f93a016036dfd210a0abf16764d1d52f36b0f05e52db2ba7ffcb8f5f1",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        32
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 33,
+      "body_rgb_sha256": "21ccd91303f6e6a4e5fe90666a415c21e884d0263a407895e2dc50ece9ab6e26",
+      "whole_rgb_sha256": "7b23caf59900323e7fc650d03abdddf9d9ef12a299d314ef4b24296c7f3e0c23",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        33
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 34,
+      "body_rgb_sha256": "5c81b0649ab8f3708c4b1721ad82a778aca29382e1311278e0f5c355b93a8bee",
+      "whole_rgb_sha256": "9b69cde6d897310a221ea1e6ed595477f14722fdd26a105ad4269327114913fd",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        34
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 35,
+      "body_rgb_sha256": "260ab56966a53fe60f69be1f7c71f8c5def506633cde33fa4f02a1de8d07acae",
+      "whole_rgb_sha256": "2b4809ee7e842d36424dc38eba3c17b57a4e751967982c922225a80157a3ad41",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        35
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 36,
+      "body_rgb_sha256": "dc6ebe683b76ba37e28a24c98a1cd7bec05d7752a12903ad4755856fc0950911",
+      "whole_rgb_sha256": "6b687c74caa3e7c783ba3a79e0109a79a82bb71a852001896abc2b5feb56c73a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        36
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 37,
+      "body_rgb_sha256": "9c8d3145a83da09defcc140a129faff8ab17a986987f2bc95385c84b44226cc7",
+      "whole_rgb_sha256": "d9909d06ebb22abaf694f730490bf7a94277e645ed80c27acf64fcf156ce75ae",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 38,
+      "body_rgb_sha256": "dc585db0d1175f9beee1e8e396dceb47a2bad70356774c1849bbf8de4b461b94",
+      "whole_rgb_sha256": "a5f5229d8f4066b0a7478a595ceca937d424a173478302a4cafec22ef377888d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        38
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 39,
+      "body_rgb_sha256": "6e3fcaf2ed01e03812e6c0a093349c521d94374b97e1858ee2ba10a85574a850",
+      "whole_rgb_sha256": "bebaf5179cd9c7fb4b625c338ee80441c291f1bf6dd74305eb972424d856e3b7",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        39
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 40,
+      "body_rgb_sha256": "96be2eb8e25edf1513a94a07f044c8236b93d6188c794de9aa93e1a5de72eb6f",
+      "whole_rgb_sha256": "dd661a18a3e9f413045adfe711e1de36b04b3f3e9cfe0cb8129d764cc1586abc",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 41,
+      "body_rgb_sha256": "2131a6c595719d8b49dc3b89399c3cddd21bdb441015e0adb8825a562d66d54e",
+      "whole_rgb_sha256": "87cbbb5248e37ac80e0327b0e43cf73351543fa9e2d478b09803a9fb9f128a76",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        41
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 42,
+      "body_rgb_sha256": "09d0bfc683efa965a3b03d764273003d4ef46aae6cda38844dd975f2c88c9c78",
+      "whole_rgb_sha256": "7105478b3f712a1f8b44413b2bc045bd3f9f7fdbbc79ff45dd237c7cf353cc5d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        42
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 43,
+      "body_rgb_sha256": "70e448fcd36ab6cade80f573678d057b6c4951c589ce0c08ed7026d09713b28d",
+      "whole_rgb_sha256": "b9903100438c17efed9c7ecfbbe7ecbf4a379727d37c236f2c1c1571ec4c4748",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        43
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 44,
+      "body_rgb_sha256": "aa9e7999553a7d525e4fcf52f153f8e815457210ad81e9ede2d32dc84edf3116",
+      "whole_rgb_sha256": "d0265687505151844c189b0baacf75f078caedd8bf075c00e10abaea6eed4acb",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        44
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 45,
+      "body_rgb_sha256": "4d0c2fe20519935e78c32a0dd39a6700d92360f12bcac82a54140a35e6166efb",
+      "whole_rgb_sha256": "d313a7e4699744ae00e05f4e3683d0f210af489a0b5872d127e9d57256844ee4",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        45
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 46,
+      "body_rgb_sha256": "6b3fcaa800529a45f754c57ac903a3345288848d314a3c42561decf8323bbd9c",
+      "whole_rgb_sha256": "0471329b605d0407446e50779abf70822154c7ba7406245d86a609676e07c63d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        46
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 47,
+      "body_rgb_sha256": "ec8712913ac59522fa55efc44e59ce1433ad748efed8fec7e6b795d1adc96671",
+      "whole_rgb_sha256": "1f77f230e341e7617dfad1336833b1c3c4791ba9f1c6080372cb5a7437a76fe9",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        47
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 48,
+      "body_rgb_sha256": "1bd3539a63460449d118cdc149c3f32aed7dd3cbe6e0cb17ce3605d72ce0c253",
+      "whole_rgb_sha256": "5ae50dc91808ce0e8c207e93ca1e3aa2e62d27f4bccda4424dbc8df16e10cd40",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        48
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 49,
+      "body_rgb_sha256": "ed4631101c634bdaec229b96a9c4c38555d9f6a48d3ebeb7610c678c2e296797",
+      "whole_rgb_sha256": "22b7e4760d873e55d84a22f2188f253b8b451cfc15942c4cd5fd70e746089bf4",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        49
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 50,
+      "body_rgb_sha256": "4a5c0000f919b23ed72f0b58d7e7e79e837f842794aed8c388f60ac375c6f833",
+      "whole_rgb_sha256": "398a2db4749a6503b1278c094ffd15708022248f00fef02f7704fade9e5d4e20",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        50
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 51,
+      "body_rgb_sha256": "7486674c34317d0f6007284372acebb37462d2db4ded2d9df723da8b68419b99",
+      "whole_rgb_sha256": "905cf98391815eec753fb719d1296436ddbb3cc2c079d91c9b6d991521b29b21",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        51
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 52,
+      "body_rgb_sha256": "7d9f26b45cca3378b6a8008f661c8b86d7347acab0785c4edd75757a518f3463",
+      "whole_rgb_sha256": "c9b09ebe26157ac0af062ac6adc8524839926996b08e25307fc86f71a214672a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        52
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 53,
+      "body_rgb_sha256": "3442a1002fc9dfb217b665ca1fa8e6a68128052c49c5ba69ef98426a62da4eb6",
+      "whole_rgb_sha256": "b26f7823c246744a200d39f48705ccd3e7a1369e7008bdc69886593075fdf962",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        53
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 54,
+      "body_rgb_sha256": "f9e1e158114471b4921b33c6e9d9f09a3a8e69f167a546dffc28878b916aab4a",
+      "whole_rgb_sha256": "324cd890b1287c36654a42e25051437adc4651ed01a629bb682e79f338e03f3a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        54
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 55,
+      "body_rgb_sha256": "30133592ddc03dc98598a90e19db46b7c5ab54237e18fbd7f9b180638c58970a",
+      "whole_rgb_sha256": "8cdc1e91066052aadf8d3b9f42727249c3677a775d94a58dab6b4518973b678c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        55
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 56,
+      "body_rgb_sha256": "09b56c6e76db4697738eada3cd1ca6ba147ab320f31b749df533f7ace19d24d8",
+      "whole_rgb_sha256": "2e41702afc1d0a186b0b542d7adfafaa557d8ee81c43d1ad3abf5128dfbc012f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        56
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 57,
+      "body_rgb_sha256": "02e337f85eaf5d3c60ee9249249d108f1a9ccc48dac3056131b32c242704c943",
+      "whole_rgb_sha256": "b86c8c5e170309733ac207f3875af1b2b3c6e6307bf7bc810d32bf616a9b93b6",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        57
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 58,
+      "body_rgb_sha256": "228060208df7857a5e2fb4c91cbc894026d30ceeaefc0c14919915bc10b30157",
+      "whole_rgb_sha256": "81d8793277e38b1e5321bc0acec7730fc7ded6887313e5cffe854adcea3fe83a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        58
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 59,
+      "body_rgb_sha256": "942b261d2ce85bcf55ac1373601ddfa831faf9a8a1f7b447d36950ea4b73f912",
+      "whole_rgb_sha256": "7ead5dbd4c33f3e7d715b14cb3b58948c6a1c4eb06ecdde2518dbd8b5a2503ac",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        59
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 60,
+      "body_rgb_sha256": "5b09de262bbb68a990d508805f1e3f816db1d6de49efab6700fb1b2205fc82ef",
+      "whole_rgb_sha256": "adbe76cea4bb33a27627544e00402ecbae11aa65ca13f26b88cf28f4949cf97c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        60
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 61,
+      "body_rgb_sha256": "66a07534cad355d1dba75900bf58d55f13ab4767a43e510356076e8935cfc613",
+      "whole_rgb_sha256": "a1a287470524bf86b09fee1af184eb32af75c760739b7990753b43d9cf95e869",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        61
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 62,
+      "body_rgb_sha256": "287ec57a8bd20aaae473494acba34e2c1687f14d197a5380c9d51e5ac895c5c0",
+      "whole_rgb_sha256": "a64ab9c5fc574c67f74eabec1f506ad1fc525ca03eedb83ca9afce4110fac955",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        62
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 63,
+      "body_rgb_sha256": "075e89bb1984b4c29e776ee8097c79987070fd48c1dc4003b8c350db5f56302d",
+      "whole_rgb_sha256": "37221ac0b6cd5b8bb59c6d198ec7c0c1db5c760634b7c55c3e39b467339e9d91",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        63
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 64,
+      "body_rgb_sha256": "19d7958d9ac1523ba1e4d96235a69900f2061c1aa34e6babcda507f5512e6c57",
+      "whole_rgb_sha256": "33f3259fcd3a14af4d92d58f4fb02903b6566e398d548cc3b666b42871f255ac",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        64
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 65,
+      "body_rgb_sha256": "74d06d850f88cd66519efd1d699ab1fe46421d43895d8837ad3a733807c78fc6",
+      "whole_rgb_sha256": "f23cef1b693309d48bcc48280288c5f4053b7bb9b14ccb0525b5ee7049b622d3",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        65
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 66,
+      "body_rgb_sha256": "600ad9672f159529070ede07354de0b8f9c2ceced368b35d33adf5c2d5cb9ecb",
+      "whole_rgb_sha256": "e6e7bba7781df9c518dc764b4dee0e4a13b081f2facebf40d3e2e5a2f6693143",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        66
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 67,
+      "body_rgb_sha256": "fec03c218e18cddcde6646eb5e16c75d185aa251ed4b453d2d62de96ec0aa673",
+      "whole_rgb_sha256": "d22b9240e2fc0cb976c9296a79511128a9a68b3ecc0e257048211d8adc5b60c2",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        67
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 68,
+      "body_rgb_sha256": "982e0d11735d74d81a60c482dadb90fe226cfc286dff130b5342d57dc3e1e0bf",
+      "whole_rgb_sha256": "b540dd0c82bd5a904f04463dd868bd84b1ed80ae89326fb06385a64e2a40efc9",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        68
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 69,
+      "body_rgb_sha256": "5c61fe42c48d6226d38217bac5430e56cff8bf47e85c2b9d2642696942fdb237",
+      "whole_rgb_sha256": "2d991c3ff9823ac2958b358ff476e829172993f1a42a555fe74700597e100740",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        69
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 70,
+      "body_rgb_sha256": "b7d2f26c724557769035a6012080b22d2e8904bffea49ed2b1fab40338e453e5",
+      "whole_rgb_sha256": "207046dd731341c9e8464df57c1f0aa561a63b828c5a474d46d68b2b46d8651a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        70
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 71,
+      "body_rgb_sha256": "204f91dd973320ab800219ce2df67db06751549ab58f4eb428098a03c701ff7d",
+      "whole_rgb_sha256": "8119fdbe6106a1fad4dd9b6d941dbd2ef08a8d77fda7fbf1b26f3a9710c1e99d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        71
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 72,
+      "body_rgb_sha256": "653466ca7c2369bbefb00829a00d1062d73bdf83ce56d9f271c086d33a59afa9",
+      "whole_rgb_sha256": "2b42623891e52b7cdd8b30090fbe7213c55e27a7876948869b25411e9dbdd2e5",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 73,
+      "body_rgb_sha256": "b52f60b8fb80800825a83e2bf3bd5aa8c19e4ee7ec6f4a9032fff5578bc1ac5f",
+      "whole_rgb_sha256": "f1b13c23cfbeeace8df0833066cf6e0c7e97ceda0e779b816baab8c568bdbb8e",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 74,
+      "body_rgb_sha256": "bf1f848a8385366fbb5900a307de7d0c89f7205f287508cf6c18c45a6f05296a",
+      "whole_rgb_sha256": "70c828b5a576e064b005a72ffaf6891102e17756f1177222e465de473f0da690",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        75
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 75,
+      "body_rgb_sha256": "2192a7d9b50e535fbc595316f58e734b0dd5b75770c0584316551e7061d3311e",
+      "whole_rgb_sha256": "d1f882a44e82c3d863f0492fe21cb14601475b7a25fa3aa9bf73bfd92cd3fc3e",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        76
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 76,
+      "body_rgb_sha256": "f614c9a91b07d36ab163ef5d9cfdcd9e067a90890edd11ba05f8b09ebf929de8",
+      "whole_rgb_sha256": "88a1f32b200813b2f4de05187a59dfe2d0cd847bbb8ec24d87c423f94e8223ea",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        77
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 77,
+      "body_rgb_sha256": "bea0d5224b521263f781818e3ada60f94af0d5dff5477783aeb65c74354a2485",
+      "whole_rgb_sha256": "222191fad0b8a839e73a18a4308bf1fb361637d59a1f906252577cb4b6130c61",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        78
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 78,
+      "body_rgb_sha256": "553c9bcd545ba5e31282a8d8ad347ff615ade5fb30f5f0f79514598668543cf2",
+      "whole_rgb_sha256": "9d5d70d81a0fbfba5953c8cb900274c28468f99ef8f9228ba91cfc3d9cca8f96",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        79
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 79,
+      "body_rgb_sha256": "80dc05662868d72e89b61f764f76c90160da223c25c51c42964688f0e35a87df",
+      "whole_rgb_sha256": "00a2afb30567769e07c6e92ab5c4c603f19748a62e4047fa57e4962750a63951",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        80
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 80,
+      "body_rgb_sha256": "d0c625eaacfe3e26e4f70068775bef5366a8da5004b2fd217087a40e005856c6",
+      "whole_rgb_sha256": "8ca169db33a5c130051e7687ad224903c2fb72dd9c8577e5d1351004ea6b29f7",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        81
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 81,
+      "body_rgb_sha256": "a5ab823faf3ce6cbaedf0361ed7a8871fd5ebb41afba633c60dbc79fa173a5b4",
+      "whole_rgb_sha256": "6df4f5e757068b7beff88cfb5569d82b1fc57fb28c4d2ec084de4fb404da2dad",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        82
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 82,
+      "body_rgb_sha256": "71b0c3c56536329c675aa7ec4ac11ce5b9a92181d69905ef240d38246c2efb58",
+      "whole_rgb_sha256": "327a9c60ef0d06f430533ad6f30ef7e9334489a2f28293b54f29be6ba88c961a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        83
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 83,
+      "body_rgb_sha256": "7a5574e50f2a85628feaee86ab627f51d72c42f44ed3422d9e3ab4a33520cfc3",
+      "whole_rgb_sha256": "601fce31f1d274985463ecb5ce789b67fd52c4fadc029b9d87f8a2d451cbeecf",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        84
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 84,
+      "body_rgb_sha256": "5884aa86deba56d102c5509371b1dd38ccde99606a606aa4f0d2b78c1984f0e9",
+      "whole_rgb_sha256": "cb92666648bfce864fd3a7eb5edb416e5eff612b3c46105e4a697d43d6273b5a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        85
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 85,
+      "body_rgb_sha256": "7e8f9beb55a7508b174d9ca12ee86c7ec416de9e74b3cd2a93e874bf56579a5c",
+      "whole_rgb_sha256": "75e50e278e60162272bb358881063ee6d5ace9f219a69a5cc2e15dc7b0c92c76",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        86
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 86,
+      "body_rgb_sha256": "d4d17e050fb421bd68c46fcfd52401889faf8f5f4ba9486e132239697d6e87ad",
+      "whole_rgb_sha256": "69ab9bb7e7f1387196eeba0ed3642be122d172fc33bfadaa759aa06972ccc713",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        87
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 87,
+      "body_rgb_sha256": "1d0296bad66542cca6e52b08401e8a92a15363028634e1247523e272403136af",
+      "whole_rgb_sha256": "5f9299db4f227230c7a9670390a640be032459b748b1b765194f15e3ba1a30ba",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        88
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 88,
+      "body_rgb_sha256": "892a5c733932b0071067023337cd8307f9829cff093eb891d216c83b7383dd07",
+      "whole_rgb_sha256": "7affe81d33ea0d1ebd564adce783878726f14ca7b396ec45e5b4ecdcbbd2d6e9",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        89
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 89,
+      "body_rgb_sha256": "3b690734c2d3fdb92f43ca8dc9754274ed3561650c97a2d856cb873d982adcc1",
+      "whole_rgb_sha256": "e00cdf2b732ddcc068c27f108b55acbf121027f988634535452b55b590e39dc4",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        90
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 90,
+      "body_rgb_sha256": "21b5d5c3467938cc3dea6d3aa4c0d9574c15ef1827f00524cba198d747f4096a",
+      "whole_rgb_sha256": "7344f1b86133537f43e7dfea3c40cb416bd8d0990d99e416d2cda992f883c70a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        91
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 91,
+      "body_rgb_sha256": "68166d1543a6e633fdffa5400b07aeea4b55c4569560fb1e17e751bf4a13bee3",
+      "whole_rgb_sha256": "d6222b1ad94796efc02ab81ccb0f1e00aeaff0711d9ebb93cdc9a0cc1a32f236",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        92
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 92,
+      "body_rgb_sha256": "34056ea0e93cfb1f7efe128e37eb0e74a27dc70b11b00a90a2ef7bb70e1698cb",
+      "whole_rgb_sha256": "67f7950e7fffb0e5c6eebb062f7ef1b8c82cf91139e4dc3df3313b5401741d09",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        93
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 93,
+      "body_rgb_sha256": "473ad72715629be2f8ae465dbbbd6875dcf11d9747edbe4113812f883638d285",
+      "whole_rgb_sha256": "e842166d3886b4e1535466d046f31af674c87fb566f4064070f3e0e69e6d4895",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        94
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 94,
+      "body_rgb_sha256": "0f78b8b747ed587bbcaf22c7dde79307b065e710611b34a5350cca5009b823d4",
+      "whole_rgb_sha256": "c7886326764ea5eab2d92fd5f81df46cc9abc37698c1ef9683937d0e5e82cf94",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        95
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 95,
+      "body_rgb_sha256": "9c635f6cda7aa33cde9b64d7fa91010bd6230cb86be37df8d669cf3bf5a996c4",
+      "whole_rgb_sha256": "d28fc1c79ed99e245f646f2181dc72ae54022f1b10ef75ba1d7df0881904db2c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        96
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 96,
+      "body_rgb_sha256": "d00f4cbddfdb0b442211d93918ced4da9906aa1935dbc45bdf5f0237063a018a",
+      "whole_rgb_sha256": "205ba88031acf50c101ff2f558932e7f7010e6ded29e5c7e7e8c8c77ef96b6fa",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        97
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 97,
+      "body_rgb_sha256": "6a0dbea1efa7d6869db0967449a7abe426706815d33bd07056d193534061fde5",
+      "whole_rgb_sha256": "910eb5a1c58df50357fde10da77a7c499cc24fa7a693f8fb5bc41ec064ade0fc",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        98
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 98,
+      "body_rgb_sha256": "e0f91edf73e08b2c758b2b3b06caa2e2f1ef48478d6f78e2d926e634786877e8",
+      "whole_rgb_sha256": "9410ec58fb7f9b5195b5f9dd3b89083169ae5f58d9cb7824554824a536e46f8f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        99
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 99,
+      "body_rgb_sha256": "2f073daf15988fca5bc674ef9ba0729cde653b34d40334258eeb7b7dd831ec62",
+      "whole_rgb_sha256": "fbe0c3166ac19ff3d0044eb3ef7e1a80c8f64ac8f614096a96dd47536bc5e565",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        100
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 100,
+      "body_rgb_sha256": "124bccf39fb13d0f4ea8b25c3c17618847c4250f1255dac8ed1f6895d60f6bcb",
+      "whole_rgb_sha256": "9c49fc6f10b3fd7f7f06a4459c2da8547d502f9eae959dcb0e7ca2ee7cd0e57c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        101
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 101,
+      "body_rgb_sha256": "a96e99f8c3d2728a2ed7019ae3dc91fad1d1a40593f2c10edfecb5d740f4ebca",
+      "whole_rgb_sha256": "16bf99160f58d01c03f9846caf720de361c4e0f10202ae4bb34fd8087056c33b",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        102
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 102,
+      "body_rgb_sha256": "29cb2f6df680d943cadb787d19cc1c4d8db5978ab6fa81179c5bd8ed9ecb543b",
+      "whole_rgb_sha256": "8d1867366758c1636544a5739d5b98e77a6a20412146243f4ecf7c64691fdb23",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        103
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 103,
+      "body_rgb_sha256": "006cab0d77d76a88d36a572e8feda408d093f87570d563e914e63ce3c4098b42",
+      "whole_rgb_sha256": "b6be94bbde030ca8f97f694c0a698b33240a3bfb83db845726b26c7ff56b474f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        104
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 104,
+      "body_rgb_sha256": "a214fc1a58ba4498dd8a0fb13f971ed806f03eafab57f66cc04359c84e83477e",
+      "whole_rgb_sha256": "71e7ffad49672d77528e58ec22085042f3abf3d91e3ef7a29b53a39f51b12f74",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        105
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 105,
+      "body_rgb_sha256": "03948b84b4abf1be604c155f260b136bfea60fac4503100372528e18e39221ea",
+      "whole_rgb_sha256": "5ee6004629a71bd5cc30fcc99fc4538a57a9ddc982a4e83e232027b863b1e6d7",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        106
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 106,
+      "body_rgb_sha256": "9ef2897f978c8423d38357cb33f252cd1e8102e2db793249a6bfe84abb9e37bd",
+      "whole_rgb_sha256": "c711c52be2d4b275d968bf94a03e3f0d5662c769d5066178bbcf03fc8e751a1d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        107
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 107,
+      "body_rgb_sha256": "1edead5e567a7d07ac2b1f50ffee271703472191ccfa795b5e0442c3eec60e6f",
+      "whole_rgb_sha256": "3af1a47af2397b00b3730e5fffa73b08801f2e4236dbe29cf8ca7e3c6c6985f1",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 108,
+      "body_rgb_sha256": "4a45c1e47daf0e0a0c8d166d24bf85bbd9fe7c4f8c4049661670c78fe424b33f",
+      "whole_rgb_sha256": "45b380ab780969a9b4e66362675f205bb5fcc5d80b2ecacbf29671dad1c550dc",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        109
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 109,
+      "body_rgb_sha256": "51ec55c2a2f18813b2b81f90a927970f0a8070f8605c38c875a8ed499847973b",
+      "whole_rgb_sha256": "d6bac6d54a5444b3768606636a43bd4db3dd30e587806667b5ec8d2412b9d1b6",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        110
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 110,
+      "body_rgb_sha256": "4b81ef418716bfdbc5f9f27cbbcba1284cf8ad9c2a1b1a36aa8f1c3b6ed46757",
+      "whole_rgb_sha256": "7274a63dce79caa8b7ee3e6847deb949e416cdea2e7b0d6ed316dbec8ad322e9",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        111
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 111,
+      "body_rgb_sha256": "f36c45ef0e271ff28a3f63ad4d9d879a58d97e08bd9b09002466d8fb9a3262a0",
+      "whole_rgb_sha256": "1151aa254fce8c6e3cadac48b00e4fb024b26ed7ff5884d5fde264467e2976ee",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        112
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 112,
+      "body_rgb_sha256": "9fc252ee007775593f87a9432fb5fe27c95c8d2d90f56ae2825b15fb0cf69fb0",
+      "whole_rgb_sha256": "340703f8c012abe4387ac0c85a4db34b60acde4d5e396640cec11d3814ed3942",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        113
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 113,
+      "body_rgb_sha256": "58450c3672b144f470d72e759544d0fda1b466be432d50e9b05b3f2a9ad8fba9",
+      "whole_rgb_sha256": "cc79fd8e135d485331c707a6a5c0ae872796e254b027f0f2b911e71866d756e5",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        114
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 114,
+      "body_rgb_sha256": "025c6775e659725c513db13e4cbb50711fbd3118d2e9317f732541238e6c2dce",
+      "whole_rgb_sha256": "85fee72fa8c99bdd5f7af5c6923a15bc788e52b8f9307c2304a0da561eff7c97",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        115
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 115,
+      "body_rgb_sha256": "b862d9415ecac189047cca0c40f93bae33f0639841aeafed19c6f9468b5321ae",
+      "whole_rgb_sha256": "3b5fe12a1241df36b0667791e23853452825895007b3bdf673ddb86eec5c3f11",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        116
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 116,
+      "body_rgb_sha256": "75e2615960146bf39dc85538fc22559d4f9561277fe7f5f8596c89e6fc0855a7",
+      "whole_rgb_sha256": "c4c661265cffc8760133c8da6278e33e6b0d5e3643030e2705931041fa8c2c94",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 117,
+      "body_rgb_sha256": "b0f1394548e68fa01d23addde3b3c571ae5fcc4056cfa104b74ab69089f79364",
+      "whole_rgb_sha256": "27ffc5cc7b40ff0064bccb8a970524552c1899775877e9516fefb54fab344b5a",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 118,
+      "body_rgb_sha256": "32b7fb4642f3362d2076d7e8fa2badaa77937470d4eb200fc1f266d6003c666a",
+      "whole_rgb_sha256": "723f1f65b9ba6e3e15826f365b4584a92b0be5db0ba01005b4ae124edb4e5eb6",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 119,
+      "body_rgb_sha256": "e4bbd852183880bddafe25c696d09ff1f80c2a3859f4ea4322b1a012f1e6b688",
+      "whole_rgb_sha256": "ea959e1ae97db585ea9cdd1372f6aae1a40d7d2bdb1f8a981e7eba4c16b99da6",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 120,
+      "body_rgb_sha256": "0fb3679261e29d78b2ccab31bcca2fc6236f3022e0604440332e544758566319",
+      "whole_rgb_sha256": "55078e9d18ae3e1cb69e449139fb6be7c3452ac280527ef3cb02550c078d89fb",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        121
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 121,
+      "body_rgb_sha256": "22062d238c3419117b08f38c20ec352e9e74f19fe92f5f548ad5f3800e0b0453",
+      "whole_rgb_sha256": "15fef59eff10edcbee946fb3f14d26860ce32f756d61fb90602813e0d4e26fb1",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        122
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 122,
+      "body_rgb_sha256": "951a66efb4ad296bd19028c48aed256442f0fd7f6526ad89fcf05103f2a34a31",
+      "whole_rgb_sha256": "131c922a4a6c33138786544bdbc4cf2df46ae3c227476f1854c4952eb59ccf6e",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 123,
+      "body_rgb_sha256": "95691c81ef15c4a1fbe73df4e8a8d871a74d71276c8a2e8965506ec40755556e",
+      "whole_rgb_sha256": "1aa0161afe2ccad7279fe060bb4e60c85eb1f4d2803afe7566caa26b502ddbf2",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        124
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 124,
+      "body_rgb_sha256": "dc7588e83b7a1c2e90dea06f54af3b356c667e6b71340c26ec986e73d34699cf",
+      "whole_rgb_sha256": "2c55e4649baacd66a6b4eaecfe18f698e15d88349ad8e99cfb50d1d0dae8179e",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 125,
+      "body_rgb_sha256": "199939107d108118ee870a452b5db75ab731f7681978fcb7c5fbff914808f545",
+      "whole_rgb_sha256": "e4e723aa6f3d0073c936100a06b324c6cc61313637b436be83a09e839c955a87",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk01_final313.json"
+    },
+    {
+      "physical_page": 126,
+      "body_rgb_sha256": "ee345d8ade206de586a1dae3370169e23e1e0a1013762353eb74c795ba8c9b27",
+      "whole_rgb_sha256": "f3e3016e53624e532561b70129fbedb3706ef7ebaba8013bd6274a0c1f0972e5",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        127
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 127,
+      "body_rgb_sha256": "890115b25fd8ea9299c44131322cad4a3eb8652dfec1f078d813ce1c93534a88",
+      "whole_rgb_sha256": "54929f0ec1795e3b08a73efbde9b309c263e196f6f724effbad671a9323c0b30",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        128
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 128,
+      "body_rgb_sha256": "475df3e08372616ba6bd4539ead83b073f737bd871227b1cad6076d0f94b7498",
+      "whole_rgb_sha256": "c66550c570a8942f582d8ab15cb694c860f7abe29707ed3d300ece001fb10f4b",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        129
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 129,
+      "body_rgb_sha256": "57df46065a58e2385cbdde5e1c8e714f7c50ce2a7b85c65760de90fbb2283548",
+      "whole_rgb_sha256": "a1b96027efe6f2b24d51817fb506097277950eb4c4cc85cd1fa16587b8bbfde6",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        130
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 130,
+      "body_rgb_sha256": "78333433b71c3c95c227b79a7a2a0e246833bae34b31e205596468062eee4689",
+      "whole_rgb_sha256": "a47a5fb77387698dfdc537fcd729aa431343be244b14f2a3c8183aad5fe1b096",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        131
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 131,
+      "body_rgb_sha256": "cc67061838e78fa4531092a2318c087a77cf93b21500dc264e2043d27b0922d4",
+      "whole_rgb_sha256": "e5db1383e88507a8c290c7439898b897e06f9036f434c6793d359b6eee669d99",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        132
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 132,
+      "body_rgb_sha256": "b23f60d53174f8f8946ae7ee21b6f930f2f16e569e3008b65d4fe465723d7213",
+      "whole_rgb_sha256": "2633c9e9deb66cadfcc901371f8535c352534778828015c7bbd7583d5f689b2b",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        133
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 133,
+      "body_rgb_sha256": "654c5d7a32989ffbe8563b51b2941bfcefc7de5481d856130dd4ecab4f9a6967",
+      "whole_rgb_sha256": "0523729256dbb11f5a6bfe96ed4af10ab472b902221527e90632194a2df0564f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        134
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 134,
+      "body_rgb_sha256": "fb233c59103da1d632811a39c593f5ec4e94dd584c80cf746e96b3b515e10b5f",
+      "whole_rgb_sha256": "63ec748a4099069be93ec1657f05e4c45e83a2fa1f4f8098c195953d7e785006",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        135
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 135,
+      "body_rgb_sha256": "190c240844a68170ab8ad19a6659f432f08dcf52d0610549d395d066bef729ae",
+      "whole_rgb_sha256": "881b2daaabee2ab7cf41604db7862bd6e471a4d16e4d36bb116119c5be92027f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        136
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 136,
+      "body_rgb_sha256": "0efe2888dc8070806a18f5d4a820fba7b6c04d9ca33989fbabbb3dd691925d83",
+      "whole_rgb_sha256": "afe78719099b6e9b909f4053e5286cc65efe1ed424300342976f38665a1e8003",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        137
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 137,
+      "body_rgb_sha256": "ba48f22b2d7eded9484f8bb628b818e2a3517b0abc30cda41fc9f4e3f306f739",
+      "whole_rgb_sha256": "8c2102d2728516aec2c5f683be2f82757c683262873e1191c5a16c3de01342de",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        138
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 138,
+      "body_rgb_sha256": "a29580319c2bdd78b8289659fe8c5a38b5648ae1813a1f4073bfdb53d942cae1",
+      "whole_rgb_sha256": "78dd271bbf6e2dc0ea81ea7b33d20fff64ce2af2dfe64c4ca0495529882138f9",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        139
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 139,
+      "body_rgb_sha256": "4f702cdc9429b2aa3ba72eb0b442a27d8aa07ae85a026e9761732eeebb26e2b4",
+      "whole_rgb_sha256": "401dad987f0ddf905a5499295a71425d90d1fdc511bd614880000b7b16eb9665",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        140
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 140,
+      "body_rgb_sha256": "1635a80c7ae891e11b9c13846d5c6a3906532e7b1740463df2e099c803832c01",
+      "whole_rgb_sha256": "7d3db813237cc144c0373eacc7b48eee4a24041502e634596f8c5bdffae9cac0",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        141
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 141,
+      "body_rgb_sha256": "10e76075679ec7534f6221f37daf4011c347496c6df9d46bd143bab37edb5a50",
+      "whole_rgb_sha256": "a6e1f7c24ec32f3965f139dbcb1e06fa1b04317de297b5aa694501110569bdb8",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        142
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 142,
+      "body_rgb_sha256": "3378919487c057ab970a299428fb3bc3420ddc4026c59fe73d060f29b8fa868b",
+      "whole_rgb_sha256": "0701f6e6a3d6135161b2f4da64d59262ce95752febe299d7e37eea1b79122df6",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        143
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 143,
+      "body_rgb_sha256": "4f850169811772f1c242c846996fb9b8b50bde69f429126695635fca24d2aa4b",
+      "whole_rgb_sha256": "c11a7d3a72e885cf49fd62884102419a15fa667510820f8a342cd0099354599c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        144
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 144,
+      "body_rgb_sha256": "4c87603d1c6a72b2a6321cdc96a210a7985119a9bef61f314bdde3b1b74c6c1d",
+      "whole_rgb_sha256": "6353891f7454036126bbfef778130f409f27e2b2f8a09f4e1ad82a439bcae13d",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 145,
+      "body_rgb_sha256": "af2fcfa458b7cef72939376c35ed20af67d02dd807ba4d5305aa9c5a769c3684",
+      "whole_rgb_sha256": "ed95ea7b963316ffca3dd2c85c3fb60ca4cd5e02654c0c5d4479101e9d880957",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        146
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 146,
+      "body_rgb_sha256": "57be291bebfb51d6cd4fccc6fb78e00e3cefe9a497ec5d7cb0dc91a91b6a91d5",
+      "whole_rgb_sha256": "f61586c269a0e20b361acd122bd439d85b08586f10eedcaeae21100b1775474b",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        147
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 147,
+      "body_rgb_sha256": "23a25eeccde4467189a5af54db14a67950d054d3d49f54a25454e4e826c9396d",
+      "whole_rgb_sha256": "937f344ee57c67155a0f9bc0932812b58e6b88c79db791846cd9f50d527f844b",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        148
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 148,
+      "body_rgb_sha256": "198857a21cbf3dd6dffd480ed03322323cdec31c2093d82cfcdfac8bf24e8140",
+      "whole_rgb_sha256": "7d0cb6862859dfa1abc2f71a4973dbe769a4b7d617874d7c9b741ff637bc471a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        149
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 149,
+      "body_rgb_sha256": "9d821613de057566e60c8af395cf29e723a4c7f375fa4bcef1609b3309011fbb",
+      "whole_rgb_sha256": "3a9e01366ad2abc121d4e09a25b39ce6394958520f8301351b562f6f9c5540df",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        150
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 150,
+      "body_rgb_sha256": "c6ff00a654ee97ba9920ebd01ae9ac574ef3b1ec5c1a707d7b4ab1cc2c801917",
+      "whole_rgb_sha256": "d395ff9d15be486742075a6312367923e81e12ff7223dab7f035eb8217412d9c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        151
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 151,
+      "body_rgb_sha256": "e6e26173fc8a65fedf61a16dc44ff95b8a1227bd7290c05bc16e6558f4a1e6ad",
+      "whole_rgb_sha256": "57cf3660607c12b3aaec95081cc2023d8139d215e65c53f8dbee0eae92603743",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        152
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 152,
+      "body_rgb_sha256": "b0fcb727e08d1915c1b80dc6959a88a524723a96c0f9e41914b8aad0800fc968",
+      "whole_rgb_sha256": "573e531249dbb50f6a895a33b4fc01689aeed642ee32e2588003fd28540ccc5f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        153
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 153,
+      "body_rgb_sha256": "5c6f97dda1db90c1d44e1b99be5f524e9df88c1667c16dd9c601b72a6ea8317b",
+      "whole_rgb_sha256": "ad104cfae44cd927c30809b61b05836c017b71969f2cc25a103db34d3dd8abcb",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        154
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 154,
+      "body_rgb_sha256": "dc96acdc1b75e96b491ab21ed885e43d53809107ac2643f5f7c37d2844c54712",
+      "whole_rgb_sha256": "683931badd44a27e0ca6eaaaf5f7569df565ce714afd7857d74308b259d9d9ca",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        155
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 155,
+      "body_rgb_sha256": "b0e0dc4bc73dcc3ee868f8c2662659efc79b0f2a808f6408bfa3c36938ee5a31",
+      "whole_rgb_sha256": "daefd9aa65a1fa05779d8c383dcd704c79efeab91724d95cb3a2b49b75555cdd",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        156
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 156,
+      "body_rgb_sha256": "b086a43a2082cb18fab1f7365f9abfff42d5244de4d725d7490f9e8f62f441b5",
+      "whole_rgb_sha256": "4020c67ebfe7fc6a27dd6233fe1cd8a13234ec4c8c319657170447f65ebe970c",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 157,
+      "body_rgb_sha256": "4e6b5d3b4e3a1e60b4d7945b90425924a5efd7508acc14cb12e0bb2e9b3e7f84",
+      "whole_rgb_sha256": "7f4987b633299966eaebc88ceab896df5d3389e8605b78e2bcdf7ebe0a242140",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 158,
+      "body_rgb_sha256": "1940b0d56ed8d93772bcacc64866bd106a12f6a7b9f62c46173501c7452dc2a7",
+      "whole_rgb_sha256": "8375154d8f9172e90b621d665825429182c52cf57b7496a70a36e1699bfd3c7a",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 159,
+      "body_rgb_sha256": "ea8fdfbe27cfb002e0245d8d26bbed382671cfd384e054338f4a757841f4547a",
+      "whole_rgb_sha256": "88f4f05280239e82c56a7ae3c205831a928f9c55d702414d863867850e7aea4e",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 160,
+      "body_rgb_sha256": "b033351eec15545f4bd9b41ad15770b772942b4246e30052ba6b577c251f441c",
+      "whole_rgb_sha256": "03bebb6d752eb616f03d0ef09ddaaed0f34fb8a1003f85b1869786fdf5fb4da7",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 161,
+      "body_rgb_sha256": "31a43eadb70f7d442f34089483495c089ab39df3cb03c77d35067cb37fa65e32",
+      "whole_rgb_sha256": "fae38ca1692f188c7ce166084dd15f1905b05ad6a1a65bbfc80277d683bb37c5",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        162
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 162,
+      "body_rgb_sha256": "47a960e0e74810442ac1d4ea6f20bf9e5a93d5c8eb79cdad1a7bd92f23fabb9f",
+      "whole_rgb_sha256": "a352723223aafc663914350b6060c9945008a07deaaff44f163688b1d259a0d7",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        163
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 163,
+      "body_rgb_sha256": "9f4a33804693617aec4db69e1f7ffe5a40e0091788d9851a761138c00df90478",
+      "whole_rgb_sha256": "a64747761c53f876e69d1e35754932ec35050e0b286264470d93552e98108684",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        164
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 164,
+      "body_rgb_sha256": "3fa4423b988470fa3df3e4cddf79459476793eb8cd70f9e81a0242eb3d63ad69",
+      "whole_rgb_sha256": "97ba61cde133a2a52978af4a8f93189b36c2bf116639aa71cfc08f929e1c6ae5",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        165
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 165,
+      "body_rgb_sha256": "081f5cf2a22b07626da7dd8e8d864d0e1b2f807ef1875e79a8260a5ccc03b846",
+      "whole_rgb_sha256": "5cf25ac2d9f270c7623853e64616c530456fae4bbfe7544b4b2591c7f31d0efb",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        166
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 166,
+      "body_rgb_sha256": "b693a8adcfc5c0fe4bbe3222b16daf7c17ca52b6534a6cc59732097ccf204c28",
+      "whole_rgb_sha256": "731b3c77c1a661aac9407f05853353e899f2d2e5515157d8863ced99564475c3",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        167
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 167,
+      "body_rgb_sha256": "c3e4e64f75cd5a47cff87ccea20192a1a4ef989b25706f5ebbb62f8cc9ca0b17",
+      "whole_rgb_sha256": "b295c6f45c7a1858fb8529481a0cd4262493f84c69f6464c2231a9bc59f689ac",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        168
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 168,
+      "body_rgb_sha256": "1ab358c4d170d940fb696ab05e25c331d54e278df715d4f0743c868499148381",
+      "whole_rgb_sha256": "df43fd78abf632e6754503c385035f8a1158bad0046991b90528aace054ef91f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        169
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 169,
+      "body_rgb_sha256": "cedda0593ea6b5bff2673f52e34cd8eea42622fd01731a7a6aa66a6ea0cdab86",
+      "whole_rgb_sha256": "ff5ea72962e4e8847ca2e4678e58155612aaa15360e24d982570a6505535b931",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 170,
+      "body_rgb_sha256": "a3ca783661aff6d8a1e3a7a216391b7e878f1c830ffb666a9874fb18bd4a353d",
+      "whole_rgb_sha256": "931d875edab67ba2290215214ecca1409e337c95b23ff8edfa8c03bbc5ebb8d5",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 171,
+      "body_rgb_sha256": "dbd446d9cf2d22ecd30ee2e3703669905025d6da35dbc8f008bba6ae98058e80",
+      "whole_rgb_sha256": "e25b9d60cf6391a54e612f21c3487824e6057778727656caaaaac2abdf388c11",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 172,
+      "body_rgb_sha256": "174bd46f5aa1b05397d62b13a40c31f3c601fce33bf6b1bf358b0ada06256fa4",
+      "whole_rgb_sha256": "d98e3571c24a2d85f56354276f787a38988d80c544d19724f4846a6a5b810c34",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 173,
+      "body_rgb_sha256": "3710d11c25992459fef28c24fcbb616b54e15ecda69a442b3513782dd78d4419",
+      "whole_rgb_sha256": "903f02cd390f0ce15dd3d0b4aa54f9f0832ce72f27b1ce07e4fb085fadfa7e20",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 174,
+      "body_rgb_sha256": "a5106490e166580aed66f5d2bee2c27cf333fe51ac8604f012780451e68e3323",
+      "whole_rgb_sha256": "b1003f4e0fc51ad17e8b2f402be4899290d85c3f550b385006b949eb43264e19",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 175,
+      "body_rgb_sha256": "b9fe1bcb99b5e091cfcc4eed393a8e5c748882401212dfd18dc760a5c2d7ff40",
+      "whole_rgb_sha256": "752225482ad829e95008d426f7e028148af8b967924b431c014053fa2bb06226",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 176,
+      "body_rgb_sha256": "368e052bfa727bea5ad17192fbd603b01fa01293560c61d20b99f1c19cf78d05",
+      "whole_rgb_sha256": "34ae7aab441cfdf76e417e47639a71c1adeb35911511013a268d5327ffa09230",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 177,
+      "body_rgb_sha256": "6c329a73a06af91e401d4fc29f5045b2e12fd3e591d42522fa8f0334d5437961",
+      "whole_rgb_sha256": "254e9af483530a403d8a501546d14a7d28be11f454e2fb958a64df92ae3bcfd7",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 178,
+      "body_rgb_sha256": "8edbec927cbf132ffb9555f500cad7e11b54dc91fd35e8d9c3dea032c2738e78",
+      "whole_rgb_sha256": "6b8bfadbf3c364c469f8c551b936b302110b21d260d17829eca219054fae57f7",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        179
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 179,
+      "body_rgb_sha256": "bf6dbf721c24fbda858e5496ff7445990b90c6107294e9417540aa1e1095bb8c",
+      "whole_rgb_sha256": "6ef7a881413d692cdee47cf2602ee38981019178e27c95aecd994d3e759c7e0d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        180
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 180,
+      "body_rgb_sha256": "f9b0372d73e3eedccc87878dbc2a709b36528f66f5b409ec819cf36eb0dfc72a",
+      "whole_rgb_sha256": "c6b444ef7582d304649fcad092749bcbb66cae455d89cd229077abde0b4f84d0",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        181
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 181,
+      "body_rgb_sha256": "6ba6517c613c819043fcc324b9e78a6e4a1925c67b28c7d995c73e316c248ac9",
+      "whole_rgb_sha256": "cb21b95af602ecdc0198c361e13fc3287fef53b738df19973519622952d7859e",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        182
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 182,
+      "body_rgb_sha256": "34cda5bbfb00f81b07f835296db886b954b4ea9ff09cfe8e13507be2edd8ef1f",
+      "whole_rgb_sha256": "bf19a8589c180dfc6ede276d9a667289c9f80e0c170fb0f433d273cd750c19af",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        183
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 183,
+      "body_rgb_sha256": "ff9d5f4f75c334a2c10baa292609b764b1fb0c17df048beda7710c710551c461",
+      "whole_rgb_sha256": "2a5d450425009ef2e4733baf6e2160d9dd2fce94583d9f9058e47062b867099c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        184
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 184,
+      "body_rgb_sha256": "35ae12e914bea0657221fa35ee9a50cfdd54edc63c90b519320d4fecac97f46d",
+      "whole_rgb_sha256": "1aa04b90da8b56e076a3a222e115177b3fe3f00722b2119c5554d9996eadec38",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        185
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 185,
+      "body_rgb_sha256": "9a3315d67af6e921adfcc3eac094e3419b403b9e84e527fd40e601796c3b4e35",
+      "whole_rgb_sha256": "c6eea76693a79debe6e6d9004e9a2b68185979774dc2d354a6ef41dd244044ed",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        186
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 186,
+      "body_rgb_sha256": "bc9e84e043dbc7c967657d79d3867ec95e8bf7434d57143a6bb2cf6caaa36a28",
+      "whole_rgb_sha256": "8b99a0a85015d6358ce0ce536e8f866f1770cd842c62ab57f03df9b403c2a0f1",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 187,
+      "body_rgb_sha256": "bb8373d28f61a3e464bc20af8e62dd112ebbc8e713396436220a1f361368f472",
+      "whole_rgb_sha256": "5c313363be25cca36da1f4f5b0de7f42a6ca1f506b827bf63e34dee84dafe591",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        189
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 188,
+      "body_rgb_sha256": "cab3a35f1cca3f0ec733cdd0302e2959a469c36ccca48ae79e2758fbd1b2da9f",
+      "whole_rgb_sha256": "dc83e8499506bf04496b80ca7d0b0bb0c977b9581b4036d7dd42682b1c13d119",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 189,
+      "body_rgb_sha256": "e02294d008a4e29c7ed26e3c1521e72e4211bde9efe3fba13f024b35bb997dd0",
+      "whole_rgb_sha256": "c0d177726189dd4e356da2945fb77ad251c16443a8fa14d5804dbf1314bfa673",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        191
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 190,
+      "body_rgb_sha256": "f81c33f1207a10d982aa4d7887d3cd9f2f546e3a04c57370f84b64305732b5e8",
+      "whole_rgb_sha256": "0e827b5332655a2394322e62599eb63306da46b35ac9c76de9286fe2d366ceed",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 191,
+      "body_rgb_sha256": "3ddb3cd955109fb00339c6adb1b4df375018db3573a6a36137f017058ff5f30a",
+      "whole_rgb_sha256": "f7e3d13c2adbe9fad39cc39bac2547267fe4fc2c1accfcf8a1929da848a1bc29",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 192,
+      "body_rgb_sha256": "acdd05819232c3a851c27a483730e86aa74b6f6a8e392f39fb1ee7667f82aba4",
+      "whole_rgb_sha256": "d69d149b9a4724ad26ad2409027c1f6a6899a7228f7eb82de0cceafb09abaf35",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 193,
+      "body_rgb_sha256": "e01b8e2b9de42b3b2edd915cb3a1ef7b4aa445973b52db901c0edfa86a09329c",
+      "whole_rgb_sha256": "b5a5b3068d781c9873dac3150b71d2dd830f4bd96bf14cb155091028b09a9635",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        196
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 194,
+      "body_rgb_sha256": "ef19a1cdc0070fae22a07bf3bef42c3f3095c9f0a1884d27804b2769878b8027",
+      "whole_rgb_sha256": "e7a032105ff70c09a709d4a4f03f4d2536125fe79c0d7b69014058656e134b87",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        197
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 195,
+      "body_rgb_sha256": "999231507d514ed255486f22ffa8d7374fc22e0e4d7da2621d987c6312c92df1",
+      "whole_rgb_sha256": "7cc5f795aa4210cde5519414734c9c670f6562eab3108e8e3213225301147aa4",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        198
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 196,
+      "body_rgb_sha256": "02e375e928505a4a0ba2a7668e0426834cd8eec2e1965243273fe19169acc8ff",
+      "whole_rgb_sha256": "74efd76dfdd687aee8a37a9f86111b6db397a587344a5a86272007c11144b07a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        199
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 197,
+      "body_rgb_sha256": "ef6d68523e428178022e73927069e35b0ff6414e77148f19c9a6c21339f64418",
+      "whole_rgb_sha256": "710bb782e1d84cbdf05b554c629fb112f936831c5766afb66752009ad4615176",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        200
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 198,
+      "body_rgb_sha256": "e6ecc6805cb4210a6e4667dde0839bcc084c0310bf294c235a3f63539b7d3e33",
+      "whole_rgb_sha256": "9ca2aa2b9d0bbd06bba7c241a03f19aa89e963f739877ca80c37f80ca479b2d0",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        201
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 199,
+      "body_rgb_sha256": "b5bbabb68dd17be5fbbbadc344bce620581a2d7c99d9055e9f4ca37bf229e7cd",
+      "whole_rgb_sha256": "b1bce6cb66502732eb7f6bb2b8f9fb3c72055cf44accf671e773cc63d8697872",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        202
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 200,
+      "body_rgb_sha256": "166cb9fc88404fdcafc5fa5e64237d3ea67df538bce3db78c08cefa205ac6d74",
+      "whole_rgb_sha256": "63bb6faf5e257de3628ff47415299efdbfdadbf52d6e81cd738602de1eb7184a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        203
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 201,
+      "body_rgb_sha256": "9543ab2c1de7ae7131c65a9131836f78142d899685562476f65662ee57038079",
+      "whole_rgb_sha256": "49061314ba156ef784e6040628b942208874663c1404f22db042d6a45683a7c8",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        204
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 202,
+      "body_rgb_sha256": "7c057a67512ce01938540f5e3fe9686097bb6850ebbb07f297f6246c7f687de2",
+      "whole_rgb_sha256": "c86dd0a32b75080c5eb504af97feaf5bb3ec0321f2124b1d28863e0448b50934",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 203,
+      "body_rgb_sha256": "e29c28c8702b82fde4e0b17f8befa36ace6e6c49c9d3917af593141f08497503",
+      "whole_rgb_sha256": "85cc6c0461d4d724d8c01c6b908e3a8859371220878b22b9bb626a3fcea2dcc3",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        206
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 204,
+      "body_rgb_sha256": "d461e388b175eda5ad9ebff54372497970f816c40f11820b485b72da0e9403bf",
+      "whole_rgb_sha256": "66377865f0ac0746fc981cceb5b7d403bfe5a6df82633b604a50e16f355dee44",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        207
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 205,
+      "body_rgb_sha256": "f9c1c325f463101d0575e343c2831e3ad6ac9afa8b016282230717f2b69ffa83",
+      "whole_rgb_sha256": "1e99e7b56fe29d89f941123d719594e12968aafa33e4ab14232587358f4d12ae",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        208
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 206,
+      "body_rgb_sha256": "8942809573c019f20b8da7b0af6451b8c1315b3fe264b4963991784190067eee",
+      "whole_rgb_sha256": "06c49c4b97a3aacc989b16e096d44e974b03f540b684cd83c7fb18782a852539",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        209
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 207,
+      "body_rgb_sha256": "cb05313d6ea35996a236b3152ca46082c21a8daf79c6d2deccbbabdd9f7edac3",
+      "whole_rgb_sha256": "3609f471e90eef9b85c78ccaad255f62790b84d690e588e452504ad32eb16130",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        210
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 208,
+      "body_rgb_sha256": "bedf74ecd1ad6b16498e048cd686d1eb3b1895e01aded4f6619fa52b29b2f1a2",
+      "whole_rgb_sha256": "400696e26bc9bf5714716b1f9f92acd0604a55487d36258ef354fae7d189ed2e",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        211
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 209,
+      "body_rgb_sha256": "2d1bb149a7366408af59dcfad0c6bd90ffaa0c3fe9c4e8bbc43bd0203b7ad6f6",
+      "whole_rgb_sha256": "b703780e9d16c14853e07bfcee9b8c9405287a3d82da3afed756977653d7874d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        212
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 210,
+      "body_rgb_sha256": "f4c82dcd6c84434eab2c329eb20f988177e665deb82bdc51ae64156d85b5b330",
+      "whole_rgb_sha256": "119bc7278e6cd1275e1ec7776fcd7cd9549725af55d57e1122b680c6c14e40e3",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        213
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 211,
+      "body_rgb_sha256": "51cd6c605fe168062707a4d43b4ea9b87ae2c22e7d320fb09cf0e9fbf54f849c",
+      "whole_rgb_sha256": "74200ca7c286ce33df8785b151c95561ef63dd556cd513264917158d1f72f3ae",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        214
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 212,
+      "body_rgb_sha256": "4bca96650c6df9e63b694edfa2c8a5d4e2f2ce8e2277afe174bfac425f6facb4",
+      "whole_rgb_sha256": "40a2769d7c8f36b29049fea91233238ddde55c7e044fa7a3a46e2d971120d1aa",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        215
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 213,
+      "body_rgb_sha256": "c8f8ba6c0001d092ad9a5dc8cc3c2e600413464765109ac4fe49436eff866af2",
+      "whole_rgb_sha256": "6d64c353c2e2ba817ae89a3879a8eaffc6f41aa7db21bfcfe7111e0f59a1b356",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        216
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 214,
+      "body_rgb_sha256": "00e8a4ec750a6eee1c625c98c970ed6123c286f8c160ab989d5802589e497e2e",
+      "whole_rgb_sha256": "a26e3b76d9c9460267bf11e1074c020c24285f45483742385a6b4df7a7e69c9e",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        217
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 215,
+      "body_rgb_sha256": "297af24d5952cb994a872c465631de1740f2e073b301d105ae54475e1895960f",
+      "whole_rgb_sha256": "904beb2a69d43a5a711614b3df38a4a1f9d537366000111ac1f9fe324250afd2",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        218
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 216,
+      "body_rgb_sha256": "9f949a2a9171781e01131aebd876a4ea54fa2a8c282579f2dab8359e6e720ad4",
+      "whole_rgb_sha256": "b969df2f8809e1b927e3eac8acc5434f091491b0311c37d6e9473c637a59e7e3",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        219
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 217,
+      "body_rgb_sha256": "ea4f587b77560c77aeb80a82bbd784fe2f3ce854cc5d5a2bf599d418420a356f",
+      "whole_rgb_sha256": "ce556154a70cc72fd7b2c0dc6b17758718d04fb3b147605615c3439fedde4b77",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        220
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 218,
+      "body_rgb_sha256": "769d00336c02ee5c58e92b2ccbb84d9a4ee1656f73b0b95fbde8183af2f72086",
+      "whole_rgb_sha256": "19b292f1968b08f8a6da159799bded01f3c9873498d9432f8950b2b551959e1f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        221
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 219,
+      "body_rgb_sha256": "f36cf6eaa7d4555b69bdb062f0862a50dddcc0892ceb5910c655fd3d2d848415",
+      "whole_rgb_sha256": "b21ff15cec110c2364126e1459e25811b06b5d8b0f9d8fc3ee0d6cfbb6d00bdb",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        222
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 220,
+      "body_rgb_sha256": "ab3afcb745fd2dad1ad1b8323592da857784a5fdc58908e1bfebcd264fa3b39e",
+      "whole_rgb_sha256": "cca33982e464be7e03cfee14729390513b1c981c9b9b20c7040ff2b2162c766d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        223
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 221,
+      "body_rgb_sha256": "9378de62831c1cfa2bcd73c16de588d10c38d4029a860b10b4a0b6ae9e87525e",
+      "whole_rgb_sha256": "23f8f881342b0a9a93d269346740b15c17c9c79e83b0b26bea5b33a01b8a16c9",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        224
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 222,
+      "body_rgb_sha256": "b6c92cff0f56493cfde29658897c38e54e24233f1acca5ff3d579b995fe54dce",
+      "whole_rgb_sha256": "3ec3c4f79aefc7a4ae988c5d739b96d70f4733154ae80abe28b251c8321ab2ea",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        225
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 223,
+      "body_rgb_sha256": "28239d199cafa7c99ed6f48ae9f72103c880dbc607e55a351e5b62b48add37ae",
+      "whole_rgb_sha256": "c6ec7fb1b1566e0ad5b79e5704309171e640b3de6d0174abde4e88607303a8d3",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        226
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 224,
+      "body_rgb_sha256": "4f3e4e0a8f07ff980bf025fa1487aa4cdd8d8ca990891111f2a7d5dd2369f9bc",
+      "whole_rgb_sha256": "06215d86f6a88b464cebb434d0b8fda346834b4a3c061f8062afc3a5aef282b5",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        227
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 225,
+      "body_rgb_sha256": "5c7e71cd17d619a8183669375d54a1ffdb4cca753c1fec490fde6cd5fde20007",
+      "whole_rgb_sha256": "1d1368cfa6292788a2df0a1a52cc8b97950755b28e4f05db38782f5b564a6bf7",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        228
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 226,
+      "body_rgb_sha256": "17d1e172b9f94373f67a60b7ecf74caeee54f3943dc72b8b3a2da320b962539a",
+      "whole_rgb_sha256": "7917a0fc5aa341cd5b325ad8e7070c79d7b9e2134d74f22131f670e5b7c7ff18",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        229
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 227,
+      "body_rgb_sha256": "69b904e0d930fcf6a7a821d592f11eac4a43861f10b870347fd3f93c72a10bea",
+      "whole_rgb_sha256": "1f728c7ba82bf3d300e1772444b28f96fb7c5000e880a33bfaeacb1ec9721cb4",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        230
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 228,
+      "body_rgb_sha256": "a6fa7d4eb113c0c3e1fe84ea3f960c9a1fca1a252e5920c6ae5edf6f2cf24764",
+      "whole_rgb_sha256": "a9f02b76c3a76e530e4282a10cde41584c3cc54a6ad1a72392db604858deb7a9",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        231
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 229,
+      "body_rgb_sha256": "e9904e55c1c7114a0cf79935843e4023102e01b576aa860e6e30d4a2cd5b0982",
+      "whole_rgb_sha256": "9250153f2a144613be3b274ada89f8f5cc08eceeb5c294c7e5516bc96116dd3c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        232
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 230,
+      "body_rgb_sha256": "55929af98478fd8e817dfc11ce37585b43b88276bd7d24ffe922618891a327f4",
+      "whole_rgb_sha256": "9ce3360933d33889929fc35715512dd50b4d3b6ae8c5ed538c27bd42b01b8aec",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        233
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 231,
+      "body_rgb_sha256": "dc06d43967b11f7958042153ce84da02bf7e825aa45aca230ba6cda9776eaa6e",
+      "whole_rgb_sha256": "c4758806bad464dc474403e686034a702b094fad5c47d0cbe2e686d42bcd446f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        234
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 232,
+      "body_rgb_sha256": "ab5ad688e6a8e6412f1a2266247e01de25150fc4d43702cd8ac890007bdebccc",
+      "whole_rgb_sha256": "6529b99a95340bf1525e441c9dced7d02ab95da1311e59b567719a8e5411a8b6",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        235
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 233,
+      "body_rgb_sha256": "a6ee1699e471e201769f0b173732147fbae70d57c10f750004261dd1f6002bf4",
+      "whole_rgb_sha256": "4dfebfdaecd79cb09ab9f7fffabeaef5b13c8046ad430d128ae092662bd0e610",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        236
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 234,
+      "body_rgb_sha256": "ff8a01faa4cf235c4e79bd7dd1bceb9c1a8f27f5addf1c20af1613a8f86de64e",
+      "whole_rgb_sha256": "382a3988f4d56f024883d545a825de75745698d0a134a1748e8cafbf3d104f7f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        237
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 235,
+      "body_rgb_sha256": "b0c1466080efb3b154719fde611e53be76393ef1d45adfc71782afd061a0b001",
+      "whole_rgb_sha256": "8045c17d4d2ca9f2f5fc9f695e5eeaea9532905bb8ec0f996ad3a2fafe66a509",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        238
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 236,
+      "body_rgb_sha256": "89b069422f2841998513302aa5077f36b60870b0dab3fe39a7f2448c225cfe94",
+      "whole_rgb_sha256": "236518fea4e7e7465d99423a71939523774248892321b00f0e91db10078c9dd3",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        239
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 237,
+      "body_rgb_sha256": "7d20975c1bc3b9dded2ee9761053c69960cb82276ac54c0b5a1966591c28a46e",
+      "whole_rgb_sha256": "f5bbbdd9049c103d95f32519794f292ff5bc060cbf1447020d03b06ca5417928",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        240
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 238,
+      "body_rgb_sha256": "1f3e03bd1ff9cf0e0b9b2d8a223984d967fb17895c9b287b025f945e35db8606",
+      "whole_rgb_sha256": "d08a83581bd744513b1c4519aa7d228270e13bfa561cb79cc45fe4973cce5534",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        241
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 239,
+      "body_rgb_sha256": "ede1fb8dba817ec75ca025dda65db7f3b4d7667223a9c24fde36a2d8f609dacb",
+      "whole_rgb_sha256": "f2ee5bd1b205c612646f5f6ab211c2c2d71f61dbdcaf90bb43722319a46263eb",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        242
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 240,
+      "body_rgb_sha256": "d8dc01a1c5c635823429e4004f6d0c33600ca088522559c553079e6627d21afa",
+      "whole_rgb_sha256": "24ef6ad2300e45bcbf997fee78902612284fc360649938b42dc5317dcf7a79fb",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        243
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 241,
+      "body_rgb_sha256": "8ea232b996eb33356e26e09ac25f5ed29dbc5e025f84e6ee92f71e1808f6fff0",
+      "whole_rgb_sha256": "e38a7cc45a736d0eaa09938daa18dc6ee4b526e88d18a7d813bd93de4eae24f2",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        244
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 242,
+      "body_rgb_sha256": "9dd5be81d2a94eec8f85d167a347db2c81f33507f83083ef203d9c8f91b8d3cd",
+      "whole_rgb_sha256": "2fe323e1e2e1a41c2bdf703f57f19f5f2960a33087659439ffb34b0a03c6e7fd",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        245
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 243,
+      "body_rgb_sha256": "0152581928b7d9a532f6c1266157c81778043a0da33039d7516318d62a97f50c",
+      "whole_rgb_sha256": "562390ca119796fb647dc711e96a13919eecc146420c4be1f6bd1d5b0a83141f",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        246
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 244,
+      "body_rgb_sha256": "221ba8be2f007a6d0812b53ac9304d73636dbe1f9ba6d3ff7cfc5779a0daf0fc",
+      "whole_rgb_sha256": "7b840431fced11bbb98f1ff19fa29dff5b711fb1951b789106185d70a8734dde",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        247
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 245,
+      "body_rgb_sha256": "d6406a8b9f3d6c145031fa42967f4dfb7b6943db1a79e51cdafc40260b308965",
+      "whole_rgb_sha256": "9d9d7aae9a054e5f5dc571b162f32fed8206b8da46158540588b949aaa08c589",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        248
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 246,
+      "body_rgb_sha256": "a4ce14d4d0dbaacae96f5a0f1f4cbd987c2650affb409dd49b3fbf0728745de6",
+      "whole_rgb_sha256": "1cc111b765582ec5a39c91860c75034cda455653fea4724fab895199d08d5e4a",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        249
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 247,
+      "body_rgb_sha256": "40e13867eaa12196836e1d8699ce81e61fd7d714c201d6415dcf0dc5b229e62d",
+      "whole_rgb_sha256": "df0170176a461af0bbf3130e16ec05d32c1ec702bb7228c5a86adffcb492a996",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 248,
+      "body_rgb_sha256": "45d734da7b457bfb222477d251c3d9c3c67e0674cd1e1201c824de2ed0a0ad56",
+      "whole_rgb_sha256": "8bcc1de852d1ca64af8b9bd657ddd22364b63c9b05c223655558ccb7f1a756d1",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        251
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 249,
+      "body_rgb_sha256": "34c2e4ba101f756cabdd1e10f0e059405f41f948406a59217213de27d748362b",
+      "whole_rgb_sha256": "9afd61d6e450574ad3ba160703a582c9dc3758ecc694d368580f9ad96cfc2590",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        252
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 250,
+      "body_rgb_sha256": "b7bf3832fc798c7dadd3396814984b4678ef64f60e0f557d6e4e7ae20c9dad91",
+      "whole_rgb_sha256": "4ecab27bd0e42a52a26f55104bd9b8bb0ef5c74498a22665c1b8cdf146d1edb2",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        253
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 251,
+      "body_rgb_sha256": "0aa964181c7641ebeba53fb653c4bef9f2c1a1685338f2d2d3deba8ba199577d",
+      "whole_rgb_sha256": "7533f403be121297f743757d1079c8688fc1c19322f8e683d1decb7990d56f8b",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        254
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 252,
+      "body_rgb_sha256": "c3d669dde00a5565f0f0aba0a8be8c7b9adaf515afd4607d2bcbabf0c67993d2",
+      "whole_rgb_sha256": "826579cb664d05d54cc7d6e3f33fb648e22c34f41854e1157e1e5248881af105",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 253,
+      "body_rgb_sha256": "4c1e840f9276fac08d61763b51b49e35b4be72e51b0a3f10cfc31d97c1c5ed3e",
+      "whole_rgb_sha256": "bcbe8d3612bb039b4bda3d82ff261023c64267a976d110ce4624821a781ebbfd",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 254,
+      "body_rgb_sha256": "c7c01b29a39e0860ebd653d52b1b4a41e10740ee24c06c117d082f1d85e37350",
+      "whole_rgb_sha256": "5296c96280915ce112b2edbf224eb1a99d945ad95e463a1e763a35e852dad845",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk02.json"
+    },
+    {
+      "physical_page": 255,
+      "body_rgb_sha256": "b9ac6e7705fb3e00a93ca6e8a6530f0dc09d8f2b863b1b1110657a77e46b66ea",
+      "whole_rgb_sha256": "a5de634451174d74be3526043b376ef9326994d642ecff1e4d13ad5ce1696e17",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 256,
+      "body_rgb_sha256": "f7ddf26a75473ce17377704a07c33a0062b4ee4fbc1f03111cd0912a2f80a717",
+      "whole_rgb_sha256": "9489ac24821987fcac949027cc3a984bbe80f6d0e9a91c01089797bd4902c11c",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 257,
+      "body_rgb_sha256": "e159c0d38724bd939f1bea66a5ed8ceef1b7ca1d443f74482049454d0865c4c3",
+      "whole_rgb_sha256": "19e2fedd6893499c32e71dc43c08560eeab8b328ff3dabb03c4aa4a1a2e8aa3d",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 258,
+      "body_rgb_sha256": "c8d226bb7e25dcc9dd38e7728c2d3e921f5b903fa55737cd1beaa51c98b58beb",
+      "whole_rgb_sha256": "30af084fca30ec8797833874fd3c3ff157204f79ef650e17acc3635e2114b422",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 259,
+      "body_rgb_sha256": "a1df7bca7bc5ec58284c82903c7a8f1333d561fb842e8931eeaec03a8e9e140d",
+      "whole_rgb_sha256": "b432865480104ebf405d364bc4330b2878a87703bbca16a53aa1b93df39b6c73",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 260,
+      "body_rgb_sha256": "d1bf0d91deb2febd09ae12169090e3a3abaf8dd018b3e8bf0dfa686ad5c46e35",
+      "whole_rgb_sha256": "563060417c0a6bb3b399df1b5c5c0f95def419209237af22152449c5d59737f5",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        265
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 261,
+      "body_rgb_sha256": "c6e6a6030a7171006d5e285b52979e6013a9d73507c3dab4b9f8db887d6c87c4",
+      "whole_rgb_sha256": "75ae2c429f9f81f88902447f2acda7ac3204ad725ef8a7e46a70014d1e44bf63",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        266
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 262,
+      "body_rgb_sha256": "277a46ddd88f04b61192fd0edf235f81ff3f0b47a68d2d6ed96a841c84553fd7",
+      "whole_rgb_sha256": "b6b44f8e314b14ae2e0e0814f13dd5c54fbd3ede4e14f93be0ec287f166ba24d",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        267
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 263,
+      "body_rgb_sha256": "c9fa57c910a7d58306960dd9a37d9fba143925be6cdca11cc81a646b617a7c62",
+      "whole_rgb_sha256": "e1d7e10fa54d0d0ee6d5b4f9379a86cbc7cd3ee2c250784aa5b812c2448c49a9",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        268
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 264,
+      "body_rgb_sha256": "262972f20cd68d5f589e8e5de3be3110b8f5a999c1eadc2a4acb7da875fbf3ff",
+      "whole_rgb_sha256": "d2e9b13048b6048a437380033a1f9a36d9684da2161cd3d37eff85a739a14baf",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        269
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 265,
+      "body_rgb_sha256": "42d04d715ff993493227bc087b3e3e71d77946cc33d2b7ab092f4a0ad74d183a",
+      "whole_rgb_sha256": "ca23afb0d4a74e4fa74a59067e1a1f7c1c26437ceab2176ec8224515380fcc3c",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        270
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 266,
+      "body_rgb_sha256": "a2617ddd3a7274aa9f5801f9946c47298651dbc0544d294b90eb876d687686ea",
+      "whole_rgb_sha256": "eb8be1982dc8b608f606d34ad0dd6364f8a97ce2650bef462085401d66201fa4",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        271
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 267,
+      "body_rgb_sha256": "3102662daeda9008f654e64e2d56e32920fe8c351a08dd952fcdf8eaf6070527",
+      "whole_rgb_sha256": "7f3e8d4370d5a63825af6ac4e66ea617b546057aa3c530a52df06d083872adae",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        272
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 268,
+      "body_rgb_sha256": "9f0b3e7e46caae02ec528c3f0bfa6d25e8734d92e333b9c137e9c15854c50efa",
+      "whole_rgb_sha256": "eacac45bc93543201ffc88b9fb79253aeae1c0af7002864e1aa193f56c3bd831",
+      "footer_pass": true,
+      "body_coverage": "exact_accepted_reference_body_pixels",
+      "accepted_snapshot_pages": [
+        273
+      ],
+      "record": "current/page_comparison.json"
+    },
+    {
+      "physical_page": 269,
+      "body_rgb_sha256": "56469a4e36047d9c8fdbf9a5e21a8e2ebd8ca4ffecc4858fb8939216ce4ae959",
+      "whole_rgb_sha256": "b69f08ef35179cf20bb5c0e93d222d316b62cdb60e3b2ccee25b725139460570",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 270,
+      "body_rgb_sha256": "b6898a51d3dcc63fdf4cc6d061233c63e5a3669b1b616c809594b1f13d1ef384",
+      "whole_rgb_sha256": "dd328f510da71e32c13a3ee606f4cd92508fc7e2fdc24e5fba85ce7c119a3df7",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 271,
+      "body_rgb_sha256": "1abda3d4ade06f4e3aa91785ebc4510393ffae96a1f148c0db236bbe98c43fc8",
+      "whole_rgb_sha256": "c1ef1e3aa2359d760552192f8d630dc180654e4e6e26b956cec5a6dcaaca210b",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 272,
+      "body_rgb_sha256": "180c4bde6d78028295f47f0d765e8b033f07552925cac1aa7600185102b2bd16",
+      "whole_rgb_sha256": "5096189899a687176f21203096ba9a7259a724e37ef473c7501afe7c360d55e1",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 273,
+      "body_rgb_sha256": "866f69eee6b2ec85ddfe90bcdad42991b7df5f863222279852fc5c8b116f6ef7",
+      "whole_rgb_sha256": "53dec61871e9ce96e207110215f2d6e40d8f366d987c2b083f130c5d28d95b4d",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 274,
+      "body_rgb_sha256": "0f1b122d29d3382e4e4417e72bff577aec69bc13271ab788b59f982a63bfd836",
+      "whole_rgb_sha256": "d4b87fde0e3a832ccf6fd755ee256bf163da54b81ce893a8a914cd0f6ce53c71",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 275,
+      "body_rgb_sha256": "7aacdb6c09277e105780f6402aaed51edf0075ae88c8cc5770705e3f2de33be1",
+      "whole_rgb_sha256": "9b1ec4cb99c5487620dfeb3cc7e8b07b3f8544d0eadb7ad522047ed7b76d82cb",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 276,
+      "body_rgb_sha256": "3d6593560245833ed39500632184608d3dbe1ae377dbc9b3e4f94bd3914edfae",
+      "whole_rgb_sha256": "3734b3ae183baeb0f05453fd4b2f79f49726fd83203f30355dc4e49caf4ee021",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 277,
+      "body_rgb_sha256": "851d52faaab1e0193edf5bb754542e99d9b79dfa8897c1da1c4457f5254e9e17",
+      "whole_rgb_sha256": "ab9618ad11a0438eed372aa0f392cb0a67ffdbfc2e414b9aad651f33cfcebb03",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 278,
+      "body_rgb_sha256": "e5c2efca4e690d05e246b0f8cd97a7985b9a1f34ad2a7252ccb45ecdde27f3fc",
+      "whole_rgb_sha256": "939649c0b0e8c142bf501a2f4b7da0af31f5715ad374010e0ea1d8aa94f61020",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 279,
+      "body_rgb_sha256": "73a45e4451c36da2aee81cee0de686621fe6c2e4f752d2693059980871bc8a3e",
+      "whole_rgb_sha256": "1a4e922e0d4b94bbbb2150a2163da82b783e05555cdee76c9b2544d74b4ae546",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 280,
+      "body_rgb_sha256": "c9f4dc0b9a236f86e264107587ec235ff86ac9b30ad83bcc19a665e690c507fc",
+      "whole_rgb_sha256": "f550d6b9908a09f2ce427a4f4efaae8091a7a7d6e6c8993bc6e85124d92e0a60",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 281,
+      "body_rgb_sha256": "22f7de838c0ee2bf2eb3d83e1a4b2323675c57e84d04ca8374229fe5c8b47824",
+      "whole_rgb_sha256": "0fc67ef2327f181414fd1f2888fac3bc5c16dd7139864840f6e91284a18c7855",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 282,
+      "body_rgb_sha256": "8e520b4a8da28b220bbed2557ef2317a7db2921226b0b62586094931537f47e2",
+      "whole_rgb_sha256": "a0724304f84ad9d1cb6d9c02a1b184e706711df91267da7b4ae54c03d09db1d4",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 283,
+      "body_rgb_sha256": "9d7e910b70fc7ec9fc74b3f64fa6a729588ba929fd9863541be1c51a659f505f",
+      "whole_rgb_sha256": "1958e9c66b48079ccb1be80bd5856ddddff3e970f58ff043e427897082de32fb",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 284,
+      "body_rgb_sha256": "ac421183a7b2ebcdb410a02d877e0e1accdf4ac15fbc50d1530cb5c133233ec3",
+      "whole_rgb_sha256": "3322891eb0fd23d53e1d3d8d17b32303d23e0a136ab2746fe2c9672495c388df",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 285,
+      "body_rgb_sha256": "9274717fe4a28e56c20924bbd20e4e8bddd1f9615be4b1ca18f2dd23ef070c31",
+      "whole_rgb_sha256": "3c76b3224780683e0c10466d57747c4a028932eeb9733772d07c302543b77a61",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 286,
+      "body_rgb_sha256": "dec7ccbcdac9a0b314a772946d8dd210385ea8caa9d23a19ed0de6323eba87d0",
+      "whole_rgb_sha256": "0a4d9d2e90dfdc18a0661c6b7ec1b68cd7d9d6a91dad87b80dd97e0d6e17f60b",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 287,
+      "body_rgb_sha256": "33fb9777c72c7319b7e7bbd367d1f07474c30e62a099a660e4b6a5b7ac659d96",
+      "whole_rgb_sha256": "26e2443944fd1324440918435ba25d574a0d1e139caeaedeeb2fbe29d64bd381",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 288,
+      "body_rgb_sha256": "14ac5c3b53a908c3406a0c23982fcb4a6d9a08657ca5bf427be47d89916efa88",
+      "whole_rgb_sha256": "97c3b93f8289f5450fd5ce67983ea9b685c952ead71bb0b7aa87d33c8794d50e",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk03.json"
+    },
+    {
+      "physical_page": 289,
+      "body_rgb_sha256": "e9f69f1f8c5d97b7676c1449995e025367366f1f898e17027f392361b4fb792e",
+      "whole_rgb_sha256": "129388841dc3fff1cb9dad3b378411f61602b0f7315a4517c11d9b0dee78e502",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 290,
+      "body_rgb_sha256": "0b0172ceef21eaaa8dedfa81e34fcc607da7291ff46e350f603b8535ffca9fb9",
+      "whole_rgb_sha256": "e0e73498cfffe83ffe8fbf6e946befba1f6c1783a53511f1fdd518cd1f7ef18b",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 291,
+      "body_rgb_sha256": "e872a2bb8655d05183519ae17782a16e6496cfc92c8049a12e093cad27e540b1",
+      "whole_rgb_sha256": "052497b8539c0968d51f1842664497b9450704053fdb84140995596c2f356e2a",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 292,
+      "body_rgb_sha256": "f5ac2e935c7ea3f4fb2d623a3553e0d2c2d2c307a8c63abd3d714397cc978be4",
+      "whole_rgb_sha256": "8dbbbb59f104e74226d32a408fb419aeddd887e9f09b93d98e9cde4aa89a06f3",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 293,
+      "body_rgb_sha256": "d95d95e15c859a4cedea385e0e84bd11781af316f91cee070ae036d4717a0672",
+      "whole_rgb_sha256": "dbbf404deec48bee86893b115c464c5e391ce6879a889c932b43bf46aa1889ca",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 294,
+      "body_rgb_sha256": "03fd88e93430202fd2bce0377b6c88a3e5bfc231a2dcb774cb52a3de316e935c",
+      "whole_rgb_sha256": "899bbd23ee5b54398915f4cfbebfbe6a192000c0aefbfa176e3c7d198225f521",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 295,
+      "body_rgb_sha256": "fa8f19383765702bb25bc15a8938191e33f7c86c6fd131c8bcd01a5388840c6f",
+      "whole_rgb_sha256": "c25e8d50ae43df593adc45e313cf9aaa3ed82e3639846630c191cd40060c40de",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 296,
+      "body_rgb_sha256": "f62bee1686855fb9b3b475809e6c02e4679715acce57cff1bb82978f1cabae6e",
+      "whole_rgb_sha256": "8f044952e4d574024439e51f8f02bb21dc04d356e2c5909d0a1824ac7f62e30a",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 297,
+      "body_rgb_sha256": "d704a699c7fa46059825046608a24c760a47aba0937fcc09cc71b6427c171d3f",
+      "whole_rgb_sha256": "dde1ceb314a0628921400a340f0d94c452af7cbe86ea7a308ae16628f94c4d9c",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 298,
+      "body_rgb_sha256": "b04d1422bf548bd9598a6271d7d0d69b5c57fcec4692530cd3351343b14d022c",
+      "whole_rgb_sha256": "587a36d26c7a01a6b74f88c80fd762d96c8d2395dada5dd1cf95bd0eafb6530b",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 299,
+      "body_rgb_sha256": "6025508b0481a49803e3792039caf0b7c80fbd46125c7572f38163de6fa738aa",
+      "whole_rgb_sha256": "efd9e694fc2e17c03b79a7fb378b6a17410201efea1b9db003750c42823b894c",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 300,
+      "body_rgb_sha256": "79f917c5c0453b6d8a3b3381b95e79046e9d3be6733b9b8aa7399dc0fb6a0a7d",
+      "whole_rgb_sha256": "1219ed0776515d913f2d7a863d79a54afa2245050d02e2431c8a1c44dd309d5f",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 301,
+      "body_rgb_sha256": "f6cbf32f04d2d5e523000f7a251e9b0f9b3a1784b998b13d67d284b81ce9c645",
+      "whole_rgb_sha256": "8eed4f114c069c64cf871b1729ec07e2df96f5e81f67d5bc41eeb316e5f42d2e",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 302,
+      "body_rgb_sha256": "50146ffcdab652683ed54e2a4a3eef8fd2c7d8f36635aa09a6578e698bd718a6",
+      "whole_rgb_sha256": "8c649277ea50f5e773bd57817e9d3a035ffa5e8b3e1951d29d83cc019191e3c1",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 303,
+      "body_rgb_sha256": "11b0820f0735cde33b11f9425b495da155a839e67f8fcccbd896861c7332568a",
+      "whole_rgb_sha256": "ccaade53ef199ecbee916546092c1cb1e2e5710986dbfaded36d5fd43e63f59d",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 304,
+      "body_rgb_sha256": "54fb540b10aa8ddf358184e503ba96df6c084329d556178a78817f8b3dc1ef85",
+      "whole_rgb_sha256": "156898e16bf4bc455ad94b1fb22bf63b3dadc56c83af9d3d660d80bff8f8285a",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 305,
+      "body_rgb_sha256": "34ac43d0fe9ce8f7eb367fb7f3baa90967ec3295fb2e247035b7d7dbe1e13d7c",
+      "whole_rgb_sha256": "7c4d00dbc31ce6c3cf797e561227ea82a99d21a8166fb8516ef59dbe8ea2e598",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 306,
+      "body_rgb_sha256": "addb962a26aa51d8b372036c31ab70c28e01c3a5aaa05249b5eb5573e9c305dc",
+      "whole_rgb_sha256": "6cb10c40299eba12988cc14a3d482d8b30e2153e290098028b7d467956a42c96",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 307,
+      "body_rgb_sha256": "82ac0143abaf86403d1d3180f47bf72c5d85cb4ab9b9868aee0534815796f13e",
+      "whole_rgb_sha256": "3320c4e31092e754f8f9d89783bc41cf30e316be3f011a0a71d7289e7ca794ab",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 308,
+      "body_rgb_sha256": "2cabff5ebafc010cf8c18d1ebc765a93fb5aa4951096e55bd47688e7cfb9bca1",
+      "whole_rgb_sha256": "32ddce4639f3653f87ac38b50843444d195e5f47e47ad338b959f0997641e225",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 309,
+      "body_rgb_sha256": "2bafc31089d42621a53909c85bf3c3a148344ff5f04d25f8bf6c62d6e53b6a72",
+      "whole_rgb_sha256": "e27acd84e3c65d0a30d68d8c1289909d93cfc8eed11181ab6e00373a10c85f15",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 310,
+      "body_rgb_sha256": "59fad39bb28b3367eaa5e8bcbb07475664b9a43a6dd78b9d85898b87b0cc5dd2",
+      "whole_rgb_sha256": "8b4f6c0f1107680deda486c9e6d2ecf97dd15a43f45a0fdced5d80e9322804f7",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 311,
+      "body_rgb_sha256": "9d77e7cbd748c2362a5158f4e766a91a4cad9d86df9047d3a9417bf1fb6bc886",
+      "whole_rgb_sha256": "f01af4328ead2d1aa30bc43091bb5f4d866da0bcd9305598d10edce0e526a747",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 312,
+      "body_rgb_sha256": "21da7aa94900cf1c4eba6305eac227a216d9f3e7630148a4d938cb564747a6a1",
+      "whole_rgb_sha256": "2c4eea4d84772756ccc5ea5fc1fef3c459987c7db7a90ce96cd20302c2a39675",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    },
+    {
+      "physical_page": 313,
+      "body_rgb_sha256": "1816723b31faf43d91c7062f646fbc2a67fc5e9e79792c28fab0fa455829d3bc",
+      "whole_rgb_sha256": "4a4595d29924c298f2e5d96289e1379c1042ee06cf988f6955ac60f4faa051b3",
+      "footer_pass": true,
+      "body_coverage": "direct_current_full_page_visual_inspection",
+      "record": "current/qa_chunk04.json"
+    }
+  ],
+  "limits": [
+    "Exact rendered-body equality is inherited layout evidence, not a claim that those213 current full pages were newly viewed.",
+    "The alternate341-page LaTeX output did not receive a full visual review.",
+    "Document verification does not establish live-model accuracy, VCET acceptance, universal software correctness, patentability or journal acceptance."
+  ]
+}

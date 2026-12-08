@@ -1,0 +1,39 @@
+{
+  "harness": "certigrade-live-model-1.2",
+  "started_at": "2026-09-19T12:51:53.429185+00:00",
+  "tool_sha256": "b52081d618117dcbc027a6b8b4716aa5f972cc86fbbd943341f8a2e6338318e3",
+  "engine_sha256": "fe817a88be42112bc0f9ae669101269c81be7b16ca66523f81fc87f4e41339a3",
+  "python": "3.12.14",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "endpoint": "http://127.0.0.1:11434",
+  "academic_acceptance": false,
+  "note": "Real service probes verify connectivity, pins and bounded structured responses; VCET academic acceptance requires held-out faculty-labelled data and authorised sign-off.",
+  "checks": [
+    {
+      "name": "inventory_and_judge_identity",
+      "passed": false,
+      "error": "URLError: <urlopen error [Errno 111] Connection refused>",
+      "elapsed_seconds": 0.004
+    },
+    {
+      "name": "generation_and_judge",
+      "passed": false,
+      "blocked_by": "inventory_and_judge_identity"
+    },
+    {
+      "name": "pinned_embeddings",
+      "passed": false,
+      "error": "ValueError: explicit installed model name and approved SHA-256 digest required for each enabled probe",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "name": "pinned_semantic_known_fact_probe",
+      "passed": false,
+      "error": "ValueError: explicit installed model name and approved SHA-256 digest required for each enabled probe",
+      "elapsed_seconds": 0.0
+    }
+  ],
+  "envelopes": [],
+  "passed": false,
+  "finished_at": "2026-09-19T12:51:53.436571+00:00"
+}

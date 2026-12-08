@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "responses": 200,
+  "concurrent_workers": 8,
+  "idempotent_retries": 200,
+  "unique_results": 200,
+  "jobs": {
+    "done": 200
+  },
+  "worker_claim_counts": [
+    22,
+    27,
+    25,
+    23,
+    23,
+    28,
+    26,
+    26
+  ],
+  "intake_seconds": 2.5952,
+  "worker_seconds": 2.8584,
+  "page_50_seconds": 0.0075,
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "integrity": {
+    "integrity": "ok",
+    "foreign_key_errors": [],
+    "schema_version": "5",
+    "audit_valid": true,
+    "audit_events": 812,
+    "audit_head_hash": "f117a238e35ad2a0582121922b4da0eeceaeab2d30f1f15739471a41245d7aae",
+    "schema_objects": {
+      "verified": true,
+      "objects": 349,
+      "schema_version": "5"
+    },
+    "sqlite_version": "3.53.1",
+    "limitation": "Local checks cannot prove academic correctness or detect whole-database replacement without an external checkpoint."
+  },
+  "scope": "Local synthetic concurrency and worker fencing; no live model, OCR load or VCET network capacity certification"
+}

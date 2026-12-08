@@ -1,0 +1,1086 @@
+{
+  "chunk": 3,
+  "reviewer": "companion_visual_qa",
+  "pdf_sha256": "e3965d1b2e408426512e5fe30b5e7ef82a94ad9f055f800200a587fcb75a0dd8",
+  "status": "REVIEW_COMPLETE_WITH_LAYOUT_FIXES_PENDING_FINAL_RENDER",
+  "assigned_pages": [
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    183,
+    185,
+    186,
+    187,
+    188,
+    190,
+    194,
+    195,
+    198,
+    199,
+    200,
+    201,
+    202,
+    204,
+    205,
+    206,
+    208,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    231,
+    232,
+    235,
+    236,
+    239,
+    240,
+    241,
+    244,
+    246,
+    247,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257
+  ],
+  "actual_viewed_pages": [
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    183,
+    185,
+    186,
+    187,
+    188,
+    190,
+    194,
+    195,
+    198,
+    199,
+    200,
+    201,
+    202,
+    204,
+    205,
+    206,
+    208,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    231,
+    232,
+    235,
+    236,
+    239,
+    240,
+    241,
+    244,
+    246,
+    247,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257
+  ],
+  "actual_viewed_count": 55,
+  "method": "All55 assigned pages viewed individually at original144dpi. Contact sheets were not used as substitute for individual page inspection. Reuse only when final page body pixels match a PASS reviewed page exactly; pages with issues need fresh final inspection.",
+  "issues": [
+    {
+      "id": "C03-01",
+      "pages": [
+        170,
+        171
+      ],
+      "table": 59,
+      "issue": "Equal column widths allocate one quarter to short WBS IDs; text breaks misconception and privacy across orphan final letters.",
+      "fix": "Root reports applied widths .08/.24/.36/.32.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-02",
+      "pages": [
+        171,
+        172
+      ],
+      "table": 60,
+      "issue": "Schedule gives the short Weeks values 25% width while descriptive columns wrap excessively.",
+      "fix": "Root reports applied widths .12/.38/.25/.25.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-03",
+      "pages": [
+        176
+      ],
+      "table": 64,
+      "issue": "Model/context/concurrency breaks with orphan final y.",
+      "fix": "Root reports exact source phrase replaced with spaced slashes.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-04",
+      "pages": [
+        178
+      ],
+      "table": 65,
+      "issue": "student/question/course breaks with orphan final e.",
+      "fix": "Root reports exact source phrase replaced with spaced slashes.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-05",
+      "pages": [
+        187,
+        188
+      ],
+      "table": 68,
+      "issue": "System column approximately7% wide causes repeated single-letter word endings in system labels while numeric columns have spare space.",
+      "fix": "Root reports System column widened to19% with remaining columns adjusted.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-06",
+      "pages": [
+        194
+      ],
+      "table": 70,
+      "issue": "Interpretation header breaks final n onto its own line.",
+      "suggestion": "Suggested nine column fractions .14/.18/.07/.07/.07/.07/.10/.10/.20.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-07",
+      "pages": [
+        194
+      ],
+      "table": 71,
+      "issue": "Reordered clauses/paragraphs breaks final s onto its own line.",
+      "suggestion": "Use clauses / paragraphs.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-08",
+      "pages": [
+        205
+      ],
+      "table": 82,
+      "issue": "Activate question/rubric/fuzzy package breaks fuzzy to fuzz/y.",
+      "suggestion": "Use question / rubric / fuzzy package.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-09",
+      "pages": [
+        250
+      ],
+      "table": 93,
+      "issue": "First matrix header renders Input 1  Input 2, with no axis separator. LaTeX source literally contains Input 1 ~Input 2.",
+      "suggestion": "Clarify as Input 1 / Input 2.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    },
+    {
+      "id": "C03-10",
+      "pages": [
+        255,
+        256,
+        257
+      ],
+      "table": 99,
+      "issue": "FR-ID column consumes25% while code references are broken across final letters, including rule_schema_versio/n, SYSTEM_POLIC/Y and .p/y.",
+      "suggestion": "Use fractions approximately .08/.32/.28/.32 and a short ID header.",
+      "status": "FIX_APPLIED_AWAITING_FINAL_RENDER"
+    }
+  ],
+  "pages": [
+    {
+      "pdf_page": 168,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0168.png",
+      "image_sha256": "b6d827b7c1980acf804411dae550bf1e91b9ca10603130eed7e5a1b8796c99c6",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 169,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0169.png",
+      "image_sha256": "6f4eab690db2aa68ee56a4c67e608e4db188cf8206e29d6e302efc283db5cce0",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 170,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0170.png",
+      "image_sha256": "9e5a3e3f8c3500149c134873cad03f92048af4466bcd811c0454c7d1faca4d81",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-01"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 171,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0171.png",
+      "image_sha256": "c7ea0fb295cd9331ea6f379ca8e88b9001f5663e33afded0b5232ca826f02387",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-01",
+        "C03-02"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 172,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0172.png",
+      "image_sha256": "2a7c007720dbb874984468c6c7ebb6fb7a664668cbcdc3bf9987af23fdfd8a7b",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-02"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 173,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0173.png",
+      "image_sha256": "15b885b8adcb42fdb26708dc9f43cb062a32c1b7d2113fcec6f02ba9369c0cba",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 174,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0174.png",
+      "image_sha256": "c97bf04f18083795e38a3f21248f3515dceb83b8ffa218db499ff41d63a36676",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 175,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0175.png",
+      "image_sha256": "a40e87cf0403bab5c0a875df4a06bd5bcbd8dc5fac469cf16edca51e1c64bf20",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 176,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0176.png",
+      "image_sha256": "314aff9b0776e5b7c1b5af2d3c2e7049a8ceaac6d20d20598b41e2ef3c024ed1",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-03"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 177,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0177.png",
+      "image_sha256": "56837168f8d32b1e692ceedf654b5817e8d8dcedbc769303f430db5d10a04ef1",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 178,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0178.png",
+      "image_sha256": "0597a6b2e803e6755e1c458af885571917175065afabbb9486b5d13eedfca066",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-04"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 179,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0179.png",
+      "image_sha256": "555a42d11e75ae67370c55b302732d32764d70b16d51a5f36b8c693395b7ec5c",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 180,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0180.png",
+      "image_sha256": "e38ce4a395576baf58c190b1d1cb8e21d7348adec9b4e272b93b00b20e5ea5ab",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 181,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0181.png",
+      "image_sha256": "a52bc988ac636ec3337145144b154bc0efbf9364adf42e2ddc323d6bfb85eae7",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 183,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0183.png",
+      "image_sha256": "ca4be8fa58f090067d7a84f3d7ed7ff19a75b8b943a480c030309f382c29be31",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 185,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0185.png",
+      "image_sha256": "7de65166428c3cf80d1016408970e69746e8e2375969751fc886d73b8cd4cc73",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 186,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0186.png",
+      "image_sha256": "a7177dc2bc2cee92f2466384460d8682d28819d337022401df7abff582df34a4",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 187,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0187.png",
+      "image_sha256": "9e35ab3e5bcbd6f67a1409457a94cf0bc4d120d9bbee49416b2085d4e6a16456",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-05"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 188,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0188.png",
+      "image_sha256": "8bfd23a83e481ae206a67d2892223a74352724ea519ae216623fba79336f5c38",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-05"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 190,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0190.png",
+      "image_sha256": "7c4237a7c0b8a6fbcf444a98212b8aa0c3efaa378d2658343b9d4c1ff8bb1b9f",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 194,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0194.png",
+      "image_sha256": "f16b5f6c31a8b255af3a0e08f2f15397023589ee97888d7fad282ad01aeea3ed",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-06",
+        "C03-07"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 195,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0195.png",
+      "image_sha256": "a8438165bafd104b186c2a7e83462aaae89b2e3adf4ca4215f5a1690b693650b",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 198,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0198.png",
+      "image_sha256": "5190fa0817616c93b907a2c2618aef2dd6cb324d61a2037e8763a65237e63900",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 199,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0199.png",
+      "image_sha256": "b9b0f5a6a7f0ffd0f5615eb673a9fa056e8ff27b31992b7228c8100d209ee4f7",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 200,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0200.png",
+      "image_sha256": "ab492b6949a4a50c998bd4bdc1e533c6c0244321fae1831c9c75840837d1975c",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 201,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0201.png",
+      "image_sha256": "0ec98f94476382554dee36ec51464cc5e98a63901dc6219c8f9ac414e3ed2025",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 202,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0202.png",
+      "image_sha256": "f576ab5edafc7e28315acd73e6d6a1ee34d07a07e3cff0496794d5c4f8c9262f",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 204,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0204.png",
+      "image_sha256": "c27d51dc8bed76009ae10b90a38116aaaf5570e717d3eabad7acf94df063d027",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 205,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0205.png",
+      "image_sha256": "de731ba7bf676ba8e0493395212076d0d586226d0e5447eac1b3c2679c81e1fb",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-08"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 206,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0206.png",
+      "image_sha256": "f52229a231f6888f60031f9608241eab27a59908d1477b560d5b8e62d7158a17",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 208,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0208.png",
+      "image_sha256": "d43b05cec15c9094635c3b72b05ef792e25a4329fe51a6880b7df3bf1fbd857d",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 212,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0212.png",
+      "image_sha256": "caf09ba86d68319c186703e4a617f3c2b4f1454b8fb742cc0889aefdf19666d4",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 213,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0213.png",
+      "image_sha256": "0be0089a2b44a83be12f1102db0b173f081af5491a1f6b5e625675a48d5c47ea",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 214,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0214.png",
+      "image_sha256": "d9dcbd35cd701aaef14fdb0bf3a22df131f4136e8c1d452adf9063a62ac4a11c",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 215,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0215.png",
+      "image_sha256": "168c429714228ca9bbad1b698621f247d3282f228729751a6b4023008e9c1a8c",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 216,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0216.png",
+      "image_sha256": "3c332c0614cb7f0f9deefffc51f88a5fb7be3c1ff6d08b7b885e2ae1717b50f6",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 217,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0217.png",
+      "image_sha256": "42f9cd1968affbac44dc5a4115c004e9a335e752eb7f0f320019f430a2567cda",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 231,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0231.png",
+      "image_sha256": "1be04bcd607f91991af377b849eaf63cbd61a44d1119cbf78a9ab25533d9fd07",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 232,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0232.png",
+      "image_sha256": "e61c402a1c9ea1b955ee93997addb16b4691ffd81fe74b42abf6d41bfe9edf65",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 235,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0235.png",
+      "image_sha256": "df6f3fa742e93a321fc31a94bb43399b0a5404985c9b33ea9e855c6e326ded3d",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 236,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0236.png",
+      "image_sha256": "0d780691159d5c7aa1f2dc9863d4d8549571c0dc9bf2f82b3ace3915af03a77f",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 239,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0239.png",
+      "image_sha256": "cc94208763174298089e6c80445bc6896fa29b0e849c4a4e25d1121f1dce1a78",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 240,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0240.png",
+      "image_sha256": "00fe221c427a75ded8f91735d14978a43cdc8263336e786c05ca0783f8161058",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 241,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0241.png",
+      "image_sha256": "fb3618c393beae24df20c9c50a612b203fa8d47fcfca8748c0e72991469ea9c0",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 244,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0244.png",
+      "image_sha256": "69e360c66b473efd030bfdf5f3c7d4bbe371973210282bcf6d14c7fcd8137f06",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 246,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0246.png",
+      "image_sha256": "3564ea363a953832da8fdc7b3bb328a0a37b46376184818ac4bca66406730e4f",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 247,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0247.png",
+      "image_sha256": "b40ce6a6a5cb2720c4302cd07244b9d4be47ce824ec5a152be98376aaf1d22eb",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 250,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0250.png",
+      "image_sha256": "6e616593f35baaa07488d189098ad48801b51e56d2c7ffb48e0029aa57b556a4",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-09"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 251,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0251.png",
+      "image_sha256": "8b47c00d81ae0f19485b3f6d03272ea75073e6b2a3e4bab64bc401ec481c4c5e",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 252,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0252.png",
+      "image_sha256": "b44b6235e4ac90b96f6c92f0f7413f5097f4af2a4a9ebc6e00a0f629af11f6af",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 253,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0253.png",
+      "image_sha256": "8f3b38aaee94624a7464970f4c99b3ceae713d6602dd8094eb6e75e9c27713bc",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 254,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0254.png",
+      "image_sha256": "dc98b74b21d376bb7ecc1173e37a5723551b672dd8e386487913933b0d10c0da",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "PASS",
+      "issue_ids": [],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 255,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0255.png",
+      "image_sha256": "77609558417d4a9bd9eaac810d6dae8394b78737c2b547823abbe53afa9cd753",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-10"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 256,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0256.png",
+      "image_sha256": "c702cc712febffe7278c6da434c94d5a6d1779d782b89affc64548fa2211d6d3",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-10"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    },
+    {
+      "pdf_page": 257,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/final_comparison/pages/page-0257.png",
+      "image_sha256": "671086f308bd3c80d48a3b96277fa171bd5987ca8853162592ca95f5068144b2",
+      "view_method": "tools.view_image(detail=original), individual144dpi page",
+      "verdict": "ISSUE_REPORTED",
+      "issue_ids": [
+        "C03-10"
+      ],
+      "checks": [
+        "headings and pagination",
+        "table and figure legibility",
+        "body and footer clipping",
+        "black/white appearance",
+        "equation legibility where present"
+      ]
+    }
+  ],
+  "scope": "Visual layout and legibility review; not independent scientific validation or proof of implementation correctness.",
+  "root_update": "Root reports all consolidated fixes applied, including Table99 and Table70 widths and exact text spacing/axis-label changes. Final render and changed-page visual verification are pending."
+}

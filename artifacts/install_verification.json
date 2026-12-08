@@ -1,0 +1,64 @@
+{
+  "version": "1.4.2",
+  "schema": {
+    "integrity": "ok",
+    "foreign_key_errors": [],
+    "schema_version": "5",
+    "audit_valid": true,
+    "audit_events": 0,
+    "audit_head_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_objects": {
+      "verified": true,
+      "objects": 349,
+      "schema_version": "5"
+    },
+    "sqlite_version": "3.53.1",
+    "limitation": "Local checks cannot prove academic correctness or detect whole-database replacement without an external checkpoint."
+  },
+  "modules": [
+    "certigrade",
+    "experiments",
+    "experiments.run",
+    "experiments.workflow",
+    "experiments.predictors",
+    "certigrade.diagnostics",
+    "certigrade.replay",
+    "certigrade.academic",
+    "certigrade.ingestion",
+    "certigrade.integrations",
+    "certigrade.security",
+    "certigrade.workflow",
+    "certigrade.delivery",
+    "certigrade.governance",
+    "certigrade.curriculum",
+    "certigrade.selective",
+    "certigrade.study",
+    "certigrade.assurance",
+    "certigrade.research"
+  ],
+  "assets_present": true,
+  "experiments_imported": true,
+  "all_imports_from_extracted_wheel": true,
+  "wheel": "certigrade_zd-1.4.2-py3-none-any.whl",
+  "wheel_sha256": "c1b8e569f2b5f6c56acee9e0a03b8f325c551f15b65fca00e05a855941039330",
+  "passed": true,
+  "recorded_at": "2026-09-20T03:57:17.402038+00:00",
+  "record": {
+    "record": "certigrade_zd-1.4.2.dist-info/RECORD",
+    "files": 68,
+    "all_hashes_verified": true
+  },
+  "source": {
+    "files": 64,
+    "manifest_sha256": "338d72bda2adac331fc9d1b15aaf30d583504a51e1ebf1ee89066517f2e77859",
+    "version": "1.4.2",
+    "all_source_bytes_match": true
+  },
+  "runtime_dependency_versions": {
+    "reportlab": "4.4.9",
+    "waitress": null,
+    "Pillow": "12.3.0",
+    "cryptography": "46.0.0"
+  },
+  "scope": "Wheel RECORD and exact source bytes, isolated imports from the extracted wheel, packaged static/SQL files and fresh database initialization; not a clean dependency-download or production-server test"
+}

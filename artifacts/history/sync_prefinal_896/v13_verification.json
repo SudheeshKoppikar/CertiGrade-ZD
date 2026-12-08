@@ -1,0 +1,471 @@
+{
+  "data_status": "SYNTHETIC SOFTWARE VERIFICATION ONLY",
+  "report_kinds": 12,
+  "kinds": [
+    "academic_cumulative",
+    "academic_outcomes",
+    "academic_survey",
+    "delivery_attempts",
+    "delivery_outbox",
+    "governance_assets",
+    "governance_labels",
+    "governance_monitoring",
+    "governance_quickchecks",
+    "workflow_assignments",
+    "workflow_conflicts",
+    "workflow_issues"
+  ],
+  "format_combinations": 48,
+  "passed": 48,
+  "failed": 0,
+  "every_report_populated": true,
+  "database_checks": [
+    {
+      "integrity": "ok",
+      "foreign_key_errors": [],
+      "schema_version": "5",
+      "audit_valid": true,
+      "audit_events": 56,
+      "audit_head_hash": "77295cb75a9c9cbff694b7f4f1f41088a10c7181dad07b27038702127ab327c6",
+      "schema_objects": {
+        "verified": true,
+        "objects": 349,
+        "schema_version": "5"
+      },
+      "sqlite_version": "3.53.1",
+      "limitation": "Local checks cannot prove academic correctness or detect whole-database replacement without an external checkpoint."
+    },
+    {
+      "integrity": "ok",
+      "foreign_key_errors": [],
+      "schema_version": "5",
+      "audit_valid": true,
+      "audit_events": 36,
+      "audit_head_hash": "eaf9aee19e3f133762cb7dc586f61af7cc4cd32bf0c0e03798926eac9aff1d40",
+      "schema_objects": {
+        "verified": true,
+        "objects": 349,
+        "schema_version": "5"
+      },
+      "sqlite_version": "3.53.1",
+      "limitation": "Local checks cannot prove academic correctness or detect whole-database replacement without an external checkpoint."
+    },
+    {
+      "integrity": "ok",
+      "foreign_key_errors": [],
+      "schema_version": "5",
+      "audit_valid": true,
+      "audit_events": 40,
+      "audit_head_hash": "39fb3fd6b49de305dce117ddd25c213f5c901bcf103974b94d4ee81f195fb5ed",
+      "schema_objects": {
+        "verified": true,
+        "objects": 349,
+        "schema_version": "5"
+      },
+      "sqlite_version": "3.53.1",
+      "limitation": "Local checks cannot prove academic correctness or detect whole-database replacement without an external checkpoint."
+    },
+    {
+      "integrity": "ok",
+      "foreign_key_errors": [],
+      "schema_version": "5",
+      "audit_valid": true,
+      "audit_events": 431,
+      "audit_head_hash": "dda82c2b6004a4432ed309c63a26ae935081f7235aa877db3025d55ed1adfe02",
+      "schema_objects": {
+        "verified": true,
+        "objects": 349,
+        "schema_version": "5"
+      },
+      "sqlite_version": "3.53.1",
+      "limitation": "Local checks cannot prove academic correctness or detect whole-database replacement without an external checkpoint."
+    }
+  ],
+  "checks": [
+    {
+      "kind": "academic_outcomes",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 576,
+      "sha256": "98c4c91ff622053a833e8022c14bcdd036d1a9d0004e9d126578466c8b3ede04",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_outcomes",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 3047,
+      "sha256": "e59fcc59daa64eb969d0b671b459afadb046348a4d548f1e91ed1980cb047a38",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_outcomes",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 24114,
+      "sha256": "f7492cc537837397bcacfa51a78b48cbfbb8d9f5aeff15ac7573315aaff7252a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_outcomes",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 2564,
+      "sha256": "dee27b996b162a96e953bb2b9088a0b957818a971e6b4443af1f8192502da2f8",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_survey",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 295,
+      "sha256": "92a28653d52686537ecfd6e55b9f6ea4ed65498010de78c7129c8c29b54c80e8",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_survey",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2971,
+      "sha256": "dd9f766ca0857620d734212a57beb60290ce9cac4964c1a21358d2f5d044fbaa",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_survey",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23979,
+      "sha256": "fe3d782c8421e8bbe9feeb162655cf2ced04b26006b6f3bc87ee860a33b64ebd",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_survey",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 2261,
+      "sha256": "1e817bccd78189492a68b9c8e1f43ed1aefaa377fe7c22f324bab48483ff3043",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_cumulative",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 266,
+      "sha256": "650ed5eeefe000dfee00b8fe501d16ae48d6266b1743c7125b637496b9506e6c",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_cumulative",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 3009,
+      "sha256": "54752c751cc8f8bdf94bc4ae93bcfbfe9191631be9d27bdc9092ccf4c914e0b3",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_cumulative",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 24035,
+      "sha256": "e50e77aeeeba7cd60e4633906399da1f1374566ed17fa6bc09214ef1d6703004",
+      "read_back": "passed"
+    },
+    {
+      "kind": "academic_cumulative",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 2382,
+      "sha256": "1de4a1d7fe7bb20e6b9b53900a0426610f12dcda818e875062c6b547c18eec78",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_assignments",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 237,
+      "sha256": "ea3a29719588ac588493ce4343da4977c36edebfd5b6c711d1336e3db1eed929",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_assignments",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2351,
+      "sha256": "6b2de2830854ffead1004c75cb734aac34cf622e4109d1c553cffacead603d2a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_assignments",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23223,
+      "sha256": "804d81c76fdbd98dd9b7e28f5d5d02f0106e63ef40c1a122a6e0d92b857f7ef6",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_assignments",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1020,
+      "sha256": "57b2b66039eb0bb81cff722d330b7c9d5b437d337b930c8d794e227a76c06dd0",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_conflicts",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 123,
+      "sha256": "8e285d43d156618ec7a9c5bbf1f7b5cf02f47eec664b67039040c47ed567dc25",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_conflicts",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2218,
+      "sha256": "3ebc0f17ad7223f94f70e5522deb10f786e98241b1176fc0e90899f9bb2fecb8",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_conflicts",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23306,
+      "sha256": "74ff47b3fbe52fcde0cdc099dbf8d5c3301b05106ef364d140335d4a473da525",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_conflicts",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 662,
+      "sha256": "d31a3787f0c156d9b91aab8a5d8834f04f29d75b2a48a45b502544d29a7a8cf3",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_issues",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 402,
+      "sha256": "ed0eabd263db60fa8c98c4fa81fe9c1f34c228b15b22a84414612badb978cddb",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_issues",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2406,
+      "sha256": "3503d35e80e3b22f08aa53a5ce83f2379d3972677cd8808ac916773703a6d926",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_issues",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23334,
+      "sha256": "cc62486588e06b787391fd8d09149966fb88ac097d80643021b72d2156198356",
+      "read_back": "passed"
+    },
+    {
+      "kind": "workflow_issues",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1282,
+      "sha256": "ca78de7626476fd83a6f0f6739d5d8d03d43725570d577084501ed50776edb9a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "delivery_outbox",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 309,
+      "sha256": "520f3c87eadc93291d6567f388622428e19642a1d77b798974f2fee4d6be5ccc",
+      "read_back": "passed"
+    },
+    {
+      "kind": "delivery_outbox",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2380,
+      "sha256": "b47076ca2eaf28f258e5fa9e0ed88058b3f2a3d99740ba00285e9529f53ef93f",
+      "read_back": "passed"
+    },
+    {
+      "kind": "delivery_outbox",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23264,
+      "sha256": "e67df1caaeca23b5de15eaee9e857813cf9c8da5045e1416e6eb65d0bc99f6f3",
+      "read_back": "passed"
+    },
+    {
+      "kind": "delivery_outbox",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1046,
+      "sha256": "62eaefb23aaf183bac9e25ff7e56bd527ef8f9425a26f41fee3934d12ac16a0c",
+      "read_back": "passed"
+    },
+    {
+      "kind": "delivery_attempts",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 188,
+      "sha256": "928eeadc105617f5f37aceb25f6553bb876af30bbd264c0b0e0be55799cf8ae8",
+      "read_back": "passed"
+    },
+    {
+      "kind": "delivery_attempts",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2267,
+      "sha256": "d8be315cbb4b03453fd21fd823fc29286c7eb4b8491e6ded79ad6f093ee16acd",
+      "read_back": "passed"
+    },
+    {
+      "kind": "delivery_attempts",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23139,
+      "sha256": "4595ebb8ea6a48341bce10b463370a885d14e3042dd17dc456a9fe6d2c9b2fca",
+      "read_back": "passed"
+    },
+    {
+      "kind": "delivery_attempts",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 805,
+      "sha256": "5472987b7949b5e16331dba3c2b5b0b2c16e6c97c9750b8fd25a2d39fc047594",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_assets",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 479,
+      "sha256": "f3db2632cbf1fb8a8e193897f98cad09efe731696fd115dacd39455d99e53add",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_assets",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2658,
+      "sha256": "b655ecffc41d858a7c80d7e77f9fbabc6d1729ca0e7d21f30d7094c2ef32e3b0",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_assets",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23614,
+      "sha256": "40f502ff71fbd49e0f8e34d3c20848dbd6b2a84508554f5b1c62f739bcc8d54d",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_assets",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1604,
+      "sha256": "d172aa1643cfb96ac5b8d8930ea155481daf8286f82f99d85dd3d69dd040b6d5",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_labels",
+      "format": "csv",
+      "row_count": 40,
+      "bytes": 6659,
+      "sha256": "874613af4dcb1c651fb777e5ee49f50e27bca1f381797ae8d4dd6eb470d0455e",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_labels",
+      "format": "xlsx",
+      "row_count": 40,
+      "bytes": 6966,
+      "sha256": "ce052cdf999f3af84529ea01c30b308136216cb354217b2f75c473067c838d49",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_labels",
+      "format": "pdf",
+      "row_count": 40,
+      "bytes": 42802,
+      "sha256": "e0844e42dd3c86f152cb681c5ee9d4e5556c4b5a00fb33bdf4eaae32c4eb2576",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_labels",
+      "format": "json",
+      "row_count": 40,
+      "bytes": 24513,
+      "sha256": "fb132cf0630484801b3cea85aaf3851e002b23f555200010f143dbaab602852d",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_monitoring",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 436,
+      "sha256": "0a3b25edfd9262d232ce9d534bc51a985184d08d778323e19683e404cfcb8ff7",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_monitoring",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2639,
+      "sha256": "5c66ac43aa4abea203d3b125c52653823b50beabc485e2b65fa170d9980a9811",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_monitoring",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23617,
+      "sha256": "79ea4ea1f4ead73b1cc5b15d8d5c70186b5f26f05e9b472be45648305bb7a832",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_monitoring",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1722,
+      "sha256": "ec679c19279449e5625ffd566dbcb487aa06e991fc3303e1ad48c31df4f770ef",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_quickchecks",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 226,
+      "sha256": "e21873ed91d7e0a453425cb811ed5e89efaa4ae529c5f28608d63492efb73afa",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_quickchecks",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2496,
+      "sha256": "c315bfe95dbf018cb8afe3acab84783c9ecee0ff01b88e07ad957c03a4ebf5b1",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_quickchecks",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23426,
+      "sha256": "c5ccf87799b157d77ab703bbe790cd7bba17ed77f7d56236115f95d067c51541",
+      "read_back": "passed"
+    },
+    {
+      "kind": "governance_quickchecks",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1226,
+      "sha256": "9dd107b013248f5f5e4c63293180a9994b17b73ef31ad4d31828917f3625ade2",
+      "read_back": "passed"
+    }
+  ],
+  "scope": "Actual local report generation and independent CSV/JSON/openpyxl/pypdf read-back; synthetic model provenance and injected ERP transport, no real-model or external-delivery acceptance."
+}

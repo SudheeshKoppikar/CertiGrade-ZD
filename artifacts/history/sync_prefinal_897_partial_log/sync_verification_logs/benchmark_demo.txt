@@ -1,0 +1,1 @@
+{"mode": "demo", "attempts": 4, "successful_attempts": 4, "failure_rate": 0.0, "academic_acceptance": false}

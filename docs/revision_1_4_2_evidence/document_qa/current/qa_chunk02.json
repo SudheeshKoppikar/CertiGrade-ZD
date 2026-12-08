@@ -1,0 +1,380 @@
+{
+  "reviewer": "controller_design",
+  "created_utc": "2026-09-20T04:20:23.422054+00:00",
+  "chunk": 2,
+  "pdf_sha256": "8492bc9f048428ae588552fff91c427cb9093cda746db5a68fe29d987a2d43d5",
+  "source_manifest": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/chunk-02.json",
+  "status": "PASS",
+  "verdict": "All 25 assigned changed pages pass visual QA. No material clipping, missing text/figures, table collision or unreadable content observed.",
+  "assigned_pages": [
+    144,
+    156,
+    157,
+    158,
+    159,
+    160,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    186,
+    188,
+    190,
+    191,
+    192,
+    202,
+    247,
+    252,
+    253,
+    254
+  ],
+  "individually_viewed_pages": [
+    144,
+    156,
+    157,
+    158,
+    159,
+    160,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    186,
+    188,
+    190,
+    191,
+    192,
+    202,
+    247,
+    252,
+    253,
+    254
+  ],
+  "unviewed_assigned_pages": [],
+  "viewed_contact_sheets": [
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/contact_sheets/chunk-02-01.png",
+      "png_sha256": "ea1fa2ef823a084f8eaa8ad020b5a68a54376939755e7b2b7a5dc132cd260f1a"
+    },
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/contact_sheets/chunk-02-02.png",
+      "png_sha256": "444e990f09093ec29131714bb3273cf880aae84ac9b4bbce38c73391245c16b2"
+    },
+    {
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/contact_sheets/chunk-02-03.png",
+      "png_sha256": "098efccd278474b256c7c3eb5bf320c31060213a39412b8740eaf6654fff1cd5"
+    }
+  ],
+  "reviewed_page_images": [
+    {
+      "pdf_page": 144,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0144.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "b93f22f8a8383925cb2e2412c0813b09f862378df35b111aa9f6bfc23174fed5",
+      "pixel_rgb_sha256": "357415e7e966a54f198c190c0b4a6fb74847388212fcfd047c9ff18802037a78",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 156,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0156.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "51c5f7eb154de132c59f883e8a480f0a804a9596e03cf9353ec9a8c4252024d9",
+      "pixel_rgb_sha256": "d71e427b9470a9476632761b67f3150cb187d2302bdaec005f76984bfc228072",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 157,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0157.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "b6a64755d47e63851abb87951862ce689e588016dcdb42d8c9213d8aa2a81d51",
+      "pixel_rgb_sha256": "728952204c151ecbead400083edc13754f1d08f8b146fb3c58fad64f2f5ed292",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 158,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0158.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "8b98ed64b5a8124da8a0f087f77a781f3782ef1ced44e77be51c151afb176b92",
+      "pixel_rgb_sha256": "6b2e187cc5f8058538816efbf96a0b6b67ccca0907153a10ce90f59713cd8679",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 159,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0159.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "6a6b6c793445c35665c20e7fbda52d4426e8b3e04528b553c85430a57ca7b99b",
+      "pixel_rgb_sha256": "1f8464a69878963da689c561789b9540a443093fdd1ec951c56310d444827a91",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 160,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0160.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "4e1eea83d392bcd22f5c29afaf7806eeee36b5fac97e70b8a28c05edb26dcb89",
+      "pixel_rgb_sha256": "5e8b05850ad6a5622a110730b382ad1a183b9429f338fbd70ae60e520d4a404a",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 169,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0169.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "c5d805130624e4e77c627443ada07c3cd383350b27bbed2ec1e62c7969c8a15a",
+      "pixel_rgb_sha256": "fff60125a6ffb51f85c3144b0ab451ef41e1cf7d895e470af4f3fc06d9b32f05",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 170,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0170.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "1362e1ae051a866dfe06d73495cb65deb5b2606eb3c31a50ab1f0c4a4028cd71",
+      "pixel_rgb_sha256": "6c29858e0c4c0a4b658f4d33acd8f652b9e5f4eb0fbad84d9ddc850b81e68f1a",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 171,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0171.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "13d45965416629aa23cd10d8f0de259a75977dae010dbcc310fb826984ec27cb",
+      "pixel_rgb_sha256": "d81ca5a99e9844756f6b6f0e40725df7f9c5f8ff7de6ba42b49f2ca5fe03249c",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 172,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0172.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "30cd471c2f6e290535a68c755a214cfa7ce075ea54832039b2c05c03234ad6af",
+      "pixel_rgb_sha256": "a3f405770a3f812714ff55692f10d99a34166fa155a486556d858310efd2c86e",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 173,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0173.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "f6f108f32d817be1fa66158831d7c2800fdab4c17039cc142f1227524c693d4c",
+      "pixel_rgb_sha256": "1ea14c5598b42369969f6b1723764e2baf1b7076495a75ee2ca881024c0fc644",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 174,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0174.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "f9fb99c01685decdfe26b286ae841feeb7b098f769c7421c43125111999a6049",
+      "pixel_rgb_sha256": "be5f26b8453115ad488f58333b8e0feb560a27c8b34c1b935316318a1d2564de",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 175,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0175.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "3e28ff0b0ef80c799fcf5b99358f697d126eda1b3b9cae3e31f0b8ad879e6b6a",
+      "pixel_rgb_sha256": "97f0cc6d9507c3c454739f35baaab7e53285746534341612c3946f14d816465b",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 176,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0176.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "94a75866c95a39c833e9ca3187672e050f5b9cbcfd6069a570f7c164514fd106",
+      "pixel_rgb_sha256": "3c5a451fbc2d5e5f4ba3fa983730ff92a9c0490734135faf2757f28edcf66aa1",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 177,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0177.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "7690dd68e30f6595afd050607d415b057f528d25626c922aa3329b8b0b5e3ad0",
+      "pixel_rgb_sha256": "b55d492470e0b3894eb3166cb354e7ae0af44d0933b8821f261cc1a4dc3dd388",
+      "pixel_dimensions": [
+        1684,
+        1191
+      ]
+    },
+    {
+      "pdf_page": 186,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0186.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "34ea4e1b152039da00a94fe3862b89b3c36f8026cfcfe6637a73fce79329aa7e",
+      "pixel_rgb_sha256": "1aee99b64827532ed9ad91e6eea36e2c696c9eeca90461ea663ac22c31d13114",
+      "pixel_dimensions": [
+        1684,
+        1191
+      ]
+    },
+    {
+      "pdf_page": 188,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0188.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "9ccdc2c6e487de57ad39ad559dcf7ff0e42c2263f6f72f69fa1ecc1e6d992bd6",
+      "pixel_rgb_sha256": "a92f3214f2f3a4d58617c6307530bb45b46de9524107b67ad98058569ce2ac6e",
+      "pixel_dimensions": [
+        1684,
+        1191
+      ]
+    },
+    {
+      "pdf_page": 190,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0190.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "95062383bf6cbcc0538634e7a3cbf47bf8f69c46deac5c197220d994fc7adb86",
+      "pixel_rgb_sha256": "f7fbdbb0fa4f80ac607108813e1ec56b010aaa63afb6f9fcb004a72c28fea7d0",
+      "pixel_dimensions": [
+        1684,
+        1191
+      ]
+    },
+    {
+      "pdf_page": 191,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0191.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "6ab51592a2f12718d0ca4b10b01f9fbe4b3213adbb3f4b70ec84b837b2ae4afa",
+      "pixel_rgb_sha256": "504700e5fc056d35e69d5fb857aab943e75710d7afea4a4b875d1e6d6d8e02d3",
+      "pixel_dimensions": [
+        1684,
+        1191
+      ]
+    },
+    {
+      "pdf_page": 192,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0192.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "d71961a1057d43102c44a065ef6e8d819a7930d498e94cb33c9c2fff995095a9",
+      "pixel_rgb_sha256": "fdbdb7b25296183dae4bcb5f6bfd2830d4d5f2b3be0a258c72431ebbd7e351df",
+      "pixel_dimensions": [
+        1684,
+        1191
+      ]
+    },
+    {
+      "pdf_page": 202,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0202.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "56e248d4bbb94c5659df7c2381ad1c599fe094a9837275e0849265defdc0f4a5",
+      "pixel_rgb_sha256": "747a9f1fecd7ac59651c796f16f777a92640fcfef1da50c6a4ae59dc8a3ad5bf",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 247,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0247.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "29bf8db8ae2438994508e665ff82136d78612f720f417ff9289120180e0d9d0b",
+      "pixel_rgb_sha256": "12bf8910ad01826d9db20c95952d09dbb3b0c871e30ff37f9043968ca158963b",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 252,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0252.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "52668bad7d22c9cca57c20f642de48c2d48729d4541f2a1ec908a35f015df070",
+      "pixel_rgb_sha256": "45d0ceba6311a2c4e412c4a9f80e3e0a1dd4c61cbb92858d48808fef2ebba000",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 253,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0253.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "61fe56e955fdd79475596c705f08d17355901620d7f3389aac963cc50703802e",
+      "pixel_rgb_sha256": "c2ec953067f068b0cd38461f3fa42fa25fdd156c5f6c208318d334abb008f925",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 254,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0254.png",
+      "method": "Opened individually using view_image at original resolution; also seen on contact sheet.",
+      "png_sha256": "768b9ac359aa013b1b373e5eb289c7e8e5f713f35581fe571e13e693d7927f04",
+      "pixel_rgb_sha256": "5a247a902c3e2f5961984039276dd2ae47447ca4371c5ddfa9ba1e3a13172c55",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    }
+  ],
+  "problems": [],
+  "fix_confirmation": [
+    {
+      "pages": [
+        156,
+        157
+      ],
+      "item": "Table 54 Test ID width",
+      "result": "Confirmed fixed: UT-NUM-01 through UT-NUM-14 render without splitting IDs across lines. Continuation/property-test rows remain readable."
+    },
+    {
+      "pages": [],
+      "item": "For C1 lead-in",
+      "result": "Not within the assigned pages in this chunk; no confirmation claimed."
+    }
+  ],
+  "checks": [
+    "Clipping and page margins",
+    "Dense table text and headers",
+    "Monochrome figures and captions",
+    "Displayed mathematical notation",
+    "Table continuation and repeated headers",
+    "Portrait and landscape page layout"
+  ],
+  "limits": "Visual QA of the stated images/PDF hash only. This is not a rerun of implementation tests or institutional acceptance. No document changes made."
+}

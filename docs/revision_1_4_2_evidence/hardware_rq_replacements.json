@@ -1,0 +1,42 @@
+[
+  {
+    "old": "RQ5: Is the assisted workflow non-inferior in fairness and human quality? & Audit relevant strata and run a counterbalanced reviewer study & FR-17--FR-21, NFR-10--NFR-12 & Subgroup intervals, deferral gaps, reviewer agreement, time, NASA-TLX/SUS if approved, qualitative errors \\\\",
+    "new": "RQ5: Does the system generalize across unseen questions and courses? & Freeze student-disjoint partitions and declared question/course holdouts; compare grounding and abstention under shift & FR-02--FR-15, FR-21--FR-22 & Held-out MAE/QWK, risk--coverage, calibration/coverage change and failure denominators by shift \\\\\nRQ6: Are errors and deferrals equitable across approved strata? & Audit predeclared answer-style and adequately sized subgroup strata; retain human-study quality and automation-bias observations & FR-17--FR-21, NFR-10--NFR-12 & Subgroup intervals, deferral gaps, reviewer agreement, non-inferiority margins and qualitative errors \\\\",
+    "expected_count": 1
+  },
+  {
+    "old": "RQ4: Does cause-aware routing use compute and human review efficiently? & Match retrieval, model, reference and drift causes to bounded actions & FR-15--FR-17, FR-21--FR-22 & Error at fixed coverage, model calls, retry yield, review minutes, escalation precision/recall \\\\",
+    "new": "RQ4: Does cause-aware acquisition and formative routing use compute and human review efficiently? & Compare frozen bounded acquisition policies, post-inference risk gates and counterbalanced reviewer conditions & FR-15--FR-17, FR-21--FR-22 & Error at fixed coverage, model calls, retry yield, review minutes, correction yield and escalation precision/recall \\\\",
+    "expected_count": 1
+  },
+  {
+    "old": "RQ5: human and fairness outcomes & Counterbalanced decision quality/time/anchoring plus adequately powered subgroup/counterfactual audits & Restrict scope and make no fairness/workload claim; collect better evidence before expansion \\\\",
+    "new": "RQ5: unseen-question and course generalization & Student-disjoint held-out question/course comparisons and explicitly reported changes in error, calibration and selective coverage & Restrict claims to validated courses/questions when shift defeats the operating criteria \\\\\nRQ6: fairness across declared strata & Adequately powered subgroup/counterfactual analyses with denominators, intervals and prespecified non-inferiority margins & Make no fairness claim where evidence is insufficient; retain exploratory results and collect representative labels \\\\",
+    "expected_count": 1
+  },
+  {
+    "old": "RQ4: cause-aware routing efficiency & Fixed-risk comparison of calls/retries/review time and correct cause/action behavior & Simplify routing if complexity adds no measured value; never relax safety to create coverage \\\\",
+    "new": "RQ4: acquisition and formative-routing efficiency & Frozen-policy comparisons of calls/retries at matched risk, together with counterbalanced review time, correction quality and anchoring observations & Simplify policies if added computation or interface detail brings no measured value; never relax gates to manufacture coverage \\\\",
+    "expected_count": 1
+  },
+  {
+    "old": "Model inference & Approved hosted sandbox for synthetic data or quantized local model & Institution-controlled GPU with 16--24 GB or approved reproducible hosted endpoint & Model fit depends on selected size/context; not guaranteed by memory alone \\\\",
+    "new": "Model inference & Approved locally installed, digest-pinned Ollama model; CPU execution where feasible & Same-host supported GPU; 16--24 GB VRAM class is an optional planning profile & No arbitrary hosted endpoint is implemented. Model/context/concurrency fit must be measured; disable Ollama cloud features. \\\\",
+    "expected_count": 1
+  },
+  {
+    "old": "Developer systems & Four ordinary laptops/workstations with version-control access & Same with container support & No authentic data in unmanaged personal folders \\\\",
+    "new": "Developer systems & One shared existing laptop/workstation is sufficient for the software-only demo; students may use separate isolated instances & Existing student machines plus one institution-managed validation host & No sensor, microcontroller, custom circuit or new camera is required. \\\\",
+    "expected_count": 1
+  },
+  {
+    "old": "Application/database host & 8 logical CPU cores, 16--32 GB RAM, encrypted storage & 16 cores, 32--64 GB RAM, monitored protected network & Final report states actual hardware \\\\",
+    "new": "Application/database host & Planning profile: 8 logical CPU cores, 16--32 GB RAM and protected local storage & Planning profile: 16 cores, 32--64 GB RAM and monitored protected network & These are sizing recommendations, not benchmarked minimums; record actual hardware and measured capacity. \\\\",
+    "expected_count": 1
+  },
+  {
+    "old": "Load tests use realistic answer/rubric/evidence sizes and report concurrency, hardware, model, warm/cold state, and median/90th/95th/99th percentile latency. Token usage, model calls, retrieval time, GPU/CPU memory, and queue delay are measured separately. Averages alone are insufficient.",
+    "new": "Institutional load tests shall use realistic answer/rubric/evidence sizes and report concurrency, hardware, model, warm/cold state and latency quantiles. The supplied engine benchmark records median/95th/99th percentiles, attempts and failures, available CPU/RAM information and client-process peak memory; it does not measure the external Ollama process, GPU allocation/utilization or billing cost. Model call reservations, available provider token counts and retrieval timings are retained where observed. GUI/database load, queue delay, GPU/model-server memory and any additional quantiles require separately retained institutional measurements. Missing telemetry is reported as unavailable, and averages alone are insufficient.",
+    "expected_count": 1
+  }
+]

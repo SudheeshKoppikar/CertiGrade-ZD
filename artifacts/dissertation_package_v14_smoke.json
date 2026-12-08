@@ -1,0 +1,23 @@
+{
+  "example": "examples/dissertation_package_v14.json",
+  "synthetic": true,
+  "academic_validation": false,
+  "views": 7,
+  "node_rule_versions": [
+    "original-AM-v1",
+    "original-KH-v1"
+  ],
+  "analytic_mark": 10.0,
+  "fuzzy_mark": 10.0,
+  "route": "full_review",
+  "flags": [
+    "mandatory_two_marker_review",
+    "calibration_not_validated",
+    "demo_fixture_not_real_ai_grading",
+    "identical_view_scores_do_not_establish_independent_evidence",
+    "semantic_entailment_not_independently_verified"
+  ],
+  "replayable": true,
+  "replay_matches": true,
+  "meaning": "Seven-view wiring demo only. DemoProvider does not reproduce the dissertation constructed probability vectors; the exact original arithmetic is tested separately in test_v14_method."
+}

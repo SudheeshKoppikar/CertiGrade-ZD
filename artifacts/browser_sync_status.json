@@ -1,0 +1,10 @@
+{
+  "status": "not_run",
+  "passed": false,
+  "local_browser": "No installed browser binary. /tmp/chromium is a zero-byte file.",
+  "supported_cloud_browser": "Initialized successfully, but loopback probe http://127.0.0.1:8097 was blocked with net::ERR_BLOCKED_BY_CLIENT.",
+  "external_publishing": false,
+  "screenshot_claim": "No application screenshots captured; dissertation illustrations must be labeled design diagrams.",
+  "acceptance_script": "tools/browser_smoke.mjs",
+  "next_step": "Execute the existing full browser script on the authorized VCET test host with an installed Chromium and disposable synthetic database."
+}

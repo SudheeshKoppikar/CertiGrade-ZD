@@ -1,0 +1,9 @@
+Processing ./.
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: certigrade-zd
+  Building wheel for certigrade-zd (pyproject.toml): started
+  Building wheel for certigrade-zd (pyproject.toml): finished with status 'done'
+  Created wheel for certigrade-zd: filename=certigrade_zd-1.4.2-py3-none-any.whl size=362253 sha256=c1b8e569f2b5f6c56acee9e0a03b8f325c551f15b65fca00e05a855941039330
+  Stored in directory: /tmp/pip-ephem-wheel-cache-gutn4xab/wheels/0d/37/49/be9fb4fabb568302caced9f31584abcd0fcef48d7072dc91da
+Successfully built certigrade-zd

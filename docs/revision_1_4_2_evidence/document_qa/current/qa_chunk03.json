@@ -1,0 +1,266 @@
+{
+  "chunk": 3,
+  "reviewer": "companion_visual_qa",
+  "pdf_sha256": "8492bc9f048428ae588552fff91c427cb9093cda746db5a68fe29d987a2d43d5",
+  "status": "PASS",
+  "assigned_pages": [
+    255,
+    256,
+    257,
+    258,
+    259,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288
+  ],
+  "actual_viewed_pages": [
+    255,
+    256,
+    257,
+    258,
+    259,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288
+  ],
+  "actual_viewed_count": 25,
+  "method": "All25 assigned page PNGs directly inspected individually at original144dpi. No contact-sheet-only passes. Checked restored command/JSON visibility, table legibility, line wrapping, footer separation and black/white appearance. No material clipping, missing rendered blocks or unreadable cells found in the assigned pages.",
+  "issues": [],
+  "pages": [
+    {
+      "pdf_page": 255,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0255.png",
+      "image_sha256": "06fe16b56ad23665375f01c0387dddf0cd99cbbb63d1b3dcf24e64a369a74667",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Revised traceability table continuation is fully readable, with all22 requirement rows continued in document order; no clipped cells."
+    },
+    {
+      "pdf_page": 256,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0256.png",
+      "image_sha256": "a4e37bedba2e767b5be2b4185e6645fe3dc6d3db63d05149f0e7ec4923180666",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Numerical test catalogue and following test-list start are readable."
+    },
+    {
+      "pdf_page": 257,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0257.png",
+      "image_sha256": "7b5e1ad05e97ec0c50684396c731b497e2861d57b7dc23bda63473c1f8ee9aa1",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Integration/security checklist and reproducibility checklist readable."
+    },
+    {
+      "pdf_page": 258,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0258.png",
+      "image_sha256": "dc4eb4b0088fb9a790fbb3c932a41af4c8aa703038548dd24b95ef0f15548b52",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Reproducibility checklist and initial run-manifest lines readable."
+    },
+    {
+      "pdf_page": 259,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0259.png",
+      "image_sha256": "8a0ad8ba671ded6946579f509ae646fb56dd07a11af6097a2824e9cca81633aa",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Run-manifest continuation and release-gate table readable."
+    },
+    {
+      "pdf_page": 269,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0269.png",
+      "image_sha256": "a80697eb4bc315e8f2738b5f1252511ac4c21326db659a1f4d9fa3a5ed0c3162",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Patent/design conclusion paragraphs and statutory-reference discussion visible without clipping."
+    },
+    {
+      "pdf_page": 270,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0270.png",
+      "image_sha256": "9c1a93bb981cd4fde3a8e64f70058ff966e1115992de9fc9d74c439aa90f6e23",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Final two conclusion lines visible; remainder intentionally blank before Appendix F."
+    },
+    {
+      "pdf_page": 271,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0271.png",
+      "image_sha256": "5108348015f695cff45074e625251b3924258e3a87aa6fad3fa5067f11b258db",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Appendix F opening, version/schema declaration and file-map table start readable."
+    },
+    {
+      "pdf_page": 272,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0272.png",
+      "image_sha256": "e695be3f8717d1273e3302d3d48e84eb391cff99785c8aa2a4798c58134590b4",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "File-map continuation and installation prerequisites readable."
+    },
+    {
+      "pdf_page": 273,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0273.png",
+      "image_sha256": "95ed8c7faf6743bddf7e8e5e62a5df2cca25b06330980ceaf44e4160618c6e34",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "OCR commands, PowerShell and Linux installation blocks restored and readable."
+    },
+    {
+      "pdf_page": 274,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0274.png",
+      "image_sha256": "8a60bff6627857a34f449a5245ffc97aa5b2fa26bcc3b2065b59e0de322081c4",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Training database/server/worker command blocks restored and readable."
+    },
+    {
+      "pdf_page": 275,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0275.png",
+      "image_sha256": "fed2498b74cee4eeb1d3981b3ad76f6298d995ede88d2100b0bcb101ba763747",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Official assessment GUI workflow numbered instructions complete and readable."
+    },
+    {
+      "pdf_page": 276,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0276.png",
+      "image_sha256": "dc8b244a33585f9b246a73216bbe52563f929e73f74d5006e3af78941dcb9897",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Institutional installation commands and curriculum steps readable."
+    },
+    {
+      "pdf_page": 277,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0277.png",
+      "image_sha256": "221efec6ea7cf4bfb1f5713bdbc74ed4a74a02067ab7076d402b2b6f19c41d22",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Governed curriculum and package activation workflow readable."
+    },
+    {
+      "pdf_page": 278,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0278.png",
+      "image_sha256": "90b85107ee3e82692b84fdfe89339e58200da2577e1372106eaa9f25dd2e8a9b",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Evaluation JSON and start of per-node fuzzy configuration restored and readable."
+    },
+    {
+      "pdf_page": 279,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0279.png",
+      "image_sha256": "cad0d9d337b903900caa1f2360ee599a6d5cb04a345a92010b5e5a21939f56b7",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Fuzzy JSON continuation, model inventory and PowerShell environment blocks readable; code wraps within margins."
+    },
+    {
+      "pdf_page": 280,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0280.png",
+      "image_sha256": "a02a1b9c3d9c7a7a72d750d65b7d699624c7c5cf4dd1edb31da4169ba4c88e2d",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Linux model environment and diagnostics/calibration guidance readable."
+    },
+    {
+      "pdf_page": 281,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0281.png",
+      "image_sha256": "14bee19b8fa30079084d18e353f7d98ca381d514514eb0e0a6b981fd79d0272c",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Calibration and monitoring instructions, worker command and following section heading readable."
+    },
+    {
+      "pdf_page": 282,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0282.png",
+      "image_sha256": "086940c41655b88dd68fffef2247b3c60b472c71bb226befb1a25a03bd3380d3",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Formative-route instructions and following experiment heading readable."
+    },
+    {
+      "pdf_page": 283,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0283.png",
+      "image_sha256": "2074316ccbdf04a514c8ae2e4b666d63b726919d2b12430060e99821ed8b72f7",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Experiment CLI and JSON configuration blocks restored and readable."
+    },
+    {
+      "pdf_page": 284,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0284.png",
+      "image_sha256": "ed3f43bf99c679318b7a754fb709e3cf8c4a6dfbe06219e29f4c4a4822c45622",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Offline workflow commands and optional pretrained B1 setup blocks readable."
+    },
+    {
+      "pdf_page": 285,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0285.png",
+      "image_sha256": "658f4df86fac93aefa80c1f8fa8963f5f548b83a9706b17dcefd4783dee6a7d5",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Registry environment setup and pretrained B1 JSON configuration readable."
+    },
+    {
+      "pdf_page": 286,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0286.png",
+      "image_sha256": "3c1db71ee93090dd344cf11fec6f0ceb8b4f5f164055b2e62f9ebef92a503f51",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Mixed-effects commands and faculty study opening readable."
+    },
+    {
+      "pdf_page": 287,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0287.png",
+      "image_sha256": "5f218c4dcd4eafc67bb2e86fe05f11d2814deea265b7f5f8194c007ab6ed3175",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Faculty study continuation and evidence-key command readable."
+    },
+    {
+      "pdf_page": 288,
+      "image": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0288.png",
+      "image_sha256": "addf44cf2c37f61fa38c09d8a4b89b54a386700fae8ab2772f20b599ef002d9c",
+      "view_method": "tools.view_image(detail=original), individual144dpi PNG",
+      "verdict": "PASS",
+      "notes": "Archive verification/replay commands and report-generation section readable."
+    }
+  ],
+  "scope": "Visual legibility/readability review, not execution of printed commands or independent scientific validation."
+}

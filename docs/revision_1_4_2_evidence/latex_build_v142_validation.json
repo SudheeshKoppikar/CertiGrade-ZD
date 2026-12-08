@@ -1,0 +1,53 @@
+{
+  "scope": "Alternate LaTeX source-bundle build verification only; not the delivered Word-derived PDF and not a full visual review of 341 pages.",
+  "source_sha256": "acae5f8a54abb1b5e736da77e5fa13fc4eeebaec73f5541c74175efc43206250",
+  "builder_sha256": "4260a7bc951958373620fc6c7188bff6e00711dfe15fc8f86f3f95b0033cafa0",
+  "pdf_sha256": "fa396364ae250928d897f02e770b12e45ff1e06dc554cdc38b0e4ae75b8848e3",
+  "pdf_physical_pages": 341,
+  "compile_exit_code": 0,
+  "source_unchanged_during_compile": true,
+  "overfull_boxes": 0,
+  "underfull_spacing_notices": 16,
+  "hyperref_auto_adjustment_warnings": 10,
+  "undefined_reference_warnings": false,
+  "multiply_defined_label_warnings": false,
+  "source_duplicate_identifiers": {
+    "label": {},
+    "hypertarget": {}
+  },
+  "verbatim_source_blocks": 51,
+  "nontrivial_verbatim_source_lines_checked": 362,
+  "verbatim_lines_missing_after_whitespace_and_wrap_marker_normalization": [],
+  "text_spans_outside_page_bounds": [],
+  "physical_pages_rendered_for_scoped_visual_review": [
+    1,
+    11,
+    28,
+    29,
+    175,
+    282,
+    302,
+    308,
+    327,
+    328,
+    337,
+    341
+  ],
+  "pixels_identical_to_previously_reviewed_pages": [
+    1,
+    11,
+    175,
+    282,
+    302,
+    308,
+    327,
+    328,
+    337,
+    341
+  ],
+  "visual_scope": "Cover, contents/list, corrected FR-13 traceability, code blocks, hardware table continuation, experiment package table and final monochrome figure. All other pages only covered by compile/text-bound checks.",
+  "alternate_pdf_packaged": false,
+  "authoritative_delivery": "Separately reviewed Word and Word-exported PDF; LaTeX pagination differs.",
+  "selected_visual_review_complete": true,
+  "selected_visual_findings": "No clipping or overlaps seen on the 12 inspected pages; corrected list-of-tables number columns remain separated from caption text."
+}

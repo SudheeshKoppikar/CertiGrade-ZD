@@ -1,0 +1,2 @@
+36/36 extension report read-back checks passed.
+Evidence: /workspace/scratch/bf2b8176d146/revision_v142/project/certigrade/artifacts/extension_verification.json

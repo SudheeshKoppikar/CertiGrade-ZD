@@ -1,0 +1,12 @@
+[
+  {
+    "old": "\\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\\footnotesize}",
+    "new": "\\RecustomVerbatimEnvironment{verbatim}{Verbatim}{breaklines=true,breakanywhere=true,fontsize=\\footnotesize}\n% Pandoc fenced-code support: black text only, with wrapping for lab commands.\n\\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\\\\{\\},breaklines=true,breakanywhere=true,fontsize=\\footnotesize}\n\\newenvironment{Shaded}{\\par\\smallskip}{\\par\\smallskip}\n\\newcommand{\\DefineCodeToken}[1]{\\expandafter\\providecommand\\csname #1\\endcsname[1]{##1}}\n\\forcsvlist{\\DefineCodeToken}{AlertTok,AnnotationTok,AttributeTok,BaseNTok,BuiltInTok,CharTok,CommentTok,CommentVarTok,ConstantTok,ControlFlowTok,DataTypeTok,DecValTok,DocumentationTok,ErrorTok,ExtensionTok,FloatTok,FunctionTok,ImportTok,InformationTok,KeywordTok,NormalTok,OperatorTok,OtherTok,PreprocessorTok,RegionMarkerTok,SpecialCharTok,SpecialStringTok,StringTok,VariableTok,VerbatimStringTok,WarningTok}\n% Break long paths, identifiers and hashes without adding visible hyphens.\n% Preserve explicit spaces in inline commands before seqsplit token scanning.\n\\ExplSyntaxOn\n\\RenewDocumentCommand{\\texttt}{m}{\n  \\group_begin:\n  \\leavevmode\\ttfamily\n  \\tl_set:Nn \\l_tmpa_tl {#1}\n  \\tl_replace_all:Nnn \\l_tmpa_tl { ~ } {{\\space}}\n  \\tl_if_in:NnTF \\l_tmpa_tl {\\seqsplit}\n    {#1}\n    {\\exp_args:NV \\seqsplit \\l_tmpa_tl}\n  \\group_end:\n}\n\\ExplSyntaxOff\n\\pdfstringdefDisableCommands{\\def\\texttt#1{#1}}\n",
+    "reason": "Define Pandoc code environments in monochrome; wrap paths and hashes while preserving inline command spaces. Tested compilation succeeds. Existing explicitly seqsplit content remains untouched."
+  },
+  {
+    "old": "\\setcounter{tocdepth}{3}",
+    "new": "\\setcounter{tocdepth}{3}\n% Three- to five-character table/figure numbers need a separate caption column.\n\\makeatletter\n\\renewcommand*\\l@table{\\@dottedtocline{1}{1.5em}{3.5em}}\n\\renewcommand*\\l@figure{\\@dottedtocline{1}{1.5em}{3.5em}}\n\\makeatother",
+    "reason": "Keep chapter.table and chapter.figure numbers clear of list caption text."
+  }
+]

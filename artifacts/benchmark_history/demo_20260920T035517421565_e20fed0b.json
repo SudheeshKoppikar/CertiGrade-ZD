@@ -1,0 +1,149 @@
+{
+  "schema": "certigrade-benchmark-v1",
+  "mode": "demo",
+  "academic_acceptance": false,
+  "synthetic": true,
+  "scope": "Actual end-to-end engine requests including provider construction; HTTP GUI and database load are separate tests",
+  "package_sha256": "17ea31ba51dd6cae9cdb66bb62e63e764bb290985b539a062064f6da9be871d3",
+  "case_manifest_sha256": "6863e5f70f718f21b96fc5708e3bdeee791f24f95c6245e8bc8780212d86e6b9",
+  "workers": 1,
+  "repetitions": 1,
+  "hardware": {
+    "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+    "python": "3.12.14",
+    "processor": "x86_64",
+    "logical_cpus": 9,
+    "process_peak_rss_bytes": 27639808,
+    "gpu_measurement": null,
+    "gpu_note": "GPU allocation/utilization is not measured by this portable runner",
+    "physical_memory_bytes": 23109898240
+  },
+  "elapsed_seconds": 0.061430083000232116,
+  "attempts": 4,
+  "successful_attempts": 4,
+  "failure_rate": 0.0,
+  "attempts_per_second": 65.11467679418382,
+  "successful_requests_per_second": 65.11467679418382,
+  "all_attempt_latency_seconds": {
+    "p50": 0.012038287500217848,
+    "p95": 0.013996633049555384,
+    "p99": 0.01421035460947678
+  },
+  "successful_latency_seconds": {
+    "p50": 0.012038287500217848,
+    "p95": 0.013996633049555384,
+    "p99": 0.01421035460947678
+  },
+  "warmups": [],
+  "results": [
+    {
+      "case_id": "complete",
+      "repetition": 0,
+      "warmup": false,
+      "answer_sha256": "7a8fe4af58396a364c5d555e052f35d955f89f651f370c307ebcf47edaca3953",
+      "success": true,
+      "flags": [
+        "mandatory_two_marker_review",
+        "calibration_not_validated",
+        "demo_fixture_not_real_ai_grading",
+        "identical_view_scores_do_not_establish_independent_evidence",
+        "semantic_entailment_not_independently_verified"
+      ],
+      "manifest_sha256": "5c2107f82749455b9f81ff0f5d1016eba96a2c84b5169899ae70758f2339e7dc",
+      "provider": {
+        "name": "DEMO-lexical-fixture",
+        "mode": "demo",
+        "model": null,
+        "model_digest": null,
+        "validation": "not a validated academic evaluator"
+      },
+      "judge_calls": null,
+      "route": "full_review",
+      "result_sha256": "ccc6f783a6625d5bbb1fca8b6276ff38f207d044e391e08a294eac96871e1ab2",
+      "latency_seconds": 0.011593803000323533
+    },
+    {
+      "case_id": "partial",
+      "repetition": 0,
+      "warmup": false,
+      "answer_sha256": "b4f9075f2697f1373aaef4fe283407af2d2c5183d8a65915538952bac94c94ea",
+      "success": true,
+      "flags": [
+        "mandatory_two_marker_review",
+        "calibration_not_validated",
+        "demo_fixture_not_real_ai_grading",
+        "identical_view_scores_do_not_establish_independent_evidence",
+        "semantic_entailment_not_independently_verified"
+      ],
+      "manifest_sha256": "bf8d340e2f48af661f0fc6b9760488111fa443fad8c55fa9d6aef92dd04400f0",
+      "provider": {
+        "name": "DEMO-lexical-fixture",
+        "mode": "demo",
+        "model": null,
+        "model_digest": null,
+        "validation": "not a validated academic evaluator"
+      },
+      "judge_calls": null,
+      "route": "full_review",
+      "result_sha256": "0a66c2926b869b48b766b39b63012cbe5ae0f3c6b0bed4e8f3016b5b95abe5c2",
+      "latency_seconds": 0.01426378499945713
+    },
+    {
+      "case_id": "brief",
+      "repetition": 0,
+      "warmup": false,
+      "answer_sha256": "05ad9665475a19c1bc036027995ef8900e8eb5884041b8d6cddeba82a2a6757f",
+      "success": true,
+      "flags": [
+        "mandatory_two_marker_review",
+        "calibration_not_validated",
+        "demo_fixture_not_real_ai_grading",
+        "identical_view_scores_do_not_establish_independent_evidence",
+        "semantic_entailment_not_independently_verified"
+      ],
+      "manifest_sha256": "fe96f5a8ab34f72f8780a5ae090880f971b29d330d8ea178a0f0057e0c2aa76d",
+      "provider": {
+        "name": "DEMO-lexical-fixture",
+        "mode": "demo",
+        "model": null,
+        "model_digest": null,
+        "validation": "not a validated academic evaluator"
+      },
+      "judge_calls": null,
+      "route": "full_review",
+      "result_sha256": "bcb18abba5be8fea7b4a0bac2e02ffdfb826eab2c75948be49581def4ccff1e2",
+      "latency_seconds": 0.011560253999959968
+    },
+    {
+      "case_id": "misconception",
+      "repetition": 0,
+      "warmup": false,
+      "answer_sha256": "85f3fb10e9187226e5d3eb1005406fada8999f732900e360cccaf99d818d88a6",
+      "success": true,
+      "flags": [
+        "mandatory_two_marker_review",
+        "calibration_not_validated",
+        "demo_fixture_not_real_ai_grading",
+        "identical_view_scores_do_not_establish_independent_evidence",
+        "semantic_entailment_not_independently_verified"
+      ],
+      "manifest_sha256": "53237d158d39b4ef65b28fa16285be54e2460cf1f7c3e684e0287e5fcfc005f7",
+      "provider": {
+        "name": "DEMO-lexical-fixture",
+        "mode": "demo",
+        "model": null,
+        "model_digest": null,
+        "validation": "not a validated academic evaluator"
+      },
+      "judge_calls": null,
+      "route": "full_review",
+      "result_sha256": "a5119f3c46d950719d5432612f5ab0abd809528469405423cc5ac88a3fe98030",
+      "latency_seconds": 0.012482772000112163
+    }
+  ],
+  "notes": [
+    "No inference of grading accuracy from latency.",
+    "Failed attempts remain in the denominator.",
+    "Peak RSS covers the client process, not the external model server."
+  ]
+}

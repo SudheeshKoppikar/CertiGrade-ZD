@@ -1,0 +1,44 @@
+{
+  "application_version": "1.4.0",
+  "recorded_at": "2026-09-19T16:55:49.806112+00:00",
+  "pages": 16,
+  "original_pages_visually_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "final_pages_1_to_10_png_identical_to_reviewed_original": true,
+  "final_changed_pages_visually_reviewed": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "remaining_layout_defects": [],
+  "adjustments": [
+    "Kept short code blocks together including B1 JSON",
+    "Reduced excessive troubleshooting table padding",
+    "Removed repeated closing paragraph to eliminate two-line spill page"
+  ],
+  "sha256": {
+    "CertiGrade_ZD_Student_Implementation_v1_4.docx": "2b185735759e995004c7bf28531b68953ac63f58b04fc228acd9fa6b18311db3",
+    "CertiGrade_ZD_Student_Implementation_v1_4.pdf": "e1388c68a5404136dbd016177ec78c71520951bd63c0cfd0fa01659aae9a7842"
+  },
+  "scope": "Visual verification of student guide; not browser GUI acceptance."
+}

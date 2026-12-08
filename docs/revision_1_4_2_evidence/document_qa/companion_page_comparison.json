@@ -1,0 +1,659 @@
+{
+  "CertiGrade_ZD_GUI_Database_Design": {
+    "pages": 100,
+    "pdf_sha256": "94cd91ec86d289f74a0ccf7eb31317d80857598a01574a374a54731d9528d0c4",
+    "direct_inspection_required": [
+      1,
+      3,
+      5,
+      14,
+      16,
+      26,
+      28,
+      36,
+      45,
+      49,
+      97,
+      98,
+      99,
+      100
+    ],
+    "baseline_equal": [
+      {
+        "page": 2,
+        "baseline_pages": [
+          2
+        ]
+      },
+      {
+        "page": 4,
+        "baseline_pages": [
+          4
+        ]
+      },
+      {
+        "page": 6,
+        "baseline_pages": [
+          6
+        ]
+      },
+      {
+        "page": 7,
+        "baseline_pages": [
+          7
+        ]
+      },
+      {
+        "page": 8,
+        "baseline_pages": [
+          8
+        ]
+      },
+      {
+        "page": 9,
+        "baseline_pages": [
+          9
+        ]
+      },
+      {
+        "page": 10,
+        "baseline_pages": [
+          10
+        ]
+      },
+      {
+        "page": 11,
+        "baseline_pages": [
+          11
+        ]
+      },
+      {
+        "page": 12,
+        "baseline_pages": [
+          12
+        ]
+      },
+      {
+        "page": 13,
+        "baseline_pages": [
+          13
+        ]
+      },
+      {
+        "page": 15,
+        "baseline_pages": [
+          15
+        ]
+      },
+      {
+        "page": 17,
+        "baseline_pages": [
+          17
+        ]
+      },
+      {
+        "page": 18,
+        "baseline_pages": [
+          18
+        ]
+      },
+      {
+        "page": 19,
+        "baseline_pages": [
+          19
+        ]
+      },
+      {
+        "page": 20,
+        "baseline_pages": [
+          20
+        ]
+      },
+      {
+        "page": 21,
+        "baseline_pages": [
+          21
+        ]
+      },
+      {
+        "page": 22,
+        "baseline_pages": [
+          22
+        ]
+      },
+      {
+        "page": 23,
+        "baseline_pages": [
+          23
+        ]
+      },
+      {
+        "page": 24,
+        "baseline_pages": [
+          24
+        ]
+      },
+      {
+        "page": 25,
+        "baseline_pages": [
+          25
+        ]
+      },
+      {
+        "page": 27,
+        "baseline_pages": [
+          27
+        ]
+      },
+      {
+        "page": 29,
+        "baseline_pages": [
+          29
+        ]
+      },
+      {
+        "page": 30,
+        "baseline_pages": [
+          30
+        ]
+      },
+      {
+        "page": 31,
+        "baseline_pages": [
+          31
+        ]
+      },
+      {
+        "page": 32,
+        "baseline_pages": [
+          32
+        ]
+      },
+      {
+        "page": 33,
+        "baseline_pages": [
+          33
+        ]
+      },
+      {
+        "page": 34,
+        "baseline_pages": [
+          34
+        ]
+      },
+      {
+        "page": 35,
+        "baseline_pages": [
+          35
+        ]
+      },
+      {
+        "page": 37,
+        "baseline_pages": [
+          37
+        ]
+      },
+      {
+        "page": 38,
+        "baseline_pages": [
+          38
+        ]
+      },
+      {
+        "page": 39,
+        "baseline_pages": [
+          39
+        ]
+      },
+      {
+        "page": 40,
+        "baseline_pages": [
+          40
+        ]
+      },
+      {
+        "page": 41,
+        "baseline_pages": [
+          41
+        ]
+      },
+      {
+        "page": 42,
+        "baseline_pages": [
+          42
+        ]
+      },
+      {
+        "page": 43,
+        "baseline_pages": [
+          43
+        ]
+      },
+      {
+        "page": 44,
+        "baseline_pages": [
+          44
+        ]
+      },
+      {
+        "page": 46,
+        "baseline_pages": [
+          46
+        ]
+      },
+      {
+        "page": 47,
+        "baseline_pages": [
+          47
+        ]
+      },
+      {
+        "page": 48,
+        "baseline_pages": [
+          48
+        ]
+      },
+      {
+        "page": 50,
+        "baseline_pages": [
+          50
+        ]
+      },
+      {
+        "page": 51,
+        "baseline_pages": [
+          51
+        ]
+      },
+      {
+        "page": 52,
+        "baseline_pages": [
+          52
+        ]
+      },
+      {
+        "page": 53,
+        "baseline_pages": [
+          53
+        ]
+      },
+      {
+        "page": 54,
+        "baseline_pages": [
+          54
+        ]
+      },
+      {
+        "page": 55,
+        "baseline_pages": [
+          55
+        ]
+      },
+      {
+        "page": 56,
+        "baseline_pages": [
+          56
+        ]
+      },
+      {
+        "page": 57,
+        "baseline_pages": [
+          57
+        ]
+      },
+      {
+        "page": 58,
+        "baseline_pages": [
+          58
+        ]
+      },
+      {
+        "page": 59,
+        "baseline_pages": [
+          59
+        ]
+      },
+      {
+        "page": 60,
+        "baseline_pages": [
+          60
+        ]
+      },
+      {
+        "page": 61,
+        "baseline_pages": [
+          61
+        ]
+      },
+      {
+        "page": 62,
+        "baseline_pages": [
+          62
+        ]
+      },
+      {
+        "page": 63,
+        "baseline_pages": [
+          63
+        ]
+      },
+      {
+        "page": 64,
+        "baseline_pages": [
+          64
+        ]
+      },
+      {
+        "page": 65,
+        "baseline_pages": [
+          65
+        ]
+      },
+      {
+        "page": 66,
+        "baseline_pages": [
+          66
+        ]
+      },
+      {
+        "page": 67,
+        "baseline_pages": [
+          67
+        ]
+      },
+      {
+        "page": 68,
+        "baseline_pages": [
+          68
+        ]
+      },
+      {
+        "page": 69,
+        "baseline_pages": [
+          69
+        ]
+      },
+      {
+        "page": 70,
+        "baseline_pages": [
+          70
+        ]
+      },
+      {
+        "page": 71,
+        "baseline_pages": [
+          71
+        ]
+      },
+      {
+        "page": 72,
+        "baseline_pages": [
+          72
+        ]
+      },
+      {
+        "page": 73,
+        "baseline_pages": [
+          73
+        ]
+      },
+      {
+        "page": 74,
+        "baseline_pages": [
+          74
+        ]
+      },
+      {
+        "page": 75,
+        "baseline_pages": [
+          75
+        ]
+      },
+      {
+        "page": 76,
+        "baseline_pages": [
+          76
+        ]
+      },
+      {
+        "page": 77,
+        "baseline_pages": [
+          77
+        ]
+      },
+      {
+        "page": 78,
+        "baseline_pages": [
+          78
+        ]
+      },
+      {
+        "page": 79,
+        "baseline_pages": [
+          79
+        ]
+      },
+      {
+        "page": 80,
+        "baseline_pages": [
+          80
+        ]
+      },
+      {
+        "page": 81,
+        "baseline_pages": [
+          81
+        ]
+      },
+      {
+        "page": 82,
+        "baseline_pages": [
+          82
+        ]
+      },
+      {
+        "page": 83,
+        "baseline_pages": [
+          83
+        ]
+      },
+      {
+        "page": 84,
+        "baseline_pages": [
+          84
+        ]
+      },
+      {
+        "page": 85,
+        "baseline_pages": [
+          85
+        ]
+      },
+      {
+        "page": 86,
+        "baseline_pages": [
+          86
+        ]
+      },
+      {
+        "page": 87,
+        "baseline_pages": [
+          87
+        ]
+      },
+      {
+        "page": 88,
+        "baseline_pages": [
+          88
+        ]
+      },
+      {
+        "page": 89,
+        "baseline_pages": [
+          89
+        ]
+      },
+      {
+        "page": 90,
+        "baseline_pages": [
+          90
+        ]
+      },
+      {
+        "page": 91,
+        "baseline_pages": [
+          91
+        ]
+      },
+      {
+        "page": 92,
+        "baseline_pages": [
+          92
+        ]
+      },
+      {
+        "page": 93,
+        "baseline_pages": [
+          93
+        ]
+      },
+      {
+        "page": 94,
+        "baseline_pages": [
+          94
+        ]
+      },
+      {
+        "page": 95,
+        "baseline_pages": [
+          95
+        ]
+      },
+      {
+        "page": 96,
+        "baseline_pages": [
+          96
+        ]
+      }
+    ],
+    "body_clip_rule": "108-dpi exact RGB pixel comparison, full width excluding top40pt and bottom35pt; headers/footers checked separately",
+    "nonblack_text_colors": []
+  },
+  "CertiGrade_ZD_Student_Implementation_v1_4": {
+    "pages": 21,
+    "pdf_sha256": "cb6a16fb6320a954ff0846724f6800a1d1db6dd1936343706b9a33a5626e0a17",
+    "direct_inspection_required": [
+      1,
+      14,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "baseline_equal": [
+      {
+        "page": 2,
+        "baseline_pages": [
+          2
+        ]
+      },
+      {
+        "page": 3,
+        "baseline_pages": [
+          3
+        ]
+      },
+      {
+        "page": 4,
+        "baseline_pages": [
+          4
+        ]
+      },
+      {
+        "page": 5,
+        "baseline_pages": [
+          5
+        ]
+      },
+      {
+        "page": 6,
+        "baseline_pages": [
+          6
+        ]
+      },
+      {
+        "page": 7,
+        "baseline_pages": [
+          7
+        ]
+      },
+      {
+        "page": 8,
+        "baseline_pages": [
+          8
+        ]
+      },
+      {
+        "page": 9,
+        "baseline_pages": [
+          9
+        ]
+      },
+      {
+        "page": 10,
+        "baseline_pages": [
+          10
+        ]
+      },
+      {
+        "page": 11,
+        "baseline_pages": [
+          11
+        ]
+      },
+      {
+        "page": 12,
+        "baseline_pages": [
+          12
+        ]
+      },
+      {
+        "page": 13,
+        "baseline_pages": [
+          13
+        ]
+      },
+      {
+        "page": 15,
+        "baseline_pages": [
+          15
+        ]
+      },
+      {
+        "page": 16,
+        "baseline_pages": [
+          16
+        ]
+      }
+    ],
+    "body_clip_rule": "108-dpi exact RGB pixel comparison, full width excluding top40pt and bottom35pt; headers/footers checked separately",
+    "nonblack_text_colors": []
+  },
+  "CertiGrade_ZD_Hardware_Research_Readiness": {
+    "pages": 7,
+    "pdf_sha256": "15d57ef4df95f121da0e239fca993ed4dc56eeb4a125ddf01c5d3b2763e1493c",
+    "direct_inspection_required": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "baseline_equal": [],
+    "body_clip_rule": "108-dpi exact RGB pixel comparison, full width excluding top40pt and bottom35pt; headers/footers checked separately",
+    "nonblack_text_colors": []
+  }
+}

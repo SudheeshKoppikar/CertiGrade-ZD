@@ -1,0 +1,32 @@
+{
+  "pages": 16,
+  "reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "visual_result": "PASS",
+  "docx_blocks": 364,
+  "missing_docx_blocks_in_pdf": [],
+  "application_version": "1.4.1",
+  "database_schema": 5,
+  "source_content_edits": false,
+  "sha256": {
+    "CertiGrade_ZD_Student_Implementation_v1_4.docx": "5c16d3aa75a3b090a3108974647961e14385867dfef0fb3fc29a40e25215c214",
+    "CertiGrade_ZD_Student_Implementation_v1_4.pdf": "af55225b0821ce19d26d3243cfa962fb6c26f86b9ab3bb5e6c80d1d5a7dd684c",
+    "CertiGrade_ZD_Student_Implementation_v1_4.md": "08868b55ac7cd384f9de0dc87480e9b27815bba885866fe9ccfbc65b36e60330"
+  }
+}

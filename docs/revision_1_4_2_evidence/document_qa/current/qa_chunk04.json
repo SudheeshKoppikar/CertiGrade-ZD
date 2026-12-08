@@ -1,0 +1,340 @@
+{
+  "reviewer": "root",
+  "created_utc": "2026-09-20T04:25:38.326985+00:00",
+  "chunk": 4,
+  "pdf_sha256": "8492bc9f048428ae588552fff91c427cb9093cda746db5a68fe29d987a2d43d5",
+  "status": "PASS",
+  "assigned_pages": [
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313
+  ],
+  "individually_viewed_pages": [
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313
+  ],
+  "unviewed_assigned_pages": [],
+  "verdict": "All 25 pages directly inspected at full page resolution. Hardware/procurement tables, retained commands, paired experiment instructions and monochrome figures are readable, with no material clipping, missing elements or collision. Minor ordinary table word wrapping is nonblocking.",
+  "reviewed_page_images": [
+    {
+      "pdf_page": 289,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0289.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "ddb9f87fe95aef74534e755be9c4ad07c818329d6372792f073a4c5b782a4b9d",
+      "pixel_rgb_sha256": "19f690409de89cc2bff695c35b724613cfa5c8a490b9c299ebb3c74e507077eb",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 290,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0290.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "a8180dd361cc9d401a7d34c90c674fc8ba6cb5cf6b055f32995cb482901bb03e",
+      "pixel_rgb_sha256": "2470d34363df39d64880f81b62b331f87c3b9e432a2d06d16385d342981b23d6",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 291,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0291.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "d1465e2570816eb077b0d4ac231cf02cd2bb87a52b7b794eacf5cde1f4ceef4a",
+      "pixel_rgb_sha256": "5d49b8045d024015e7061ac7d656b87055093045926906f63926fbae752e72f1",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 292,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0292.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "b86dd0a4a6e89cc6fe92ffe220fc99da2b977c4cdffae52c10f5cb9da9f9ecf4",
+      "pixel_rgb_sha256": "aca1b609228e7299ecd44b81f04a699ada3e24cfc5398fc56ed730e375f7079d",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 293,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0293.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "30acf251c3c07354ad6b84b810e51d3a6a41385d506133cfa5cf1d359b05bae6",
+      "pixel_rgb_sha256": "2e652d8e5e4f6594f1376d0c716c412f6e70590b7b4f2698ac7e6b0c337b8d62",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 294,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0294.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "2285e4dc2224e9159005c9ec99e30bcb114e41f41c62858bc240db503d7fbe60",
+      "pixel_rgb_sha256": "a53c85e3088f6d57153d297779d7984ca162ba5b5bd9d54bd0f649bb52378eca",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 295,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0295.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "5c66063eb3b45c46d492a93024e8ca38224d636587fb703e1180f1636d7b99e0",
+      "pixel_rgb_sha256": "f21a4e9d73dabfaddeb6e23db1b2da7e0646c0f0f377c42bb96b9287261d5910",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 296,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0296.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "e9f57e1aca7b43aea56dad99b660329a098f02b13f1e47f41e9d57d5ae8c3f42",
+      "pixel_rgb_sha256": "2fd4500c2630287202a086adc3c37510fda847f47fff841c650c80f43e15288d",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 297,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0297.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "20da853014b4453b91f82445f8a8877cfe23435a383985cd2d9523d18b720a9f",
+      "pixel_rgb_sha256": "2e8c966df72bfc97c3af54cec03a78130856930617264ee334679fcabeac3476",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 298,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0298.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "2894001bdf0530f995551e0d0cda53e9346615389082ab83cd7923d07762140e",
+      "pixel_rgb_sha256": "8a69a4f03caf5918a2cf139e081248fc841b26752a89ab1970e612e280419f40",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 299,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0299.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "43feadfc5b041f09dd5e5682eb6122aebaed4b22ca5e7d791732129437f44cc2",
+      "pixel_rgb_sha256": "542a6dd2b57c4a8f098d288a546b7c5beb033c96f821ff3b8f7e421778da4256",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 300,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0300.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "fa181e6d407867a2ade9f2c3632efd79a61db318bc0e2cee207e878120b8894d",
+      "pixel_rgb_sha256": "8ad08e9a696f0d5b851c7b11de0d9b05d2281f5f769de42d1439df878f76e74b",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 301,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0301.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "b9ca98aab910514a58c853e728c8d26539219bd77177ad85862def5164b3e037",
+      "pixel_rgb_sha256": "095586ed66c2f3731e2ba33886db28a8301e7e97a48eaaae9bfbd13a70a22f8a",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 302,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0302.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "bea0b5f170bd9a612fc1298d22b1bb30b791c67bb6a8c969b5ede30bd2db2b34",
+      "pixel_rgb_sha256": "c901437bdf10e4b9251da0152b28643be54cbc3d039bad9b92554e1d2de75fb2",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 303,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0303.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "ee6bc0e6b6b49d16840de8cf5bfedee0d1e016a3d11b880b52137396a2df045a",
+      "pixel_rgb_sha256": "b97d30b5def8c51af4a7f03be755495071cbc7b578e8610658e4e015b739cfea",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 304,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0304.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "8aacf1cbe1002ed79340744b86c1772c9a12381f8364fc22301a7f53b4045137",
+      "pixel_rgb_sha256": "81908068655e89ff707c12b35aff3daef326085800e9afa5440eea810090ec8d",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 305,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0305.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "2ea41418d600ddc0311a3b953943e0c65f7f326bcbee044f388de607dc216f7f",
+      "pixel_rgb_sha256": "8954bf33ddb3ed40da4a9ae583072342950a236364984daee8efaff049e1f376",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 306,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0306.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "7d6da37e30bf1de8489ace3aaf720a3cad1f5b71cb84d653044c6f597d30641b",
+      "pixel_rgb_sha256": "155bcd72f3bb253d8bc1a97f47ebd2fdcfad89436e6924f4953610a822a7d551",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 307,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0307.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "e58a14c8e28f3208b1dbb88232b1cd36662b051ca6319cf09849ee41fdb8e308",
+      "pixel_rgb_sha256": "229d6d20069012be2c9141ae5d9ac22d6a8e28a2bbae9c2001034230701fe23d",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 308,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0308.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "1e57aa70d00d78e06411b2d1940aabcbc7cd995f357ef1c4b96328aee86d898a",
+      "pixel_rgb_sha256": "04156f35c90ec63eeb951bca18a69256b2d9ee25b4ef4a7cc498f110825e354e",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 309,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0309.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "f30f6fb3da4607a89d6b6ee129d42246444431841aa5a09ab96763b9b016b8bc",
+      "pixel_rgb_sha256": "756e714f8308e975e9d107ee5d91154fca3daa5f29c996fd6886c8d689baf603",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 310,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0310.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "e6fe1b2623e3cdb467ce1b9b2328b4e888bacc1382df37a3db46afbe061b4577",
+      "pixel_rgb_sha256": "6564536d67cb468d2269c8cf66bf5f71856b635bbbb38e8eacc44cfea0c42670",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 311,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0311.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "cf992def19eeece697d54581f7c5dbecf77f6b3644b02dd34f97e625bc005b63",
+      "pixel_rgb_sha256": "72f06c094b97625493311d5a197d5dd580aa6a45a2f4b39d67f06ef1b38a5d28",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 312,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0312.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "3509116bcee58337df300df4d9fcf0001a5ab78108d9decc539807c4550607a8",
+      "pixel_rgb_sha256": "65e9f06fe546ab4d5259a8b3c923dab5a681b77502e27bec8cffaba18b69a791",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    },
+    {
+      "pdf_page": 313,
+      "path": "/workspace/scratch/bf2b8176d146/revision_v142/editorial/page_qa/incremental_final/pages/page-0313.png",
+      "method": "Opened individually with view_image",
+      "png_sha256": "a65fd533bd3d43463859f910cf236495bd1b12a8d0018bebe7a75470e3b4fd9d",
+      "pixel_rgb_sha256": "747f15b625dfd78c4ba91de3c379ec5b1c12430d94415448bf36ca060f73276c",
+      "pixel_dimensions": [
+        1191,
+        1684
+      ]
+    }
+  ]
+}

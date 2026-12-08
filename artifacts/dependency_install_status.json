@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-09-19T16:39:51.809413+00:00",
+  "package": "waitress==3.0.2",
+  "attempted": true,
+  "installed": false,
+  "command": "python -m pip install waitress==3.0.2 --disable-pip-version-check --retries 0 --timeout 15",
+  "error": "No matching distribution found; available versions: none from the configured package source",
+  "scope": "Does not establish absence of the published package. The configured execution environment could not supply it. Install the pinned requirements on the target lab environment and verify the production server there."
+}

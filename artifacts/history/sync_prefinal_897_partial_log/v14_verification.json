@@ -1,0 +1,641 @@
+{
+  "status": "passed",
+  "created_at": "2026-09-19T17:33:31.945865+00:00",
+  "python": "3.12.14",
+  "elapsed_seconds": 5.326,
+  "scope": "Synthetic functional integration and independent export readback; not live-model, browser or VCET acceptance.",
+  "new_report_kinds": [
+    "assurance_corrections",
+    "assurance_evidence",
+    "assurance_monitoring",
+    "curriculum_register",
+    "curriculum_retrieval_tests",
+    "operations_metrics",
+    "research_metrics",
+    "research_predictions",
+    "research_runs",
+    "selective_checks",
+    "selective_policies",
+    "selective_routes",
+    "study_assignments",
+    "study_events",
+    "study_feedback",
+    "study_judgments",
+    "study_metrics",
+    "study_protocols"
+  ],
+  "report_kind_count": 18,
+  "export_count": 72,
+  "checks": [
+    {
+      "check": "Approved original source, immutable chunks and passed real BM25 gold retrieval gate",
+      "passed": true,
+      "chunks": 1,
+      "runs": 1
+    },
+    {
+      "check": "Persisted blind correction and exact source/answer evidence links",
+      "passed": true
+    },
+    {
+      "check": "Actual 20-label scheduled monitor, approved policy, system quick route, faculty verification, formative feedback, stale revocation and no-label suspension",
+      "passed": true,
+      "monitoring_labels": 20,
+      "health_or_probability_mocks": false,
+      "scheduling_clock_backdated_minutes": 6,
+      "official_release_created": false
+    },
+    {
+      "check": "All three counterbalanced study conditions completed by three isolated synthetic participants, including final judgments and questionnaire",
+      "passed": true,
+      "participants": 3,
+      "assignments": 9
+    },
+    {
+      "check": "Queued approved dataset executes actual B0 lexical research workflow, leakage audit and held-out metrics",
+      "passed": true,
+      "run_id": 1,
+      "injected_runner": false,
+      "predictions": 8,
+      "manifest_origin": "SYNTHETIC_DEMONSTRATION"
+    }
+  ],
+  "exports": [
+    {
+      "kind": "curriculum_register",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1207,
+      "sha256": "1b7a6a1ace36228f3d3c8979c9c8e5f745365e90e6555e1240b082aa6d635911",
+      "read_back": "passed"
+    },
+    {
+      "kind": "curriculum_register",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 395,
+      "sha256": "69f2ae641d2fa8210a90db1174bae8b2556f4f4980a7716c7f65a70b3c181c39",
+      "read_back": "passed"
+    },
+    {
+      "kind": "curriculum_register",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2463,
+      "sha256": "843a0319b15b219fc671b91170f84320fd8fde07b976d7073d15d62e71f89882",
+      "read_back": "passed"
+    },
+    {
+      "kind": "curriculum_register",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23393,
+      "sha256": "2cb1fdd64d90483937d49f6175f556ce72accddb5f7cd6bc3bd075983268bb3e",
+      "read_back": "passed"
+    },
+    {
+      "kind": "curriculum_retrieval_tests",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 893,
+      "sha256": "ddf2a16b79e5100437a34185edaf5016da009b1bd28295d6784a50f4459537b8",
+      "read_back": "passed"
+    },
+    {
+      "kind": "curriculum_retrieval_tests",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 181,
+      "sha256": "dfde879a90a0f408046a0f4c46f28c3bfcc71462c201435be9a047d98bcc325a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "curriculum_retrieval_tests",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2297,
+      "sha256": "c8888a5aa4cc001ae9e231916c8a64b840642350b35362e8b22de079d40e7a81",
+      "read_back": "passed"
+    },
+    {
+      "kind": "curriculum_retrieval_tests",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23175,
+      "sha256": "adae601ff42faec3135d633e91086b1ea0946916b8d92f0fd5cd9477413292c1",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_corrections",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1349,
+      "sha256": "d305b0970be8edb306a26564443a0f2635579b45553e910efcd9da1bac417635",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_corrections",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 444,
+      "sha256": "fcb7a4937abe354aef60e0c6d9d5235258dd3d3512e46654f053ccada015c249",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_corrections",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2512,
+      "sha256": "6c4712afdb923b234dd67e61b4aa2af0b8929493e91505c3efdafe6d9b87b3e9",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_corrections",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23427,
+      "sha256": "991929a0ae06fe1e8192777e18277f28584da41e1abfa1eb73a61ca6bf7618c5",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_evidence",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1629,
+      "sha256": "2b9b0c0a3235ddd6f560a42c5bc45a1153ad863afde90d9713920cccc32ecf86",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_evidence",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 784,
+      "sha256": "af954f11d2431f686db9c36f4d75ccee294b8b54a8c228c2f7cd2f803b3ad760",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_evidence",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2634,
+      "sha256": "e13f48361b4bdb19f71b4f6a36be90770562b47848969e7f6ed7b4859d5ef8fd",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_evidence",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23637,
+      "sha256": "e8ef4268251d015790ea5a6c34df850a87a459995b1e787327defb0cd9f007f4",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_monitoring",
+      "format": "json",
+      "row_count": 2,
+      "bytes": 2602,
+      "sha256": "16957b5bf2907173aad6f0045fd47dde2b131f93882f06ec030eeeb47dc20af9",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_monitoring",
+      "format": "csv",
+      "row_count": 2,
+      "bytes": 1440,
+      "sha256": "c157d20967ef3b79eef92890149d7ea72b50dd15ba36f974bf181c277c59918a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_monitoring",
+      "format": "xlsx",
+      "row_count": 2,
+      "bytes": 2870,
+      "sha256": "022220eab7ff957e48ef8cb565685a738b1892df36f933fad04cd89422bf24e8",
+      "read_back": "passed"
+    },
+    {
+      "kind": "assurance_monitoring",
+      "format": "pdf",
+      "row_count": 2,
+      "bytes": 24007,
+      "sha256": "e8f1cc87b1f0b2b675054dc08210ccb0464b793c29daf848a494cbe78b388aff",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_policies",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1447,
+      "sha256": "9143237a6629bb150e00ade25f37e372536eb13877a7d4a36eccbabd0314c9cb",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_policies",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 611,
+      "sha256": "3b64ab6de3b894d2b2f47085dc9f51b743223f8c86c910cdb9b16752c150ed70",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_policies",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2603,
+      "sha256": "fce22d6c1cf154b5d449aca5d82c4788d1982c4495b2fbc8983f40e979e8fcef",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_policies",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23605,
+      "sha256": "5582edbbe213baf29d584a6ce668c0fc09d719f0242b9fa91001d1123756a10c",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_routes",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 3449,
+      "sha256": "5e20a52ed6695d5a891b4aed55c1c517a83f8845a9fc5438265d3548f1e3aeda",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_routes",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 2368,
+      "sha256": "5f6d19ab4a258fb3d8f0c01b9d9bad20d967bcd1d74c5e0f61d6a58a1cc94232",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_routes",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 3382,
+      "sha256": "93d510497a320125a250ebbc997a6b60f05dc49895bc2d04a1d4c73cbed515c9",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_routes",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 24556,
+      "sha256": "5b229a6fd919e0b37efc1b343ff36d349c21e216af1662ff5edce014b60123df",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_checks",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 1221,
+      "sha256": "20ca82e0da00eff64a523d23407351bc11a6b1003a4f988aec8787198f4b1d9f",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_checks",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 348,
+      "sha256": "92406d43f777b0853c9ed80b15599514d088665010e9b0a4ea987d6bd357f1e1",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_checks",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2503,
+      "sha256": "ebcbeabab92a4dd88c810b39fda72cadb0f2f0b71d78c953929a43aba88e313a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "selective_checks",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23409,
+      "sha256": "5431f3f6993602fe30048032f4c5c7028eaeb22af849932dce24c0a58ac9b841",
+      "read_back": "passed"
+    },
+    {
+      "kind": "operations_metrics",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 2411,
+      "sha256": "a7f34f2f14d6d11e3c2f8aae6328c0bad13eaa02a86530738771a6556f825a86",
+      "read_back": "passed"
+    },
+    {
+      "kind": "operations_metrics",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 762,
+      "sha256": "075e5223b3a864b83a4a29546b874bbcb0032099ec7fff9b49102e8d3efb8a64",
+      "read_back": "passed"
+    },
+    {
+      "kind": "operations_metrics",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2649,
+      "sha256": "958223eb729ecfc367ea19a6eea89a2d1d1c5379d00190883f94631497e2ec41",
+      "read_back": "passed"
+    },
+    {
+      "kind": "operations_metrics",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23605,
+      "sha256": "49bd8b2667ca98b893f63c060ca98e8d110d65f0ce666a975b8317088e9c93dd",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_assignments",
+      "format": "json",
+      "row_count": 9,
+      "bytes": 6390,
+      "sha256": "aa37fdad1278c1bfb6f1eeb2eff1f7e92d23586296bb2ed11bebf3093848edad",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_assignments",
+      "format": "csv",
+      "row_count": 9,
+      "bytes": 1116,
+      "sha256": "4029dc56eb5701da2a3eddd877b81de92251f7fbfd43901471feb1382ee902c3",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_assignments",
+      "format": "xlsx",
+      "row_count": 9,
+      "bytes": 3271,
+      "sha256": "9c5fefab3f04e5fa96a60869599acfe54571bcfc1ca7aa09971ee49645033d6b",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_assignments",
+      "format": "pdf",
+      "row_count": 9,
+      "bytes": 27544,
+      "sha256": "8f51dc42ae4caafbfcbd4e0627d33e5fa9959aec1e56c0976e072128cb22d843",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_judgments",
+      "format": "json",
+      "row_count": 18,
+      "bytes": 7950,
+      "sha256": "2f9fbc544ffd2701591d242462ec26b330536047d898591fd3e1a548e99deb6e",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_judgments",
+      "format": "csv",
+      "row_count": 18,
+      "bytes": 2766,
+      "sha256": "7c4084c9190477e98eca0a278d92dd8987c674795cf5861befdfe311eb9caab5",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_judgments",
+      "format": "xlsx",
+      "row_count": 18,
+      "bytes": 3329,
+      "sha256": "e5cba5d71ce5394ff4d50980cd5479eb405be64a45f5251a94f1718dabf04e57",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_judgments",
+      "format": "pdf",
+      "row_count": 18,
+      "bytes": 28307,
+      "sha256": "d5c0930fda31caa9edc475bfae130a76385a67ea39e19db5cf3a8f6256ecbd99",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_events",
+      "format": "json",
+      "row_count": 39,
+      "bytes": 9997,
+      "sha256": "31b8406d5bbb0c525f4b9e0050be8fe679940c6881f1f56a9db20240f839c7c2",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_events",
+      "format": "csv",
+      "row_count": 39,
+      "bytes": 2780,
+      "sha256": "2148640fe73e1b5f4e6e1d88f581e7c8dc52c543245d782711f296bdcdb77102",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_events",
+      "format": "xlsx",
+      "row_count": 39,
+      "bytes": 4095,
+      "sha256": "448de0c72afb309bb8c6d34db1c32c8d94fc8ee1b8158a708f57ed017f01bc06",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_events",
+      "format": "pdf",
+      "row_count": 39,
+      "bytes": 31955,
+      "sha256": "cf4a416a5da3f1572719138effe09bcd1f1959606a0c779e48d0f4f8c8017c25",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_feedback",
+      "format": "json",
+      "row_count": 3,
+      "bytes": 1634,
+      "sha256": "d33e6b6dfbe8cb9e89f96a4feb13769cc90ba791c54858fc4bdbc980a88c2982",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_feedback",
+      "format": "csv",
+      "row_count": 3,
+      "bytes": 465,
+      "sha256": "d56fbb08e0b4c9c8e07035d625a21b43b8f8a7ec3ce48c568bdc99894dd7a9d6",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_feedback",
+      "format": "xlsx",
+      "row_count": 3,
+      "bytes": 2516,
+      "sha256": "50c8676ee7fad52241c5dc32ff208b8a81dc88f15730fbdde1c669a3a47be628",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_feedback",
+      "format": "pdf",
+      "row_count": 3,
+      "bytes": 23556,
+      "sha256": "ad59e14bab7d767eb24c01d115999cc33f87093c43f8f47491d200e877e8845e",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_metrics",
+      "format": "json",
+      "row_count": 3,
+      "bytes": 2509,
+      "sha256": "ec768f94488d9e61933c600715ec9229b307417dbb3a95116ec260c4260940f8",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_metrics",
+      "format": "csv",
+      "row_count": 3,
+      "bytes": 471,
+      "sha256": "016b3d29057a5c4b32dc044db24c758d994e665ba9b0c11ddd00e0d13a2691ac",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_metrics",
+      "format": "xlsx",
+      "row_count": 3,
+      "bytes": 2686,
+      "sha256": "dea5ec2ac2a2171a94a0001e66bf01729090a9b6149333d0ef2dfd957ded169f",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_metrics",
+      "format": "pdf",
+      "row_count": 3,
+      "bytes": 24460,
+      "sha256": "0556c577b4d91d8ef026f1a1d8a33f5f10d8d311909c47bf7894d2800e688506",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_protocols",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 14664,
+      "sha256": "04600aa94dba91aa4f6d0a245ff496a6784cb851f1e180353173c5870f74b0c0",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_protocols",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 10287,
+      "sha256": "3f2ec3a8cd3e8b7735db0eb3ed9fbaece923a859c442b2e9b4991065d769be17",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_protocols",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 4316,
+      "sha256": "2af598ee1e1124ce4d8d2bdef37ef846a73160d3054e98253c97cea555463fc5",
+      "read_back": "passed"
+    },
+    {
+      "kind": "study_protocols",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 28081,
+      "sha256": "ea0b0b74e3d0636c671c62560909d23a125753d056957ca772542166c3c59427",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_runs",
+      "format": "json",
+      "row_count": 1,
+      "bytes": 850,
+      "sha256": "241d80d38e081ccbc71063d67004acec35bbdf1d39adc64ac96240a61333933a",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_runs",
+      "format": "csv",
+      "row_count": 1,
+      "bytes": 224,
+      "sha256": "3427f7334594b179bd98a8d94710dcf33a2f0d5850c0ab50f7e86b2342fe8ec7",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_runs",
+      "format": "xlsx",
+      "row_count": 1,
+      "bytes": 2313,
+      "sha256": "3ba1f1fd3ed5d088ee006f5172eaca8d46c8f407bc336813748e6eb6af7c81c7",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_runs",
+      "format": "pdf",
+      "row_count": 1,
+      "bytes": 23195,
+      "sha256": "61e75d0aa65e03579c82e7c007d00e53d0bcb0a45b0fba0506cc0908cdb293be",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_predictions",
+      "format": "json",
+      "row_count": 8,
+      "bytes": 5772,
+      "sha256": "40f4d9e6f59f948c07d4dbaef4499b75f11a4b900ee6d59c8844227c650d9594",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_predictions",
+      "format": "csv",
+      "row_count": 8,
+      "bytes": 1677,
+      "sha256": "3f90c9b5cce4ea29a69a47559d1662b4977fce0a53c83f85fa7c8145e57398fb",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_predictions",
+      "format": "xlsx",
+      "row_count": 8,
+      "bytes": 3423,
+      "sha256": "726b1ee303a1e2207f9458d8a5a48657de23da67279d0bf1bd9ea3093db600bd",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_predictions",
+      "format": "pdf",
+      "row_count": 8,
+      "bytes": 26810,
+      "sha256": "e832726339fa1f4dac14bf000d3a6281005b64828beb5251dbaf5e3828806ef4",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_metrics",
+      "format": "json",
+      "row_count": 442,
+      "bytes": 73462,
+      "sha256": "48d60971ef37a7e6cb90825dd4861da8d6dc7490e56ea39f0e7312a43f603508",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_metrics",
+      "format": "csv",
+      "row_count": 442,
+      "bytes": 35666,
+      "sha256": "5e43938df7b9ca0b0a0c1a7c3794a10b78ade911cb0bdf3c399148608b3aa811",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_metrics",
+      "format": "xlsx",
+      "row_count": 442,
+      "bytes": 13906,
+      "sha256": "001facae4a0038f8b3ebdb2e79dd9fed141f909bd70cae5ef9e37dc87838967c",
+      "read_back": "passed"
+    },
+    {
+      "kind": "research_metrics",
+      "format": "pdf",
+      "row_count": 442,
+      "bytes": 70973,
+      "sha256": "d678c819a38d8eddc93cfd444acd627af4028ddc30b66cabaf662bfdbe6ad5c2",
+      "read_back": "passed"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Plan 5 — Outcomes",
+  "columns": [
+    "outcome_id",
+    "outcome_kind",
+    "label",
+    "status",
+    "direct_percent",
+    "direct_weight",
+    "indirect_percent",
+    "indirect_weight",
+    "combined_percent",
+    "target_percent",
+    "target_met",
+    "source_details",
+    "survey_revision",
+    "reason",
+    "scope_warning",
+    "outside_roster_candidates"
+  ],
+  "rows": [
+    {
+      "outcome_id": "PO1",
+      "outcome_kind": "PO",
+      "label": "Knowledge",
+      "status": "complete",
+      "direct_percent": 100.0,
+      "direct_weight": 80,
+      "indirect_percent": 75.0,
+      "indirect_weight": 20,
+      "combined_percent": 95.0,
+      "target_percent": 60,
+      "target_met": true,
+      "source_details": "[{\"attained\":1,\"co\":\"CO1\",\"co_percent\":100.0,\"denominator\":\"enrolled\",\"eligible\":1,\"exam_plan_id\":2,\"pending\":0,\"weight\":3},{\"attained\":1,\"co\":\"CO2\",\"co_percent\":100.0,\"denominator\":\"enrolled\",\"eligible\":1,\"exam_plan_id\":2,\"pending\":0,\"weight\":1}]",
+      "survey_revision": 1,
+      "reason": "",
+      "scope_warning": "",
+      "outside_roster_candidates": ""
+    }
+  ],
+  "metadata": {
+    "plan_id": 5,
+    "plan_title": "Plan 5",
+    "plan_version": "v1",
+    "plan_kind": "outcomes",
+    "course_id": 1,
+    "grading_policy_id": 1,
+    "approved_by": 6,
+    "generated_at": "2026-09-20T03:57:00.559059+00:00",
+    "scope": "Released question marks, approved academic roster/declarations and latest approved survey aggregates",
+    "co_method": "Question-level fixed CO-weight allocation; not criterion-level attainment",
+    "rounding": {
+      "digits": 2,
+      "mode": "half_up"
+    },
+    "pass_on": "raw",
+    "outcome_method": "Direct: weighted mean of mapped exam CO cohort attainment percentages; indirect: independently approved aggregate attained count divided by configured denominator; combine unrounded percentages using explicit weights",
+    "survey_denominator": "respondents",
+    "survey_min_responses": 1,
+    "survey_limit": "Aggregates require independently checked underlying survey evidence; individual survey response collection is not implemented",
+    "cohort_scope": "Only explicit latest exam roster candidates; outside-roster submissions are excluded and listed separately",
+    "cohort_diagnostics": [
+      {
+        "exam_plan_id": 2,
+        "roster_candidate_count": 1,
+        "outside_roster_candidate_count": 0,
+        "outside_roster_candidates": [],
+        "outside_roster_response_ids": []
+      }
+    ],
+    "warnings": []
+  }
+}

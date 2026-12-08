@@ -1,0 +1,71 @@
+{
+  "CertiGrade_ZD_GUI_Database_Design": {
+    "toc_readback": "PASS: generated dot leaders separate the exact entry text and page97; bookmark target begins on page97.",
+    "docx_sha256": "563659d7f5aaaf378b5fa4ae2c07c95304403945c7c48714a48402dfa5685d15",
+    "md_sha256": "8075f82d38ab141c23851b84ea7270002cd08a52579dfef448657c0e2515a25e",
+    "pdf_sha256": "7e73b1ce819a1ebf431cc272d868640a820dac672f1ac5c1bed03f05b2821106",
+    "pages": 100,
+    "tables": 122,
+    "text_colors": [
+      0
+    ],
+    "all_pages_grayscale_at_72dpi": true,
+    "all_text_bboxes_within_page": true,
+    "numbered_footers_all_pages": true,
+    "neutral_table_fills": [
+      "E7E7E7",
+      "EDEDED"
+    ],
+    "paragraph_readback_candidates": 4065,
+    "paragraph_readback_missing": [],
+    "consistent_header_all_pages": "CertiGrade ZD   GUI and database design"
+  },
+  "CertiGrade_ZD_Student_Implementation_v1_4": {
+    "toc_readback": null,
+    "docx_sha256": "b133c1642e4e50b03444a69dc95e14b4bef8a60c43cb2f4fb38daeaa4afbbe8a",
+    "md_sha256": "a7f5b88cf6be92d51cebc81234fde0be51efe231eefba4a204dbdf0c6661f97d",
+    "pdf_sha256": "da22ef71c994ca37c45c94c9a49f6a051a3e6f54bd817eaac9444e62435b963a",
+    "pages": 21,
+    "tables": 5,
+    "text_colors": [
+      0
+    ],
+    "all_pages_grayscale_at_72dpi": true,
+    "all_text_bboxes_within_page": true,
+    "numbered_footers_all_pages": true,
+    "neutral_table_fills": [
+      "E7E7E7"
+    ],
+    "paragraph_readback_candidates": 470,
+    "paragraph_readback_missing": [],
+    "consistent_header_all_pages": "CertiGrade ZD  |  Student procedure  |  Release 1.4.2"
+  },
+  "CertiGrade_ZD_Hardware_Research_Readiness": {
+    "toc_readback": null,
+    "docx_sha256": "daff042103cda63d18a96bb70e282802a1890f1fd30385cba34a77e8ff98afc6",
+    "md_sha256": "81d7f9ebd304d46917d6e6d085b104d966d6fee2b3846e368116517beab28bb2",
+    "pdf_sha256": "98c9cdb55714d51e4a9e29312e1c7373fafc687efb16a7ad10dc9d6e5e5a8aaf",
+    "pages": 7,
+    "tables": 2,
+    "text_colors": [
+      0
+    ],
+    "all_pages_grayscale_at_72dpi": true,
+    "all_text_bboxes_within_page": true,
+    "numbered_footers_all_pages": true,
+    "neutral_table_fills": [
+      "E7E7E7"
+    ],
+    "paragraph_readback_candidates": 141,
+    "paragraph_readback_missing": [],
+    "consistent_header_all_pages": "CertiGrade ZD  |  Hardware and research readiness  |  Release 1.4.2"
+  },
+  "dictionary_preservation": {
+    "baseline_tables": 118,
+    "final_tables": 122,
+    "changed_baseline_table_indices": [
+      0
+    ],
+    "explanation": "Only release-summary table 0 differs. Every other inherited table cell including all 96 physical dictionary tables is unchanged."
+  }
+}

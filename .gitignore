@@ -4,3 +4,13 @@ data/
 *.sqlite3*
 *.log
 .env
+.env.*
+!.env.example
+*.pyc
+*.pyo
+.certigrade.pid
+.certigrade.port
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+scratch/

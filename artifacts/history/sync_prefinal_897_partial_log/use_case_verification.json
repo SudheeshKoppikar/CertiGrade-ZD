@@ -1,0 +1,3735 @@
+{
+  "catalogue_version": "1.4",
+  "passed": true,
+  "errors": [],
+  "scope": "Static ledger completeness against implemented public interfaces, report registries, SQL tables and named test methods; not a defect-free or institutional certification.",
+  "cases": 155,
+  "case_statuses": {
+    "implemented_with_local_acceptance": 141,
+    "partial_with_explicit_limits": 8,
+    "not_implemented": 5,
+    "local_validation_required": 1
+  },
+  "api_actions": {
+    "actual": 126,
+    "mapped": 126,
+    "names": [
+      "academic_plan_approve",
+      "academic_plan_save",
+      "academic_question_approve",
+      "academic_question_set",
+      "academic_roster_approve",
+      "academic_roster_approve_batch",
+      "academic_roster_import",
+      "academic_roster_set",
+      "academic_survey_approve",
+      "academic_survey_set",
+      "adjudicate",
+      "appeal",
+      "assurance_evidence_link",
+      "assurance_review_correct",
+      "assurance_schedule_approve",
+      "assurance_schedule_create",
+      "assurance_schedule_disable",
+      "audit_verify",
+      "candidate_access",
+      "candidate_appeal_decide",
+      "candidate_appeal_request",
+      "candidate_notification_read",
+      "candidate_token_issue",
+      "candidate_token_revoke",
+      "course_create",
+      "curriculum_bind_preview",
+      "curriculum_download",
+      "curriculum_gold_approve",
+      "curriculum_gold_run",
+      "curriculum_gold_save",
+      "curriculum_package_activate",
+      "curriculum_package_gold_approve",
+      "curriculum_package_gold_run",
+      "curriculum_package_gold_save",
+      "curriculum_source_approve",
+      "curriculum_source_status",
+      "curriculum_upload",
+      "delivery_cancel",
+      "delivery_contact_disable",
+      "delivery_contact_save",
+      "delivery_queue",
+      "delivery_retry",
+      "document_download",
+      "enqueue",
+      "governance_assess",
+      "governance_asset_approve",
+      "governance_asset_register",
+      "governance_asset_status",
+      "governance_monitor",
+      "governance_quick_assign",
+      "governance_quick_check",
+      "governance_reference_approve",
+      "governance_reference_import",
+      "import_csv",
+      "ingestion_draft",
+      "ingestion_ocr",
+      "ingestion_upload",
+      "ingestion_verify",
+      "login",
+      "logout",
+      "member_add",
+      "member_remove",
+      "mfa_disable",
+      "mfa_enable",
+      "mfa_enroll",
+      "notification_read",
+      "package_approve",
+      "package_archive",
+      "package_reject",
+      "package_save",
+      "password_change",
+      "policy",
+      "recover",
+      "release",
+      "release_export_create",
+      "release_export_fetch",
+      "release_export_status",
+      "replay",
+      "replay_export",
+      "replay_permission_approve",
+      "replay_permission_request",
+      "replay_permission_revoke",
+      "report",
+      "research_dataset_approve",
+      "research_dataset_detail",
+      "research_dataset_save",
+      "research_run_cancel",
+      "research_run_detail",
+      "research_run_queue",
+      "research_run_recover",
+      "resolve_appeal",
+      "response_replace",
+      "retry",
+      "review",
+      "selective_assign",
+      "selective_check",
+      "selective_inspect",
+      "selective_policy_approve",
+      "selective_policy_create",
+      "selective_policy_status",
+      "selective_route",
+      "state",
+      "study_allocate",
+      "study_close",
+      "study_consent",
+      "study_event",
+      "study_feedback",
+      "study_invite",
+      "study_judge",
+      "study_protocol_approve",
+      "study_protocol_create",
+      "study_reveal",
+      "study_start",
+      "study_view",
+      "study_withdraw",
+      "submit",
+      "user_create",
+      "user_update",
+      "withdraw",
+      "workflow_assignment_set",
+      "workflow_conflict_declare",
+      "workflow_issue_inspect",
+      "workflow_issue_open",
+      "workflow_issue_resolve",
+      "workflow_policy_approve",
+      "workflow_policy_set"
+    ]
+  },
+  "cli_commands": {
+    "actual": 14,
+    "mapped": 14,
+    "names": [
+      "backup",
+      "check",
+      "delivery-worker",
+      "demo",
+      "init",
+      "mfa-reset",
+      "monitor-worker",
+      "password-reset",
+      "research-worker",
+      "restore",
+      "schema",
+      "serve",
+      "upgrade",
+      "worker"
+    ]
+  },
+  "report_kinds": {
+    "actual": 53,
+    "mapped": 53,
+    "names": [
+      "academic_co",
+      "academic_co_detail",
+      "academic_course",
+      "academic_cumulative",
+      "academic_exam",
+      "academic_outcomes",
+      "academic_semester",
+      "academic_survey",
+      "appeals",
+      "assurance_corrections",
+      "assurance_evidence",
+      "assurance_monitoring",
+      "audit",
+      "candidate_requests",
+      "criterion",
+      "curriculum_register",
+      "curriculum_retrieval_tests",
+      "delivery_attempts",
+      "delivery_outbox",
+      "errors",
+      "evidence",
+      "feedback",
+      "governance_assets",
+      "governance_labels",
+      "governance_monitoring",
+      "governance_quickchecks",
+      "ingestion_register",
+      "integration_outbox",
+      "marks",
+      "moderation",
+      "operations_metrics",
+      "package",
+      "provisional",
+      "release_history",
+      "research",
+      "research_metrics",
+      "research_predictions",
+      "research_runs",
+      "selective_checks",
+      "selective_policies",
+      "selective_routes",
+      "study_assignments",
+      "study_events",
+      "study_feedback",
+      "study_judgments",
+      "study_metrics",
+      "study_protocols",
+      "summary",
+      "transcription_audit",
+      "workflow_assignments",
+      "workflow_conflicts",
+      "workflow_issues",
+      "workload"
+    ]
+  },
+  "catalogue_sha256": "ef22a84e7b5c4c4cfdf812041a699ecc5aa9c647db5ec2360ab872118778363f",
+  "source_and_test_sha256": "b8d74c6c40ff3b1e5b66e17c59bc011090ffc3b16c84680793aa7fad31fee135",
+  "observed_test_log": "artifacts/unittest_output.txt",
+  "observed_log_sha256": "cd5001b1f7c72c93ad486ab19383d47ffb81c24bf1fc371d5a5c0f42c87019db",
+  "observed_test_count": 897,
+  "observed_suite_summary": {
+    "python": "3.12.14",
+    "sqlite": "3.53.1",
+    "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+    "tests_run": 897,
+    "tests_by_module": {
+      "test_academic": 80,
+      "test_audit_regressions": 4,
+      "test_cli": 13,
+      "test_curriculum_v14": 60,
+      "test_delivery": 35,
+      "test_engine": 64,
+      "test_experiments": 33,
+      "test_extension_regressions": 3,
+      "test_extensions_http": 7,
+      "test_governance": 38,
+      "test_http_workflow": 1,
+      "test_ingestion": 19,
+      "test_integrations": 34,
+      "test_recovery_workflows": 7,
+      "test_release_evidence_sync": 10,
+      "test_reports": 27,
+      "test_research_ops": 29,
+      "test_retrieval": 39,
+      "test_security_pagination": 15,
+      "test_selective": 18,
+      "test_service": 63,
+      "test_sync_numerical": 16,
+      "test_sync_research_audit": 22,
+      "test_sync_workflow": 11,
+      "test_v13_http": 7,
+      "test_v14_assurance": 18,
+      "test_v14_benchmark": 4,
+      "test_v14_diagnostics": 24,
+      "test_v14_experiments": 24,
+      "test_v14_experiments_pretrained": 8,
+      "test_v14_integration": 14,
+      "test_v14_method": 30,
+      "test_v14_replay": 35,
+      "test_v14_study": 24,
+      "test_web": 33,
+      "test_workflow": 28
+    },
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 83.081,
+    "successful": true,
+    "started_at": "2026-09-19T17:31:51.753888+00:00",
+    "finished_at": "2026-09-19T17:33:14.835282+00:00",
+    "source_unchanged_during_suite": true,
+    "source_sha256": "4055991cbfd8431b53b6a7ab224bf0f3aa71066034662a13817996f52fc2b688",
+    "scope": "Automated development-environment tests; not campus or live-model validation"
+  },
+  "evidence_caveat": "Outcomes are read from the supplied latest test log, not generated by this command. Rerun the suite after code changes and then rerun this verifier.",
+  "case_evidence": [
+    {
+      "id": "OP-01",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [],
+      "execution_summary": {},
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-02",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_cli.RecoveryTests.test_invalid_initial_password_does_not_leave_unusable_database",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-03",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_cli.RecoveryTests.test_unrelated_sqlite_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_audit_regressions.SchemaAttestationTests.test_removed_review_immutability_trigger_is_not_a_valid_snapshot",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_audit_regressions.SchemaAttestationTests.test_same_name_noop_trigger_cannot_impersonate_schema_guard",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_audit_regressions.SchemaAttestationTests.test_missing_worker_unique_index_is_not_a_valid_snapshot",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-04",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_persistent_session_csrf_logout",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_web.WebTests.test_login_state_and_logout",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-05",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_failed_login_throttles_and_audits",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-06",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_web.WebTests.test_logout_requires_csrf_and_revokes_session",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-07",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_password_change_revokes_all_sessions",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-08",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_admin_account_disable_revokes_session",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_admin_cannot_see_or_grade_content",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-09",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_cross_course_response_and_report_denied",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_membership_revocation_takes_effect_immediately",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-10",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_server_looks_up_role_preventing_forged_role",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_web.WebTests.test_csrf_blocks_mutation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_web.WebTests.test_duplicate_json_fields_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_web.WebTests.test_deep_json_rejected_without_server_error",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-11",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_web.WebTests.test_cookie_flags",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_web.WebTests.test_secure_proxy_requires_https_origin",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-12",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_recovery_workflows.RecoveryWorkflowTests.test_offline_password_recovery_revokes_sessions_unlocks_and_audits",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_recovery_workflows.RecoveryWorkflowTests.test_bad_recovery_confirmation_is_atomic",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_recovery_workflows.RecoveryWorkflowTests.test_password_recovery_preserves_mfa_and_disabled_state",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-13",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_package_invalid_inputs_are_rejected_before_save",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-14",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_engine.EngineAdversarialTests.test_future_source_excluded",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_engine.EngineAdversarialTests.test_all_future_sources_stop_scoring",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-15",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_fuzzy_assets_materialized_and_author_cannot_approve",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_invalid_custom_fuzzy_config_rejected",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-16",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_fuzzy_assets_materialized_and_author_cannot_approve",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-17",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_database_immutability_and_archival",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-18",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_recovery_workflows.RecoveryWorkflowTests.test_rejection_retains_immutable_version_reason_and_all_report_formats",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_recovery_workflows.RecoveryWorkflowTests.test_rejection_authorization_empty_reason_and_stale_outcome",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-19",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_ingestion.IngestionTests.test_actual_png_ocr_preserves_hash_and_word_confidence",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_ingestion.IngestionTests.test_actual_scanned_pdf_render_and_ocr",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-20",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_method.OriginalDissertationGoldenTests.test_every_crisp_cell_of_both_original_matrices",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.OriginalDissertationGoldenTests.test_node_asset_completeness_versions_and_monotonicity",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.OriginalDissertationGoldenTests.test_original_two_tables_and_printed_degree_vectors",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_source_anchors_misconception_ids_and_effective_end",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_diagnostics.RobustPossibilityTests.test_decimal_analytic_arithmetic_is_independent_of_global_context",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-21",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_answer_exact_whitespace_preserved_and_blank_allowed",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-22",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_transcription_must_be_confirmed",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-23",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_submit_idempotency_and_conflict",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_duplicate_candidate_has_no_second_response",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-24",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_csv_import_atomic_rollback",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_csv_import_multiline_and_idempotent",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_csv_rejects_extra_columns_and_repeated_keys",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-25",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_withdrawn_response_replacement_retains_history_and_is_idempotent",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_concurrent_replacement_has_one_active_response",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-26",
+      "implementation_status": "partial_with_explicit_limits",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_issue_package_scope_withholds_all_releases_and_stales_export",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_response_issue_scope_does_not_hold_other_candidates",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_issue_cancels_inflight_worker_and_fences_result",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-27",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_two_workers_do_not_claim_same_job",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-28",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_engine.OllamaTransportTests.test_real_http_contract_with_local_fixture_server",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_engine.OllamaTransportTests.test_mismatched_model_and_tool_messages_rejected",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-29",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_retrieval.RetrievalTests.test_default_bm25_unchanged",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_retrieval.RetrievalTests.test_rrf_matches_hand_calculation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_retrieval.RetrievalTests.test_hybrid_excludes_future_from_network_and_ranking",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-30",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_engine.EngineAdversarialTests.test_bad_probability_vectors_rejected_no_silent_normalization",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_engine.EngineAdversarialTests.test_fabricated_evidence_id_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_engine.EngineAdversarialTests.test_invalid_span_offsets_rejected",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-31",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_retrieval.RetrievalTests.test_semantic_unknown_withholds_all_machine_marks",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_retrieval.RetrievalTests.test_semantic_contradiction_withholds_all_machine_marks",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-32",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_engine.EngineAdversarialTests.test_analytic_and_fuzzy_scores_are_separate",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_engine.EngineAdversarialTests.test_macro_maxima_are_weighted",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-33",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_engine.FuzzyNumericalTests.test_geometry_against_independent_midpoint_reference",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_engine.FuzzyNumericalTests.test_complete_rule_table_and_all_crisp_pairs",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_engine.FuzzyNumericalTests.test_bootstrap_view_permutation_invariance",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-34",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_diagnostic_abstention_retains_trace",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_invalid_engine_result_never_publishes",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-35",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_failed_provider_preserves_error_retry_and_manual_fallback",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_machine_cannot_rerun_after_human_marking_starts",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-36",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_expired_lease_recovery_fences_stale_result",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-37",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_experiments.ExperimentTests.test_student_leakage",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_experiments.ExperimentTests.test_answer_leakage",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_experiments.ExperimentTests.test_exam_leakage",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_engine.FuzzyNumericalTests.test_conformal_insufficient_rank_gives_full_range",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-38",
+      "implementation_status": "partial_with_explicit_limits",
+      "referenced_tests": [
+        {
+          "test_id": "test_selective.SelectiveTests.test_operational_autoaccept_and_deterministic_audit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_quick_route_keeps_official_response_untouched",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_summative_never_autoaccepts",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_consequential_interval_boundary_forces_full",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_missing_or_stale_monitor_blocks_route",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_stale_routing_version_and_idempotency",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-39",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_review_marks_validate_finite_bounds_sum_and_ids",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-40",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_blind_independent_review_state_and_exports",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_formal_appeal_reason_does_not_disclose_prior_mark_to_blind_reviewers",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-41",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_review_revision_conflict_prevents_stale_write",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-42",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_moderator_cannot_adjudicate_own_review",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-43",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_machine_result_requires_two_humans_and_release",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-44",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_appeal_requires_new_cycle_reviews_and_new_moderator",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-45",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_appeal_requires_new_cycle_reviews_and_new_moderator",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-46",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_withdraw_cancels_queue_and_retains_response",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_released_result_cannot_be_withdrawn",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-47",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_policy_pause_blocks_claims_and_marking",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-48",
+      "implementation_status": "partial_with_explicit_limits",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_explicit_optional_assignment_enforces_stage_and_separation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_assignment_not_reused_across_appeal_cycles",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_assignment_due_time_expires_authority",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-49",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_original_retained_effective_projection_and_blind_window",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_second_review_closes_correction_window",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_legacy_unsealed_review_never_claimed_blind",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_author_scope_stale_and_inconsistent_marks_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_correction_and_seal_history_immutable",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-50",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_real_engine_replay_matches_approved_content",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_auditor_replay_does_not_leak_model_answer_excerpts",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_audit_tampering_detected_after_admin_bypasses_trigger",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-51",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_summary_statistics_include_only_current_released_marks",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_release_history_preserves_old_marks_and_blinds_appeal_moderator",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-52",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_all_fourteen_reports_return_scalar_rows_and_metadata",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_criterion_report_respects_blind_review_and_scope",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-53",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_multicourse_report_audit_does_not_disclose_other_course_scope",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_unfiltered_report_export_is_visible_in_course_audit",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-54",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_web.WebTests.test_report_exports_match_filename_and_mime",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_reports.ExportTests.test_empty_reports_all_formats",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_reports.ExportTests.test_all_formats_reject_ragged_and_unknown_fields",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-55",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_reports.ExportTests.test_csv_formula_guard_and_utf8",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_reports.ExportTests.test_xlsx_no_formula_xml_valid",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_reports.ExportTests.test_xlsx_oversize_never_silently_truncated",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_reports.ExportTests.test_json_lossless",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-56",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_released_exam_math",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_course_and_semester_credit_math",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_unrostered_warning_survives_csv_export",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-57",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_cli.RecoveryTests.test_backup_snapshot_valid_and_matches_audit_head",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_cli.RecoveryTests.test_existing_destination_untouched",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_audit_regressions.SchemaAttestationTests.test_incomplete_guards_cannot_be_backed_up_as_verified_database",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-58",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_expired_lease_recovery_fences_stale_result",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_two_workers_do_not_claim_same_job",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-59",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_security_pagination.SecurityPaginationTests.test_pagination_and_reports_have_independent_scopes",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-60",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_web.WebTests.test_api_full_role_lifecycle_replacement_appeal_and_report_matrix",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_extensions_http.ExtensionHTTPTests.test_extension_asset_and_blob_image_policy",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-61",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_extension_regressions.FrozenSchemaMigrationTests.test_real_v1_v2_and_v3_upgrade_preserve_released_rows_and_audit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_extension_regressions.FrozenSchemaMigrationTests.test_v2_upgrade_failure_rolls_back_new_tables_and_keeps_history",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-62",
+      "implementation_status": "partial_with_explicit_limits",
+      "referenced_tests": [
+        {
+          "test_id": "test_service.ServiceWorkflowTests.test_membership_revocation_takes_effect_immediately",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-63",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_ingestion.IngestionTests.test_upload_idempotency_and_conflicting_reuse",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_ingestion.IngestionTests.test_original_and_page_corruption_are_detected_before_use",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_ingestion.IngestionTests.test_pdf_page_count_image_pixels_and_extension_limits",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-64",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_ingestion.IngestionTests.test_actual_png_ocr_preserves_hash_and_word_confidence",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_ingestion.IngestionTests.test_actual_scanned_pdf_render_and_ocr",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_ingestion.IngestionTests.test_ocr_failure_recorded_without_replacing_draft",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-65",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_ingestion.IngestionTests.test_concurrent_draft_while_ocr_runs_prevents_stale_commit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_ingestion.IngestionTests.test_verification_retry_is_idempotent_only_for_same_request",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-66",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_ingestion.IngestionTests.test_diagram_independent_human_marking_and_release",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-67",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_ingestion.IngestionTests.test_correction_retains_original_and_replacement_link",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-68",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_grade_policy_invalid_inputs",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_decimal_rounding_modes",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_raw_vs_rounded_pass",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-69",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_unequal_maxima_best_of_uses_ratio_not_raw_mark",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_multiple_group_weights",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_exam_weights_and_duplicates_rejected",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-70",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_csv_import_and_batch_approval",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_roster_correction_pending_withholds_previous",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_absent_with_response_conflict",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-71",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_approved_not_attempted_counts_zero",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_pending_not_attempted_does_not_infer_zero",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_declaration_conflicting_response_withheld",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-72",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_weighted_semester_with_failed_course_and_membership_revocation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_course_required_component_failure",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_exempt_component_renormalization",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-73",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_co_weights_and_denominator",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_present_denominator_excludes_absent",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_pending_co_withholds_rate",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_absent_never_attains_even_with_zero_co_threshold",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-74",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_appeal_withholds_final_aggregate",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_export_fetch_and_ack_reject_appealed_snapshot",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-75",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_integrations.IntegrationTests.test_token_revocation_is_effective_and_idempotent",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_inactive_issuer_invalidates_token",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_revoked_issuer_membership_invalidates_token",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-76",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_integrations.IntegrationTests.test_accept_requires_explicit_identity_verification",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_accept_opens_core_appeal_and_hides_old_release",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_request_idempotency_and_one_request_per_cycle",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-77",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_integrations.IntegrationTests.test_export_csv_and_json_snapshot_manifest",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_idempotent_ack_cannot_revalidate_stale_release",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_released_again_same_mark_still_invalidates_old_export",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-78",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_integrations.IntegrationTests.test_candidate_notification_receipt_and_scope",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_integrations.IntegrationTests.test_staff_notification_receipts_are_per_user",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_recovery_workflows.RecoveryWorkflowTests.test_release_appeal_and_rerelease_create_candidate_notifications_without_marks",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-79",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_security_pagination.SecurityPaginationTests.test_seed_encrypted_and_replay_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_security_pagination.SecurityPaginationTests.test_failed_enable_attempts_persist_and_lock",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_cli.RecoveryTests.test_offline_mfa_recovery_revokes_sessions_and_audits",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-80",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_security_pagination.SecurityPaginationTests.test_pagination_and_reports_have_independent_scopes",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_security_pagination.SecurityPaginationTests.test_invalid_page_filters_and_cross_course",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_extensions_http.ExtensionHTTPTests.test_state_pagination_exact_lookup_and_ambiguous_filters",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-81",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_retrieval.RetrievalTests.test_hybrid_replay_is_offline",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_retrieval.RetrievalTests.test_semantic_and_hybrid_replay_offline",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_retrieval.LocalHTTPTests.test_digest_drift_after_embedding_is_rejected",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-82",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_extension_regressions.FrozenSchemaMigrationTests.test_real_v1_v2_and_v3_upgrade_preserve_released_rows_and_audit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_extension_regressions.FrozenSchemaMigrationTests.test_v2_upgrade_failure_rolls_back_new_tables_and_keeps_history",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_extension_regressions.FrozenSchemaMigrationTests.test_unknown_version_is_never_relabelled",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_integration.V14MigrationTests.test_cli_upgrade_four_to_five_preserves_release_audit_and_backup",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-83",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_policy_proposal_not_effective_until_independent_approval",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_policy_stale_proposal_cannot_approve_and_disable_needs_approval",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-84",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_explicit_optional_assignment_enforces_stage_and_separation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_assignment_not_reused_across_appeal_cycles",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-85",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_completed_assignment_cannot_be_reassigned",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_cannot_backdate_allocation_or_assign_completed_stages",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_assignment_due_dates_reassignment_and_overdue",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_reassignment_concurrent_version_writes_one_winner",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_assignment_due_time_expires_authority",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-86",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_self_recusal_blocks_review_and_reassignment",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_recusal_blocks_moderation_and_release",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_late_recusal_requires_issue_hold",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-87",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_issue_package_scope_withholds_all_releases_and_stales_export",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_response_issue_scope_does_not_hold_other_candidates",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_issue_cancels_inflight_worker_and_fences_result",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-88",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_issue_resolution_requires_unaffected_independent_moderator",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_explicit_investigation_unblinds_notes_and_excludes_future_marking",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-89",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_corrected_issue_retires_package_permanently",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 1
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-90",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_assignment_and_issue_free_text_remain_blind_in_state_and_reports",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_conflict_reasons_only_visible_to_self_or_authorized_governors",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-91",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_outcome_bad_mapping_and_weights_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_outcome_cannot_duplicate_an_assessment_using_two_exam_wrappers",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_sql_governed_and_survey_immutability_and_independence",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-92",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_survey_invalid_counts_and_stale_revision",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_survey_correction_pending_supersedes_previously_approved_revision",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_survey_role_and_course_scoping",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-93",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_outcome_weighted_direct_indirect_exact_math",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_outcome_population_denominator_counts_nonresponse_explicitly",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_outcome_appeal_and_pending_roster_withhold",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_outcome_empty_and_exempt_denominators_are_not_zero",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_outcome_absent_policy_and_pso_mapping",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-94",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_cumulative_rejects_reused_assessment_packages",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_cumulative_rejects_credit_mismatch_and_disguised_course_repeats",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_cumulative_incomplete_mapping_and_duplicate_semester_rejected",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-95",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_academic.AcademicTests.test_cumulative_repeat_policies_and_no_duplicate_earned_credits",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_cumulative_pending_repeat_cannot_silently_select_prior_grade",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_cumulative_optional_repeat_roster_does_not_invent_enrollment",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_academic.AcademicTests.test_cumulative_credit_weighting_missing_curriculum_and_revoked_scope",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-96",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_governance.GovernanceTests.test_demo_results_cannot_be_registered",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_label_import_batch_atomicity",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_student_partition_lock_and_duplicate_label",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_unapproved_label_prevents_fit",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-97",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_governance.GovernanceTests.test_isotonic_and_conformal_exact_numerics",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_sample_floor_and_config_input_validation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_independent_approval_even_after_role_change",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_asset_immutable_sql_guards",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-98",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_governance.GovernanceTests.test_accept_is_only_advisory",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_wide_interval_retains_full_review",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_calibration_student_reuse_fails_closed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_changed_binding_fails_closed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_critical_safety_flags_fail_closed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_diagram_fails_closed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_stale_calibration_after_appeal_fails_closed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_matching_calibration_answer_hash_fails_closed_without_label_import",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 8
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-99",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_governance.GovernanceTests.test_monitoring_denominators_and_valid_window",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_small_window_invalid_no_pause_then_grows",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_pending_monitoring_labels_are_counted_and_block_rate",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_monitoring_cherry_pick_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_breach_without_pause_suspends_only_asset",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_appealed_monitoring_label_cannot_disappear_from_denominator",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-100",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_governance.GovernanceTests.test_draft_suspended_missing_assets_fail_closed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_stale_calibration_after_appeal_fails_closed",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-101",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_delivery.DeliveryTests.test_contact_requires_verified_revision_and_plain_address",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_contact_disabled_blocks_and_corrected_mapping_can_requeue",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_contact_verifier_revocation_blocks_delivery",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-102",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_delivery.DeliveryTests.test_queue_idempotency_and_different_parameters_conflict",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_queue_role_and_contact_scope",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_appeal_before_send_blocks_without_transport_call",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-103",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_delivery.DeliveryTests.test_erp_success_acks_existing_export_and_persists_attempt",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.TransportTests.test_https_redirect_is_not_followed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.TransportTests.test_receipt_duplicate_keys_and_nonfinite_numbers_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_appeal_during_send_withholds_local_ack_requires_reconcile",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_recovery_workflows.RecoveryWorkflowTests.test_empty_delivery_worker_does_not_send_or_require_credentials",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-104",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_delivery.DeliveryTests.test_email_fixed_minimal_body_and_smtp_outcome",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.TransportTests.test_smtp_ssl_auth_and_fixed_content",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.TransportTests.test_starttls_failure_never_authenticates",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-105",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_delivery.DeliveryTests.test_failure_retry_preserves_remote_idempotency_key",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_lease_expiry_marks_ambiguous_and_requires_explicit_retry",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_ack_after_expired_lease_is_ambiguous",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_two_workers_cannot_send_same_live_claim",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-106",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_delivery.DeliveryTests.test_reports_all_formats_and_scope",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_delivery.DeliveryTests.test_state_has_notification_choices_and_masks_auditor_addresses",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-107",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_audit_regressions.SchemaAttestationTests.test_removed_review_immutability_trigger_is_not_a_valid_snapshot",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_audit_regressions.SchemaAttestationTests.test_same_name_noop_trigger_cannot_impersonate_schema_guard",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_audit_regressions.SchemaAttestationTests.test_missing_worker_unique_index_is_not_a_valid_snapshot",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_audit_regressions.SchemaAttestationTests.test_incomplete_guards_cannot_be_backed_up_as_verified_database",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-108",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_upload_anchors_and_hashes",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_upload_rights_must_be_explicit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_source_original_and_chunks_immutable",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_download_returns_exact_original",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_real_pdf_text_extraction",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_docx_extraction_real_paragraph_anchors",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-109",
+      "implementation_status": "not_implemented",
+      "referenced_tests": [],
+      "execution_summary": {},
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-110",
+      "implementation_status": "not_implemented",
+      "referenced_tests": [],
+      "execution_summary": {},
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-111",
+      "implementation_status": "partial_with_explicit_limits",
+      "referenced_tests": [
+        {
+          "test_id": "test_selective.SelectiveTests.test_operational_autoaccept_and_deterministic_audit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_quick_route_keeps_official_response_untouched",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_summative_never_autoaccepts",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_consequential_interval_boundary_forces_full",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_missing_or_stale_monitor_blocks_route",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_stale_routing_version_and_idempotency",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-112",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_dispersion_adds_only_two_registered_views",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_reserved_token_budget_stops_before_unaffordable_call",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_hard_contradiction_never_seeks_favorable_views",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_single_fence_repair_is_syntax_only_and_audited",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_authorized_retrieval_expansion_uses_same_immutable_sources",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_unknown_semantic_support_can_use_one_pinned_fallback",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_semantic_contradiction_is_not_overruled_by_fallback",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 7
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-113",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_original_retained_effective_projection_and_blind_window",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_second_review_closes_correction_window",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_legacy_unsealed_review_never_claimed_blind",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_author_scope_stale_and_inconsistent_marks_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_correction_and_seal_history_immutable",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-114",
+      "implementation_status": "not_implemented",
+      "referenced_tests": [],
+      "execution_summary": {},
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-115",
+      "implementation_status": "not_implemented",
+      "referenced_tests": [],
+      "execution_summary": {},
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-116",
+      "implementation_status": "partial_with_explicit_limits",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_valid_signature_uses_external_trust_key",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_stored_observation_replay_calls_no_model",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_path_traversal_rejected_without_extracting",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_extra_unsigned_member_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_archive_contains_no_private_key_or_staff_password_hash",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_full_archive_preserves_assurance_and_source_provenance_members",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-117",
+      "implementation_status": "partial_with_explicit_limits",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_valid_real_governance_window_idempotency_and_freshness",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_real_monitor_to_selective_feedback_and_stale_revocation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_missing_labels_suspends_without_fabricating_statistics",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_failed_monitor_rolls_back_partial_window_and_records_failure",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-118",
+      "implementation_status": "local_validation_required",
+      "referenced_tests": [],
+      "execution_summary": {},
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-119",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_governance.GovernanceTests.test_quick_check_assignment_confirmation_and_no_release",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_quick_check_suspension_blocks_old_assignment",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_state_omits_governance_from_blind_reviewer",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_quickcheck_and_label_prior_reason_blinded_on_appeal",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-120",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_workflow.WorkflowTests.test_explicit_investigation_unblinds_notes_and_excludes_future_marking",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_workflow.WorkflowTests.test_issue_reporter_cannot_mark_after_dismissal",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-121",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_governance.GovernanceTests.test_target_specific_critical_errors_are_not_silently_shared",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_ambiguous_scalar_critical_label_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_reference_correction_is_versioned_and_suspends_old_asset_availability",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_governance.GovernanceTests.test_reference_correction_requires_latest_id_and_same_partition",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-122",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_binding_tamper_and_duplicate_chunks_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_package_activation_needs_combined_gold",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_package_combined_gold_and_active_submit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_only_one_active_package_per_assessment_key",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_package_gold_new_version_blocks_existing_activation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_service_package_save_preserves_anchored_whitespace",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-123",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_curriculum_v14.RerankingTests.test_dense_mode_genuine_and_pinned",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.RerankingTests.test_mmr_diversity_and_deterministic_tie",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.RerankingTests.test_postprocessing_replay_without_network",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.RerankerHTTPTests.test_real_reranker_http_batches_pins_and_schema",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.RerankerHTTPTests.test_actual_adapter_rejects_pin_drift",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-124",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_exact_span_relinks_are_versioned_and_blinded",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_evidence_scope_offsets_stale_and_roles",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_historical_own_corrections_and_links_hidden_during_appeal",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_correction_and_evidence_report_formats",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-125",
+      "implementation_status": "partial_with_explicit_limits",
+      "referenced_tests": [
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_reports_and_details_cannot_cross_course",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_empty_operations_denominators_are_not_fabricated",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_auditor_detail_and_prediction_exports_redact_raw_answers",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_integration.V14HTTPTests.test_research_queue_worker_detail_and_populated_exports",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-126",
+      "implementation_status": "not_implemented",
+      "referenced_tests": [],
+      "execution_summary": {},
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-127",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_upload_anchors_and_hashes",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_upload_rights_must_be_explicit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_source_original_and_chunks_immutable",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_download_returns_exact_original",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_real_pdf_text_extraction",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_docx_extraction_real_paragraph_anchors",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-128",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_approval_requires_two_confirmations",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_cannot_activate_without_gate",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_approved_gate_and_activation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_gold_needs_every_chunk_label",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_new_gold_invalidates_active_gate",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_failed_model_dependency_retained_without_metrics",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_overlapping_active_versions_rejected",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 7
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-129",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_binding_tamper_and_duplicate_chunks_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_package_activation_needs_combined_gold",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_package_combined_gold_and_active_submit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_only_one_active_package_per_assessment_key",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_package_gold_new_version_blocks_existing_activation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_curriculum_v14.CurriculumTests.test_service_package_save_preserves_anchored_whitespace",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-130",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_method.OriginalDissertationGoldenTests.test_every_crisp_cell_of_both_original_matrices",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.OriginalDissertationGoldenTests.test_node_asset_completeness_versions_and_monotonicity",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.OriginalDissertationGoldenTests.test_original_two_tables_and_printed_degree_vectors",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_source_anchors_misconception_ids_and_effective_end",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_diagnostics.RobustPossibilityTests.test_decimal_analytic_arithmetic_is_independent_of_global_context",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-131",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_dispersion_adds_only_two_registered_views",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_reserved_token_budget_stops_before_unaffordable_call",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_hard_contradiction_never_seeks_favorable_views",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_single_fence_repair_is_syntax_only_and_audited",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_authorized_retrieval_expansion_uses_same_immutable_sources",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_unknown_semantic_support_can_use_one_pinned_fallback",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_method.AdaptiveControlTests.test_semantic_contradiction_is_not_overruled_by_fallback",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 7
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-132",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_diagnostics.FrozenMeasurementTests.test_complete_measured_composite_and_network_free_replay",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_diagnostics.FrozenMeasurementTests.test_absent_profile_never_fabricates_grounding_ood_or_composite",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_diagnostics.FrozenMeasurementTests.test_train_only_fit_duplicate_and_test_rejection",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_diagnostics.FrozenMeasurementTests.test_grounding_fit_split_leakage_and_independent_labels",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_diagnostics.FrozenMeasurementTests.test_scope_digest_and_measurement_replay_tamper_are_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_diagnostics.FrozenMeasurementTests.test_local_diagnostic_provider_contract_and_offline_replay",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-133",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_selective.SelectiveTests.test_policy_validation_and_threshold_weakening",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_draft_policy_cannot_accept",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_release_authority_can_stop_but_not_activate",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_course_and_role_authorization",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-134",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_selective.SelectiveTests.test_operational_autoaccept_and_deterministic_audit",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_quick_route_keeps_official_response_untouched",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_summative_never_autoaccepts",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_consequential_interval_boundary_forces_full",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_missing_or_stale_monitor_blocks_route",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_stale_routing_version_and_idempotency",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-135",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_selective.SelectiveTests.test_all_audit_sample_holds_until_check",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_criterion_override_exact_total_and_audit_error",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_critical_miss_cannot_be_confirmed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_recused_assignee_and_unassigned_inspection_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_selective.SelectiveTests.test_issue_hold_forces_full_and_blocks_check",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_integration.SelectiveHTTPExportTests.test_populated_policy_route_and_check_exports_over_wsgi",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-136",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_original_retained_effective_projection_and_blind_window",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_second_review_closes_correction_window",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_legacy_unsealed_review_never_claimed_blind",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_author_scope_stale_and_inconsistent_marks_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_correction_and_seal_history_immutable",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-137",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_exact_span_relinks_are_versioned_and_blinded",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_evidence_scope_offsets_stale_and_roles",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_historical_own_corrections_and_links_hidden_during_appeal",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_correction_and_evidence_report_formats",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-138",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_pending_and_disabled_schedule_never_runs",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_schedule_role_interval_duplicate_and_history",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_lost_authority_blocks_and_suspends",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-139",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_valid_real_governance_window_idempotency_and_freshness",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_real_monitor_to_selective_feedback_and_stale_revocation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_missing_labels_suspends_without_fabricating_statistics",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.MonitoringScheduleTests.test_failed_monitor_rolls_back_partial_window_and_records_failure",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-140",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_protocol_and_case_mutation_is_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_research_does_not_change_official_marks",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_score_only_server_projection_excludes_evidence_and_uncertainty",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 3
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-141",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_consent_requires_exact_hash_and_true",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_inviting_course_member_fails",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_active_study_blocks_membership",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_withdrawal_stops_tasks",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_participant_cannot_use_core_state_reports_or_replay_to_unblind",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-142",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_counterbalance_every_case_condition_position_and_unique_exposure",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_allocate_requires_all_consent",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_second_allocation_is_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_case_order_cannot_be_skipped",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-143",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_all_condition_machine_visibility_enforced_on_server",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_repeat_initial_judgment_is_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_nonfinite_and_out_of_bounds_judgment_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_blind_condition_cannot_log_nonexistent_evidence_exposure",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_other_participant_assignment_is_denied",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-144",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_questionnaire_individual_items_and_comprehension_recorded",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_metrics_account_for_missing_and_zero_denominators",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_auditor_never_receives_frozen_answer_content",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_all_six_populated_reports_export_in_all_four_formats",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-145",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_gui_export_requires_independent_permission",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_requester_or_recipient_cannot_self_approve",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_revoked_permission_blocks_full_export",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_approved_permission_does_not_authorize_a_different_purpose",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_legacy_sources_without_rights_fail_closed",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-146",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_valid_signature_uses_external_trust_key",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_stored_observation_replay_calls_no_model",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_path_traversal_rejected_without_extracting",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_extra_unsigned_member_rejected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_archive_contains_no_private_key_or_staff_password_hash",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.ReplayV14Tests.test_full_archive_preserves_assurance_and_source_provenance_members",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-147",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_dataset_scope_and_authorization",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_dataset_approval_and_pi_detection",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_dataset_hash_and_annotation_validation",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_dataset_detail_is_authorized_course_scoped_and_paginated",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-148",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_queue_idempotency_and_parameter_mismatch",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_configuration_rejects_malformed_method_types",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_configured_packages_must_be_authorized_and_approved",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_only_queued_run_can_cancel_and_mutation_roles",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_auditor_detail_and_prediction_exports_redact_raw_answers",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-149",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_worker_stores_bound_manifest_and_no_official_changes",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_runner_failure_redacts_exception_secrets",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_revoked_authority_during_execution_discards_results",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_expired_lease_recovery_fences_old_completion",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_expired_unrecovered_lease_cannot_publish_result",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_database_preserves_dataset_and_attempt_history",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-150",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_reports_and_details_cannot_cross_course",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_empty_operations_denominators_are_not_fabricated",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_research_ops.ResearchOperationsTests.test_auditor_detail_and_prediction_exports_redact_raw_answers",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_integration.V14HTTPTests.test_research_queue_worker_detail_and_populated_exports",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-151",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_integration.V14HTTPTests.test_all_new_report_routes_support_four_export_formats",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_integration.V14HTTPTests.test_curriculum_upload_approval_gold_gate_and_populated_exports",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_integration.V14HTTPTests.test_research_queue_worker_detail_and_populated_exports",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_integration.SelectiveHTTPExportTests.test_populated_policy_route_and_check_exports_over_wsgi",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_study.StudyV14Tests.test_all_six_populated_reports_export_in_all_four_formats",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_assurance.AssuranceTests.test_correction_and_evidence_report_formats",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 6
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-152",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_integration.V14MigrationTests.test_cli_upgrade_four_to_five_preserves_release_audit_and_backup",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_integration.V14MigrationTests.test_failed_four_to_five_upgrade_rolls_back_extensions_and_metadata",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 2
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-153",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_experiments.V14ExperimentTests.test_student_and_exam_leakage_detected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_experiments.V14ExperimentTests.test_near_duplicates_cannot_cross_splits",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_experiments.V14ExperimentTests.test_ordinal_encoder_actually_learns_train_only",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_experiments.V14ExperimentTests.test_frozen_fit_does_not_use_test_labels",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_experiments.V14ExperimentTests.test_provider_failure_retained_in_denominator",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_experiments.V14ExperimentTests.test_ablation_actually_changes_execution_manifest",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_experiments.V14ExperimentTests.test_aggregation_methods_are_executed_and_distinct",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 7
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-154",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_replay.FrozenRouteReplayV14Tests.test_historical_policy_replay_recalculates_probability_and_interval_without_current_clock",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.FrozenRouteReplayV14Tests.test_wrong_stored_numeric_advice_is_detected_even_after_hashes_are_recomputed",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.FrozenRouteReplayV14Tests.test_missing_historical_context_does_not_claim_route_reproduction",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.FrozenRouteReplayV14Tests.test_wrong_audit_sample_is_detected",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_replay.FrozenRouteReplayV14Tests.test_historical_expired_policy_cannot_claim_auto_accept",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 5
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    },
+    {
+      "id": "OP-155",
+      "implementation_status": "implemented_with_local_acceptance",
+      "referenced_tests": [
+        {
+          "test_id": "test_v14_benchmark.BenchmarkTests.test_demo_is_labeled_and_manifest_excludes_raw_answer",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_benchmark.BenchmarkTests.test_missing_live_model_recorded_as_failure_and_no_demo_fallback",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_benchmark.BenchmarkTests.test_live_digest_mismatch_cannot_run_judge",
+          "observed_outcome": "passed"
+        },
+        {
+          "test_id": "test_v14_benchmark.BenchmarkTests.test_invalid_configuration_and_percentile_definition",
+          "observed_outcome": "passed"
+        }
+      ],
+      "execution_summary": {
+        "passed": 4
+      },
+      "claim": "Named regression outcomes cover tested inputs only; they do not by themselves close institutional acceptance."
+    }
+  ]
+}

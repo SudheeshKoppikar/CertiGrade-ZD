@@ -1,0 +1,2 @@
+﻿outcome_id,outcome_kind,label,status,direct_percent,direct_weight,indirect_percent,indirect_weight,combined_percent,target_percent,target_met,source_details,survey_revision,reason,scope_warning,outside_roster_candidates
+PO1,PO,Knowledge,complete,100.0,80,75.0,20,95.0,60,True,"[{""attained"":1,""co"":""CO1"",""co_percent"":100.0,""denominator"":""enrolled"",""eligible"":1,""exam_plan_id"":2,""pending"":0,""weight"":3},{""attained"":1,""co"":""CO2"",""co_percent"":100.0,""denominator"":""enrolled"",""eligible"":1,""exam_plan_id"":2,""pending"":0,""weight"":1}]",1,,,

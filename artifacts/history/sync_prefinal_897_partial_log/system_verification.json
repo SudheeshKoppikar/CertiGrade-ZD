@@ -1,0 +1,327 @@
+{
+  "data_status": "synthetic software exercise only",
+  "elapsed_seconds": 1.812,
+  "checks": [
+    {
+      "check": "five queued jobs processed",
+      "statuses": [
+        "awaiting_review",
+        "failed",
+        "awaiting_review",
+        "awaiting_review",
+        "awaiting_review"
+      ]
+    },
+    {
+      "check": "two reviewers plus independent moderation and release",
+      "released_rows": 1
+    },
+    {
+      "check": "deterministic numerical replay",
+      "matches": true
+    },
+    {
+      "check": "appeal with fresh reviews, new moderator and rerelease",
+      "revised_mark": 8
+    },
+    {
+      "check": "report generation",
+      "exports": [
+        {
+          "report": "marks",
+          "format": "csv",
+          "bytes": 193
+        },
+        {
+          "report": "marks",
+          "format": "xlsx",
+          "bytes": 2407
+        },
+        {
+          "report": "marks",
+          "format": "pdf",
+          "bytes": 23263
+        },
+        {
+          "report": "marks",
+          "format": "json",
+          "bytes": 987
+        },
+        {
+          "report": "provisional",
+          "format": "csv",
+          "bytes": 570
+        },
+        {
+          "report": "provisional",
+          "format": "xlsx",
+          "bytes": 2691
+        },
+        {
+          "report": "provisional",
+          "format": "pdf",
+          "bytes": 24575
+        },
+        {
+          "report": "provisional",
+          "format": "json",
+          "bytes": 2368
+        },
+        {
+          "report": "feedback",
+          "format": "csv",
+          "bytes": 164
+        },
+        {
+          "report": "feedback",
+          "format": "xlsx",
+          "bytes": 2359
+        },
+        {
+          "report": "feedback",
+          "format": "pdf",
+          "bytes": 23206
+        },
+        {
+          "report": "feedback",
+          "format": "json",
+          "bytes": 864
+        },
+        {
+          "report": "moderation",
+          "format": "csv",
+          "bytes": 1346
+        },
+        {
+          "report": "moderation",
+          "format": "xlsx",
+          "bytes": 2883
+        },
+        {
+          "report": "moderation",
+          "format": "pdf",
+          "bytes": 24980
+        },
+        {
+          "report": "moderation",
+          "format": "json",
+          "bytes": 3246
+        },
+        {
+          "report": "appeals",
+          "format": "csv",
+          "bytes": 214
+        },
+        {
+          "report": "appeals",
+          "format": "xlsx",
+          "bytes": 2394
+        },
+        {
+          "report": "appeals",
+          "format": "pdf",
+          "bytes": 23246
+        },
+        {
+          "report": "appeals",
+          "format": "json",
+          "bytes": 968
+        },
+        {
+          "report": "evidence",
+          "format": "csv",
+          "bytes": 428
+        },
+        {
+          "report": "evidence",
+          "format": "xlsx",
+          "bytes": 2534
+        },
+        {
+          "report": "evidence",
+          "format": "pdf",
+          "bytes": 23455
+        },
+        {
+          "report": "evidence",
+          "format": "json",
+          "bytes": 1222
+        },
+        {
+          "report": "workload",
+          "format": "csv",
+          "bytes": 140
+        },
+        {
+          "report": "workload",
+          "format": "xlsx",
+          "bytes": 2365
+        },
+        {
+          "report": "workload",
+          "format": "pdf",
+          "bytes": 23510
+        },
+        {
+          "report": "workload",
+          "format": "json",
+          "bytes": 1140
+        },
+        {
+          "report": "audit",
+          "format": "csv",
+          "bytes": 12759
+        },
+        {
+          "report": "audit",
+          "format": "xlsx",
+          "bytes": 8692
+        },
+        {
+          "report": "audit",
+          "format": "pdf",
+          "bytes": 40962
+        },
+        {
+          "report": "audit",
+          "format": "json",
+          "bytes": 23232
+        },
+        {
+          "report": "package",
+          "format": "csv",
+          "bytes": 1780
+        },
+        {
+          "report": "package",
+          "format": "xlsx",
+          "bytes": 3121
+        },
+        {
+          "report": "package",
+          "format": "pdf",
+          "bytes": 24270
+        },
+        {
+          "report": "package",
+          "format": "json",
+          "bytes": 2788
+        },
+        {
+          "report": "research",
+          "format": "csv",
+          "bytes": 17953
+        },
+        {
+          "report": "research",
+          "format": "xlsx",
+          "bytes": 5526
+        },
+        {
+          "report": "research",
+          "format": "pdf",
+          "bytes": 36427
+        },
+        {
+          "report": "research",
+          "format": "json",
+          "bytes": 20633
+        },
+        {
+          "report": "errors",
+          "format": "csv",
+          "bytes": 260
+        },
+        {
+          "report": "errors",
+          "format": "xlsx",
+          "bytes": 2430
+        },
+        {
+          "report": "errors",
+          "format": "pdf",
+          "bytes": 23296
+        },
+        {
+          "report": "errors",
+          "format": "json",
+          "bytes": 1010
+        },
+        {
+          "report": "summary",
+          "format": "csv",
+          "bytes": 267
+        },
+        {
+          "report": "summary",
+          "format": "xlsx",
+          "bytes": 2444
+        },
+        {
+          "report": "summary",
+          "format": "pdf",
+          "bytes": 23338
+        },
+        {
+          "report": "summary",
+          "format": "json",
+          "bytes": 1190
+        },
+        {
+          "report": "criterion",
+          "format": "csv",
+          "bytes": 1294
+        },
+        {
+          "report": "criterion",
+          "format": "xlsx",
+          "bytes": 3022
+        },
+        {
+          "report": "criterion",
+          "format": "pdf",
+          "bytes": 26847
+        },
+        {
+          "report": "criterion",
+          "format": "json",
+          "bytes": 5411
+        },
+        {
+          "report": "release_history",
+          "format": "csv",
+          "bytes": 267
+        },
+        {
+          "report": "release_history",
+          "format": "xlsx",
+          "bytes": 2476
+        },
+        {
+          "report": "release_history",
+          "format": "pdf",
+          "bytes": 23412
+        },
+        {
+          "report": "release_history",
+          "format": "json",
+          "bytes": 1375
+        }
+      ]
+    },
+    {
+      "check": "audit verification",
+      "result": {
+        "valid": true,
+        "verified_events": 89,
+        "head_hash": "730ec50ca37d7dc35a54f183f9de250c5ab83c5858aee392f88a2b538a39c5e0",
+        "first_invalid_seq": null,
+        "limitation": "Local hash-chain verification cannot detect replacement of the entire database or truncation without an independently retained checkpoint."
+      }
+    },
+    {
+      "check": "consistent backup reopened with same released marks",
+      "passed": true
+    }
+  ]
+}

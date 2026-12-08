@@ -1,0 +1,7 @@
+{
+  "status": "not_run",
+  "passed": false,
+  "reason": "Chromium is not installed. Playwright Chromium download attempt timed out and returned HTTP 502; browser execution could not proceed.",
+  "javascript_syntax": "validated separately; not browser acceptance",
+  "next_step": "Run tools/browser_smoke.mjs on a disposable training database on the lab machine with installed Playwright Chromium."
+}

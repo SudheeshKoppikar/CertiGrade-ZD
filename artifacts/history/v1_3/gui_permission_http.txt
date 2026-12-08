@@ -1,0 +1,12 @@
+test_academic_reports_four_formats_with_approved_plan (test_extensions_http.ExtensionHTTPTests.test_academic_reports_four_formats_with_approved_plan) ... ok
+test_authenticator_code_forwarded_and_upload_limit_is_route_specific (test_extensions_http.ExtensionHTTPTests.test_authenticator_code_forwarded_and_upload_limit_is_route_specific) ... ok
+test_extension_asset_and_blob_image_policy (test_extensions_http.ExtensionHTTPTests.test_extension_asset_and_blob_image_policy) ... ok
+test_original_upload_draft_verify_diagram_and_page_download (test_extensions_http.ExtensionHTTPTests.test_original_upload_draft_verify_diagram_and_page_download) ... ok
+test_public_candidate_lifecycle_and_erp_transport (test_extensions_http.ExtensionHTTPTests.test_public_candidate_lifecycle_and_erp_transport) ... ok
+test_public_endpoints_refuse_url_tokens_cross_origin_and_duplicate_json (test_extensions_http.ExtensionHTTPTests.test_public_endpoints_refuse_url_tokens_cross_origin_and_duplicate_json) ... ok
+test_state_pagination_exact_lookup_and_ambiguous_filters (test_extensions_http.ExtensionHTTPTests.test_state_pagination_exact_lookup_and_ambiguous_filters) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 5.198s
+
+OK
