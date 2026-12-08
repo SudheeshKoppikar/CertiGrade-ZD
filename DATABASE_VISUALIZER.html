@@ -1,0 +1,2240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CertiGrade-ZD: Visual Database Architecture (Schema 5)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0f172a;
+    --card-bg: #1e293b;
+    --border: #334155;
+    --accent: #38bdf8;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --pk: #fbbf24;
+    --fk: #a78bfa;
+    --badge: #0284c7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); padding: 2rem; line-height: 1.5; }
+  header { margin-bottom: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; }
+  h1 { font-size: 1.8rem; font-weight: 700; color: #fff; display: flex; align-items: center; gap: 0.75rem; }
+  .badge { background: #0369a1; color: #e0f2fe; font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 9999px; font-weight: 600; }
+  .subtitle { color: var(--muted); margin-top: 0.5rem; }
+  .stats-bar { display: flex; gap: 1.5rem; margin-top: 1rem; flex-wrap: wrap; }
+  .stat-item { background: var(--card-bg); padding: 0.75rem 1.25rem; border-radius: 8px; border: 1px solid var(--border); }
+  .stat-label { font-size: 0.75rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.05em; }
+  .stat-val { font-size: 1.25rem; font-weight: 700; color: var(--accent); }
+  
+  .filter-bar { margin: 1.5rem 0; display: flex; gap: 1rem; align-items: center; }
+  input[type="text"] { background: var(--card-bg); border: 1px solid var(--border); color: #fff; padding: 0.6rem 1rem; border-radius: 6px; width: 320px; font-size: 0.9rem; }
+  
+  .subsystem { margin-bottom: 2.5rem; }
+  .subsystem-title { font-size: 1.2rem; font-weight: 600; color: var(--accent); margin-bottom: 1rem; border-left: 4px solid var(--accent); padding-left: 0.75rem; }
+  
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.25rem; }
+  .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; transition: transform 0.15s, border-color 0.15s; }
+  .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .card-header { padding: 0.75rem 1rem; background: #243248; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); }
+  .table-name { font-family: 'JetBrains Mono', monospace; font-size: 0.95rem; font-weight: 600; color: #fff; }
+  .row-count { font-size: 0.75rem; background: rgba(255,255,255,0.1); padding: 0.15rem 0.5rem; border-radius: 4px; color: var(--muted); }
+  
+  .card-body { max-height: 280px; overflow-y: auto; padding: 0.5rem 0; font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; }
+  .col-row { display: flex; justify-content: space-between; padding: 0.3rem 1rem; align-items: center; }
+  .col-row:hover { background: rgba(255,255,255,0.03); }
+  .col-name { display: flex; align-items: center; gap: 0.4rem; color: #e2e8f0; }
+  .col-type { color: var(--muted); font-size: 0.75rem; }
+  .tag { font-size: 0.65rem; padding: 0.1rem 0.35rem; border-radius: 3px; font-weight: 700; text-transform: uppercase; }
+  .tag-pk { background: #78350f; color: #fde68a; border: 1px solid #d97706; }
+  .tag-fk { background: #4c1d95; color: #ddd6fe; border: 1px solid #8b5cf6; }
+  
+  .fks-box { padding: 0.6rem 1rem; background: rgba(167, 139, 250, 0.08); border-top: 1px solid var(--border); font-size: 0.75rem; color: #c4b5fd; }
+  .fk-item { margin-bottom: 0.2rem; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>CertiGrade-ZD · Visual Database Architecture <span class="badge">Schema v5</span></h1>
+    <p class="subtitle">Complete relational database map of <code>data/training.sqlite3</code> with primary keys, column types, and foreign key relationships.</p>
+    <div class="stats-bar">
+      <div class="stat-item"><div class="stat-label">Total Tables</div><div class="stat-val">96</div></div>
+      <div class="stat-item"><div class="stat-label">Database Engine</div><div class="stat-val">SQLite 3.45.3+</div></div>
+      <div class="stat-item"><div class="stat-label">Integrity</div><div class="stat-val" style="color: #4ade80;">OK (0 FK Errors)</div></div>
+      <div class="stat-item"><div class="stat-label">Audit Log</div><div class="stat-val">SHA-256 Chained</div></div>
+    </div>
+  </header>
+
+  <div class="filter-bar">
+    <input type="text" id="search" placeholder="Filter tables by name..." oninput="filterTables()">
+  </div>
+<div class="subsystem"><div class="subsystem-title">Core & Workflow</div><div class="grid">
+            <div class="card" data-name="appeals">
+              <div class="card-header">
+                <span class="table-name">appeals</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> opened_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> resolved_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>opened_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="audit">
+              <div class="card-header">
+                <span class="table-name">audit</span>
+                <span class="row-count">211 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> seq</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> timestamp</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> action</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> entity</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> payload</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> prev_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> event_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="course_members">
+              <div class="card-header">
+                <span class="table-name">course_members</span>
+                <span class="row-count">14 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span><span class="tag tag-fk" title="FK -> users.id">FK</span> user_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>user_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="courses">
+              <div class="card-header">
+                <span class="table-name">courses</span>
+                <span class="row-count">3 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> title</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div></div>
+            <div class="card" data-name="decisions">
+              <div class="card-header">
+                <span class="table-name">decisions</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> mark</span>
+                  <span class="col-type">REAL</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> feedback</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> kind</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="jobs">
+              <div class="card-header">
+                <span class="table-name">jobs</span>
+                <span class="row-count">5 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> attempt</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> lease_token</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> lease_until</span>
+                  <span class="col-type">REAL</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> started_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> finished_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> error</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="package_review_events">
+              <div class="card-header">
+                <span class="table-name">package_review_events</span>
+                <span class="row-count">2 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> packages.id">FK</span> package_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> outcome</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>package_id</code> → <strong>packages</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="packages">
+              <div class="card-header">
+                <span class="table-name">packages</span>
+                <span class="row-count">2 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> title</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> version_label</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> data</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> approved_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> approved_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>approved_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="policies">
+              <div class="card-header">
+                <span class="table-name">policies</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> paused</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> updated_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> updated_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>updated_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="response_replacements">
+              <div class="card-header">
+                <span class="table-name">response_replacements</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span><span class="tag tag-fk" title="FK -> responses.id">FK</span> original_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> replacement_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>replacement_id</code> → <strong>responses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>original_id</code> → <strong>responses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="responses">
+              <div class="card-header">
+                <span class="table-name">responses</span>
+                <span class="row-count">7 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> packages.id">FK</span> package_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> candidate_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> answer</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> answer_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> source_type</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> transcription_confirmed</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> submitted_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> idempotency_key</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> request_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> final_mark</span>
+                  <span class="col-type">REAL</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> feedback</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> updated_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> released_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>submitted_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>package_id</code> → <strong>packages</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="results">
+              <div class="card-header">
+                <span class="table-name">results</span>
+                <span class="row-count">5 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> jobs.id">FK</span> job_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> result_json</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> error</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>job_id</code> → <strong>jobs</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="reviews">
+              <div class="card-header">
+                <span class="table-name">reviews</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> reviewer_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> mark</span>
+                  <span class="col-type">REAL</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> criterion_marks</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> feedback</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>reviewer_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="sessions">
+              <div class="card-header">
+                <span class="table-name">sessions</span>
+                <span class="row-count">14 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> token_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> user_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> csrf</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> expires_at</span>
+                  <span class="col-type">REAL</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>user_id</code> → <strong>users</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="users">
+              <div class="card-header">
+                <span class="table-name">users</span>
+                <span class="row-count">11 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> username</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> password_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> role</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> active</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div></div></div></div><div class="subsystem"><div class="subsystem-title">Curriculum</div><div class="grid">
+            <div class="card" data-name="curriculum_chunks">
+              <div class="card-header">
+                <span class="table-name">curriculum_chunks</span>
+                <span class="row-count">1 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> curriculum_sources.id">FK</span> source_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> chunk_key</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> ordinal</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> anchor</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> start_offset</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> end_offset</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> text</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> text_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> tags_json</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>source_id</code> → <strong>curriculum_sources</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="curriculum_gold_runs">
+              <div class="card-header">
+                <span class="table-name">curriculum_gold_runs</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> curriculum_gold_sets.id">FK</span> gold_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> curriculum_sources.id">FK</span> source_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> result_json</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> result_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> passed</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>source_id</code> → <strong>curriculum_sources</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>gold_id</code> → <strong>curriculum_gold_sets</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="curriculum_gold_sets">
+              <div class="card-header">
+                <span class="table-name">curriculum_gold_sets</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> curriculum_sources.id">FK</span> source_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> version_label</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> config_json</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> config_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> source_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>source_id</code> → <strong>curriculum_sources</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="curriculum_package_activations">
+              <div class="card-header">
+                <span class="table-name">curriculum_package_activations</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> assessment_key</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> packages.id">FK</span> package_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> curriculum_package_gold_runs.id">FK</span> gold_run_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>gold_run_id</code> → <strong>curriculum_package_gold_runs</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>package_id</code> → <strong>packages</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="curriculum_source_approvals">
+              <div class="card-header">
+                <span class="table-name">curriculum_source_approvals</span>
+                <span class="row-count">1 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span><span class="tag tag-fk" title="FK -> curriculum_sources.id">FK</span> source_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> approved_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> approved_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>approved_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>source_id</code> → <strong>curriculum_sources</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="curriculum_sources">
+              <div class="card-header">
+                <span class="table-name">curriculum_sources</span>
+                <span class="row-count">1 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> source_key</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> title</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> version_label</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> filename</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> format</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> original</span>
+                  <span class="col-type">BLOB</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> original_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> rights_basis</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> rights_reference</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> access_class</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> effective_from</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> effective_until</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> parser_json</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> content_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div></div></div><div class="subsystem"><div class="subsystem-title">Academic Attainment</div><div class="grid">
+            <div class="card" data-name="academic_plan_approvals">
+              <div class="card-header">
+                <span class="table-name">academic_plan_approvals</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span><span class="tag tag-fk" title="FK -> academic_plans.id">FK</span> plan_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> approved_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> approved_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>approved_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>plan_id</code> → <strong>academic_plans</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="academic_plans">
+              <div class="card-header">
+                <span class="table-name">academic_plans</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> kind</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> title</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> version_label</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> config</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="academic_questions">
+              <div class="card-header">
+                <span class="table-name">academic_questions</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> academic_plans.id">FK</span> plan_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> candidate_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> question_id</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>plan_id</code> → <strong>academic_plans</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="academic_roster">
+              <div class="card-header">
+                <span class="table-name">academic_roster</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> academic_plans.id">FK</span> plan_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> candidate_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>plan_id</code> → <strong>academic_plans</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="academic_surveys">
+              <div class="card-header">
+                <span class="table-name">academic_surveys</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> academic_governed_plans.id">FK</span> plan_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> outcome_id</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> population_count</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> respondent_count</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> attained_count</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> evidence_reference</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>plan_id</code> → <strong>academic_governed_plans</strong>(<code>id</code>)</div></div></div></div></div><div class="subsystem"><div class="subsystem-title">Assurance & Safety</div><div class="grid">
+            <div class="card" data-name="assurance_evidence_links">
+              <div class="card-header">
+                <span class="table-name">assurance_evidence_links</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> criterion_id</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> version</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> assurance_evidence_links.id">FK</span> prior_link_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> body</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>prior_link_id</code> → <strong>assurance_evidence_links</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="assurance_monitor_schedules">
+              <div class="card-header">
+                <span class="table-name">assurance_monitor_schedules</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> governance_assets.id">FK</span> asset_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> interval_minutes</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>asset_id</code> → <strong>governance_assets</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="assurance_review_corrections">
+              <div class="card-header">
+                <span class="table-name">assurance_review_corrections</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> reviews.id">FK</span> review_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> version</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> assurance_review_corrections.id">FK</span> prior_correction_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> mark</span>
+                  <span class="col-type">REAL</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> criterion_marks</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> feedback</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> payload_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>prior_correction_id</code> → <strong>assurance_review_corrections</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>review_id</code> → <strong>reviews</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="assurance_review_seals">
+              <div class="card-header">
+                <span class="table-name">assurance_review_seals</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span><span class="tag tag-fk" title="FK -> reviews.id">FK</span> review_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> initial_action</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>review_id</code> → <strong>reviews</strong>(<code>id</code>)</div></div></div></div></div><div class="subsystem"><div class="subsystem-title">Governance</div><div class="grid">
+            <div class="card" data-name="governance_assets">
+              <div class="card-header">
+                <span class="table-name">governance_assets</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> packages.id">FK</span> package_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> title</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> version_label</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> target</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> body</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> body_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>package_id</code> → <strong>packages</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="governance_labels">
+              <div class="card-header">
+                <span class="table-name">governance_labels</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> packages.id">FK</span> package_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> results.id">FK</span> result_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> partition</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> snapshot</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> snapshot_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> author_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> governance_labels.id">FK</span> replaces_label_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>replaces_label_id</code> → <strong>governance_labels</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>author_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>result_id</code> → <strong>results</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>package_id</code> → <strong>packages</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="governance_quick_assignments">
+              <div class="card-header">
+                <span class="table-name">governance_quick_assignments</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> governance_assets.id">FK</span> asset_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> results.id">FK</span> result_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> assigned_to</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> assigned_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> assessment</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>assigned_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>assigned_to</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>result_id</code> → <strong>results</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>asset_id</code> → <strong>governance_assets</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="governance_windows">
+              <div class="card-header">
+                <span class="table-name">governance_windows</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> governance_assets.id">FK</span> asset_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> body</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> body_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>asset_id</code> → <strong>governance_assets</strong>(<code>id</code>)</div></div></div></div></div><div class="subsystem"><div class="subsystem-title">Ingestion & OCR</div><div class="grid">
+            <div class="card" data-name="ingestion_documents">
+              <div class="card-header">
+                <span class="table-name">ingestion_documents</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> packages.id">FK</span> package_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> candidate_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> filename</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> mime_type</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> kind</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> original</span>
+                  <span class="col-type">BLOB</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> page_count</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> uploaded_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> idempotency_key</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> request_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> updated_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>uploaded_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>package_id</code> → <strong>packages</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="ingestion_drafts">
+              <div class="card-header">
+                <span class="table-name">ingestion_drafts</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> ingestion_documents.id">FK</span> document_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> text</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> source</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>document_id</code> → <strong>ingestion_documents</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="ingestion_ocr_runs">
+              <div class="card-header">
+                <span class="table-name">ingestion_ocr_runs</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> ingestion_documents.id">FK</span> document_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> document_revision</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> engine</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> language</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> mean_confidence</span>
+                  <span class="col-type">REAL</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> word_count</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> text_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> pages_json</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> error</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> actor_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>actor_id</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>document_id</code> → <strong>ingestion_documents</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="ingestion_pages">
+              <div class="card-header">
+                <span class="table-name">ingestion_pages</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span><span class="tag tag-fk" title="FK -> ingestion_documents.id">FK</span> document_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> page_number</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> png</span>
+                  <span class="col-type">BLOB</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> width</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> height</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>document_id</code> → <strong>ingestion_documents</strong>(<code>id</code>)</div></div></div></div></div><div class="subsystem"><div class="subsystem-title">Integrations</div><div class="grid">
+            <div class="card" data-name="candidate_requests">
+              <div class="card-header">
+                <span class="table-name">candidate_requests</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> candidate_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> responses.id">FK</span> response_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> cycle</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> source_released_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> candidate_tokens.id">FK</span> token_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> idempotency_key</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> request_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> decision_reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> decided_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> decided_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> appeals.id">FK</span> appeal_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>appeal_id</code> → <strong>appeals</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>decided_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>token_id</code> → <strong>candidate_tokens</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>response_id</code> → <strong>responses</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="candidate_tokens">
+              <div class="card-header">
+                <span class="table-name">candidate_tokens</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> candidate_code</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> token_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> issued_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> expires_at</span>
+                  <span class="col-type">REAL</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revoked_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> revoked_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> revoke_reason</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>revoked_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>issued_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div>
+            <div class="card" data-name="release_export_batches">
+              <div class="card-header">
+                <span class="table-name">release_export_batches</span>
+                <span class="row-count">0 rows</span>
+              </div>
+              <div class="card-body">
+            
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-pk">PK</span> id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> courses.id">FK</span> course_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> packages.id">FK</span> package_id</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> format</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> destination</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> content</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> content_sha256</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> manifest</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> row_count</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"><span class="tag tag-fk" title="FK -> users.id">FK</span> created_by</span>
+                  <span class="col-type">INTEGER</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> created_at</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> idempotency_key</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> request_hash</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                
+                <div class="col-row">
+                  <span class="col-name"> status</span>
+                  <span class="col-type">TEXT</span>
+                </div>
+                </div><div class="fks-box"><div class="fk-item">↳ <code>created_by</code> → <strong>users</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>package_id</code> → <strong>packages</strong>(<code>id</code>)</div><div class="fk-item">↳ <code>course_id</code> → <strong>courses</strong>(<code>id</code>)</div></div></div></div></div>
+  <script>
+    function filterTables() {
+      const q = document.getElementById('search').value.toLowerCase();
+      document.querySelectorAll('.card').forEach(card => {
+        const name = card.getAttribute('data-name');
+        card.style.display = name.includes(q) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
