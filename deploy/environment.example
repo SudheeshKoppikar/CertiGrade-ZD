@@ -1,0 +1,26 @@
+CERTIGRADE_DB=/var/lib/certigrade/certigrade.sqlite3
+CERTIGRADE_SECURE_COOKIE=1
+CERTIGRADE_ALLOWED_HOSTS=certigrade.vcet.example
+# Caddy runs as a different service. Configure this variable in Caddy's own
+# service environment as documented in OPERATIONS.md, or use a literal domain
+# in its Caddyfile. The application service cannot set Caddy's environment.
+CERTIGRADE_DOMAIN=certigrade.vcet.example
+CERTIGRADE_PROVIDER=demo
+# Configure an approved local Ollama model only after the demonstration exercises.
+# See docs/OPERATIONS.md for model environment variable names and validation gates.
+
+# Uncomment after installing and validating the selected local model:
+# CERTIGRADE_PROVIDER=ollama
+# CERTIGRADE_OLLAMA_MODEL=approved-model-name
+# CERTIGRADE_OLLAMA_URL=http://127.0.0.1:11434
+# CERTIGRADE_OLLAMA_TIMEOUT=30
+# CERTIGRADE_OLLAMA_EXPECTED_DIGEST=approved-full-digest
+
+# Optional TOTP master key: generate as described in OPERATIONS.md.
+# Keep a separate restricted recovery copy. Do not commit real keys.
+# CERTIGRADE_MFA_KEY=your-generated-fernet-key
+# OCR requires tesseract, pdfinfo and pdftoppm on the service PATH.
+
+# Optional signed evidence exports: private Ed25519 PEM file readable only by the service.
+# Retain the trusted public key independently; never place a private key in a source ZIP.
+# CERTIGRADE_EXPORT_SIGNING_KEY=/etc/certigrade/export-signing-private.pem

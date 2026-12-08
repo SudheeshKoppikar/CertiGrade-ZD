@@ -1,0 +1,18 @@
+[Unit]
+Description=CertiGrade-ZD optional outbound delivery worker
+After=network.target
+[Service]
+User=certigrade
+Group=certigrade
+WorkingDirectory=/opt/certigrade
+EnvironmentFile=/etc/certigrade.env
+ExecStart=/opt/certigrade/.venv/bin/python -m certigrade delivery-worker
+Restart=on-failure
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/certigrade
+[Install]
+WantedBy=multi-user.target
