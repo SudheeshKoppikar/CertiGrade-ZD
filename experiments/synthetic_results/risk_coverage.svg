@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="470" viewBox="0 0 660 470" role="img" aria-label="Held-out risk / coverage — SYNTHETIC ONLY">
+<rect width="100%" height="100%" fill="white"/>
+<text x="330" y="25" text-anchor="middle" font-size="17" font-family="sans-serif">Held-out risk / coverage — SYNTHETIC ONLY</text>
+<path d="M 65.0 65 V 405 M 65 405.0 H 595" stroke="#ddd" fill="none"/>
+<text x="65.0" y="425" text-anchor="middle" font-size="12">0.0</text>
+<text x="53" y="409.0" text-anchor="end" font-size="12">0.0</text>
+<path d="M 171.0 65 V 405 M 65 337.0 H 595" stroke="#ddd" fill="none"/>
+<text x="171.0" y="425" text-anchor="middle" font-size="12">0.2</text>
+<text x="53" y="341.0" text-anchor="end" font-size="12">0.2</text>
+<path d="M 277.0 65 V 405 M 65 269.0 H 595" stroke="#ddd" fill="none"/>
+<text x="277.0" y="425" text-anchor="middle" font-size="12">0.4</text>
+<text x="53" y="273.0" text-anchor="end" font-size="12">0.4</text>
+<path d="M 383.0 65 V 405 M 65 201.0 H 595" stroke="#ddd" fill="none"/>
+<text x="383.0" y="425" text-anchor="middle" font-size="12">0.6</text>
+<text x="53" y="205.0" text-anchor="end" font-size="12">0.6</text>
+<path d="M 489.0 65 V 405 M 65 133.0 H 595" stroke="#ddd" fill="none"/>
+<text x="489.0" y="425" text-anchor="middle" font-size="12">0.8</text>
+<text x="53" y="137.0" text-anchor="end" font-size="12">0.8</text>
+<path d="M 595.0 65 V 405 M 65 65.0 H 595" stroke="#ddd" fill="none"/>
+<text x="595.0" y="425" text-anchor="middle" font-size="12">1.0</text>
+<text x="53" y="69.0" text-anchor="end" font-size="12">1.0</text>
+<circle cx="371.41" cy="377.43" r="5" fill="#123d6b"><title>0.578125, 0.081081</title></circle>
+<circle cx="387.97" cy="378.85" r="5" fill="#123d6b"><title>0.609375, 0.076923</title></circle>
+<circle cx="454.22" cy="332.66" r="5" fill="#123d6b"><title>0.734375, 0.212766</title></circle>
+<circle cx="595.00" cy="288.12" r="5" fill="#123d6b"><title>1.000000, 0.343750</title></circle>
+<polyline points="371.41,377.43 387.97,378.85 454.22,332.66 595.00,288.12" fill="none" stroke="#123d6b" stroke-width="2"/>
+<text x="330" y="455" text-anchor="middle" font-size="14">Hypothetical accepted fraction</text>
+<text transform="translate(18 235) rotate(-90)" text-anchor="middle" font-size="14">Observed unacceptable-event rate</text>
+</svg>

@@ -1,0 +1,7 @@
+# OPTIONAL compatibility bounds; this environment has not installed/validated
+# these dependencies or a pretrained asset. Freeze the resolved wheel versions
+# and hashes in your institution's reviewed offline package repository.
+-r requirements-research.txt
+torch>=2.6,<3
+transformers>=4.57,<5
+safetensors>=0.6,<1

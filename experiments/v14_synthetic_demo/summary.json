@@ -1,0 +1,40 @@
+{
+  "origin": "SYNTHETIC_DEMONSTRATION",
+  "dataset_origin": "SYNTHETIC",
+  "rows": 40,
+  "predictions": 320,
+  "failed": 0,
+  "abstained": 0,
+  "execution_origins": [
+    "MEASURED_ALGORITHM_RUN",
+    "SYNTHETIC_JUDGE_FIXTURE"
+  ],
+  "dataset_sha256": "9ec6026f71cbf9d3d189457cd241ac1c864f7daad60414007033611d5f180ef1",
+  "configuration_sha256": "ee9560969b9e87fc84847c8fb1dfd949486ed26b13b372c92e7cb2eebea19c40",
+  "source_provenance": {
+    "files_sha256": {
+      "__init__.py": "4ac62dc97a17b03b568df37fa9d5a13cf663a3adadeae5c03710fb7f1dd85117",
+      "ablation_catalog.py": "9fdf0fc9fdf933883d6478e81c1902cecca336e829d008495c338ddd19ff8d2e",
+      "calibration_v14.py": "e5ca273ef13431af8179c9bc34c26e438c3f891ff6e0f9a08939e2b2905e8686",
+      "datasets.py": "eeaede6cb525b091a19cf519e279bbb13912fb73225e379409d30596b863ceaa",
+      "metrics_v14.py": "55cfbc17648a52f2429e0b28811f4c2b865cf7b6db1fb90296262665f33f9fae",
+      "no_context_v14.py": "3588a485f399b7e650865ffab0002477bc89d909e8b71f148a604a936d3d941c",
+      "predictors.py": "6bb81c382ab005d07dff3e771c0fd5627f1ac126a78a15e3291dfdb36d53d41c",
+      "pretrained_v14.py": "2af7ae061a23d39071e311827638fe8818b9112ff437d5c448e5db781e621ade",
+      "run.py": "0d5f79de916040c995448f758e69b0788f5e030a671bd3e32692eb83fec882c0",
+      "workflow.py": "9f61bcbc647dedcbb35d79f6999be0a376e0792bacd9bb32adef456c280c726c"
+    },
+    "aggregate_sha256": "19f49f9de79aea5803ae435df332c1ce24712f2a8e15eaf86fba8652a3155410",
+    "installed_dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "torch": null,
+      "transformers": null,
+      "safetensors": null
+    }
+  },
+  "trained_B1_initial_loss": 0.6110579778015329,
+  "trained_B1_final_loss": 0.46974421590420407,
+  "external_acceptance": false,
+  "pretrained_transformer_execution": "NOT_RUN_OPTIONAL_DEPENDENCIES_AND_ASSET_UNAVAILABLE"
+}

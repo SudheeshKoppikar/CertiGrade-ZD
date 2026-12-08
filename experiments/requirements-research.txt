@@ -1,0 +1,5 @@
+# Tested numerical environment for the v1.4 research runner (Python 3.12).
+numpy==2.3.5
+scipy==1.17.0
+# Optional mixed-effects analysis additionally needs pandas and statsmodels.
+# It is not imported by ordinary prediction/calibration/evaluation workflows.

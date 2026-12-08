@@ -1,0 +1,1 @@
+OFFLINE RESEARCH ONLY. Check the dataset origin. Synthetic examples provide no evidence of real accuracy. No routing policy or live marks are changed. The manifest identifies the frozen run. Do not tune using these test results.

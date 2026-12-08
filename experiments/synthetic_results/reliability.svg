@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="470" viewBox="0 0 660 470" role="img" aria-label="Held-out reliability — SYNTHETIC ONLY">
+<rect width="100%" height="100%" fill="white"/>
+<text x="330" y="25" text-anchor="middle" font-size="17" font-family="sans-serif">Held-out reliability — SYNTHETIC ONLY</text>
+<path d="M 65.0 65 V 405 M 65 405.0 H 595" stroke="#ddd" fill="none"/>
+<text x="65.0" y="425" text-anchor="middle" font-size="12">0.0</text>
+<text x="53" y="409.0" text-anchor="end" font-size="12">0.0</text>
+<path d="M 171.0 65 V 405 M 65 337.0 H 595" stroke="#ddd" fill="none"/>
+<text x="171.0" y="425" text-anchor="middle" font-size="12">0.2</text>
+<text x="53" y="341.0" text-anchor="end" font-size="12">0.2</text>
+<path d="M 277.0 65 V 405 M 65 269.0 H 595" stroke="#ddd" fill="none"/>
+<text x="277.0" y="425" text-anchor="middle" font-size="12">0.4</text>
+<text x="53" y="273.0" text-anchor="end" font-size="12">0.4</text>
+<path d="M 383.0 65 V 405 M 65 201.0 H 595" stroke="#ddd" fill="none"/>
+<text x="383.0" y="425" text-anchor="middle" font-size="12">0.6</text>
+<text x="53" y="205.0" text-anchor="end" font-size="12">0.6</text>
+<path d="M 489.0 65 V 405 M 65 133.0 H 595" stroke="#ddd" fill="none"/>
+<text x="489.0" y="425" text-anchor="middle" font-size="12">0.8</text>
+<text x="53" y="137.0" text-anchor="end" font-size="12">0.8</text>
+<path d="M 595.0 65 V 405 M 65 65.0 H 595" stroke="#ddd" fill="none"/>
+<text x="595.0" y="425" text-anchor="middle" font-size="12">1.0</text>
+<text x="53" y="69.0" text-anchor="end" font-size="12">1.0</text>
+<path d="M 65 405 L 595 65" stroke="#888" stroke-dasharray="5 5"/>
+<circle cx="140.71" cy="305.00" r="5" fill="#123d6b"><title>0.142857, 0.294118</title></circle>
+<circle cx="241.67" cy="362.50" r="5" fill="#123d6b"><title>0.333333, 0.125000</title></circle>
+<circle cx="418.33" cy="65.00" r="5" fill="#123d6b"><title>0.666667, 1.000000</title></circle>
+<circle cx="595.00" cy="92.57" r="5" fill="#123d6b"><title>1.000000, 0.918919</title></circle>
+<text x="330" y="455" text-anchor="middle" font-size="14">Mean calibrated probability</text>
+<text transform="translate(18 235) rotate(-90)" text-anchor="middle" font-size="14">Observed acceptable-event rate</text>
+</svg>

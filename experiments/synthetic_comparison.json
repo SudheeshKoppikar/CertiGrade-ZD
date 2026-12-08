@@ -1,0 +1,21 @@
+{
+  "analysis": "compare",
+  "ci95": [
+    -0.10625000000000005,
+    0.050000000000000024
+  ],
+  "contrast": "MAE(A)-MAE(B), per 10 marks; negative favors A",
+  "data_origin": "synthetic_demonstration",
+  "dataset_a_sha256": "d437e5f0569a82804258f7ee59d904592b8e9a5a5164351ed74680d2b6a7546c",
+  "dataset_b_sha256": "d437e5f0569a82804258f7ee59d904592b8e9a5a5164351ed74680d2b6a7546c",
+  "excluded_missing_rows": 0,
+  "mean_difference": -0.03125000000000001,
+  "method": "paired student-cluster percentile bootstrap, response-weighted MAE",
+  "paired_rows": 64,
+  "repetitions": 2000,
+  "seed": 42,
+  "student_clusters": 32,
+  "target_a": "analytic_mark",
+  "target_b": "fuzzy_mark",
+  "tool_version": "certigrade-offline-2"
+}

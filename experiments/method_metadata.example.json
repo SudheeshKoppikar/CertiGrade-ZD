@@ -1,0 +1,19 @@
+{
+  "method_id": "REPLACE_WITH_FROZEN_METHOD_ID",
+  "data_origin": "REPLACE_WITH_APPROVED_DATA_COLLECTION_ID",
+  "study_protocol_version": "REPLACE",
+  "code_version": "REPLACE_WITH_COMMIT_OR_ARCHIVE_SHA256",
+  "package_versions": ["REPLACE"],
+  "evidence_sha256": "REPLACE_WITH_ACTUAL_HASH",
+  "model_provider": "REPLACE_OR_DETERMINISTIC_BASELINE",
+  "model_version_and_date": "REPLACE",
+  "prompt_sha256": "REPLACE_OR_NOT_APPLICABLE",
+  "schema_version": "REPLACE",
+  "fuzzy_rule_version": "REPLACE_OR_NOT_APPLICABLE",
+  "normalization_version": "REPLACE",
+  "seed": 42,
+  "enabled_features": [],
+  "primary_contrast": "REPLACE_WITH_PREDECLARED_COMPARISON",
+  "transfer_holdout_ids": [],
+  "notes": "This is a template, not an actual experiment record."
+}
