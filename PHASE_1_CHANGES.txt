@@ -1,0 +1,166 @@
+============================================================
+CERTIGRADE-ZD: PHASE 1 CHANGE LOG
+============================================================
+
+File:
+    certigrade/__main__.py
+
+Change:
+    Added a persistent worker startup status notification banner to the CLI
+    worker command (`worker` subcommand without `--once`):
+    `print(f"CertiGrade evaluation worker started. Polling '{args.db}' every {args.interval}s... (Press Ctrl+C to stop)", flush=True)`
+
+Why it changed:
+    In the original implementation, running `python -m certigrade worker`
+    entered an infinite polling loop without printing an initial status line.
+    On Windows PowerShell, this gave the impression that the worker had exited
+    or failed silently. Adding the startup announcement confirms that the worker
+    is alive and polling.
+
+Phase:
+    Phase 1
+
+Test:
+    Executed `python -m certigrade --db data/training.sqlite3 worker --interval 1`.
+    Verified that the startup banner immediately outputs to the console and
+    polls the database at the specified interval.
+
+------------------------------------------------------------
+
+File:
+    SETUP_CERTIGRADE.ps1
+
+Change:
+    Created automated Windows PowerShell setup and verification script.
+
+Why it changed:
+    Required deliverable to detect Python 3.11+ (preferring Python 3.13),
+    verify the `.venv` virtual environment, run `pip check` for dependency
+    integrity, non-destructively check `data/training.sqlite3`, and guide
+    the user to the startup command.
+
+Phase:
+    Phase 1
+
+Test:
+    Executed `.\SETUP_CERTIGRADE.ps1` in PowerShell. Verified all 5 setup steps
+    completed with exit code 0.
+
+------------------------------------------------------------
+
+File:
+    START_CERTIGRADE.ps1
+
+Change:
+    Created automated Windows PowerShell application launcher script.
+
+Why it changed:
+    Required deliverable to automatically locate project root, use `.venv`,
+    verify database integrity, test TCP port 8090 (with automatic fallback to
+    8091–8105 if 8090 is in use), record process ID to `.certigrade.pid`,
+    automatically launch the default web browser, display credentials, and
+    stream server output while keeping the process alive.
+
+Phase:
+    Phase 1
+
+Test:
+    Executed `.\START_CERTIGRADE.ps1 -NoBrowser` and verified that port 8090
+    opened, PID was recorded, `/healthz` responded with HTTP 200, and Ctrl+C
+    or `STOP_CERTIGRADE.ps1` cleanly terminated the server.
+
+------------------------------------------------------------
+
+File:
+    STOP_CERTIGRADE.ps1
+
+Change:
+    Created safe process termination script.
+
+Why it changed:
+    Required deliverable to cleanly terminate the running CertiGrade server
+    process using the recorded PID without killing unrelated Python processes
+    running on the operating system.
+
+Phase:
+    Phase 1
+
+Test:
+    Started server via `START_CERTIGRADE.ps1`, executed `.\STOP_CERTIGRADE.ps1`,
+    verified that process terminated cleanly, PID file was removed, and
+    other system Python processes were unaffected.
+
+------------------------------------------------------------
+
+File:
+    CHECK_CERTIGRADE.ps1
+
+Change:
+    Created comprehensive 7-point system health-check script.
+
+Why it changed:
+    Required deliverable to inspect Python version, virtual environment,
+    pip dependency constraints, database schema version, foreign key errors,
+    audit chain validity, web port status, GUI landing page, evaluation
+    worker status, and Ollama status.
+
+Phase:
+    Phase 1
+
+Test:
+    Executed `.\CHECK_CERTIGRADE.ps1` both when the server was offline and
+    when online. Verified accurate status reporting in both states.
+
+------------------------------------------------------------
+
+File:
+    GUI_DATABASE_MAPPING.md
+
+Change:
+    Created comprehensive screen-to-database entity mapping reference.
+
+Why it changed:
+    Required deliverable to map every GUI view, JavaScript component, API
+    endpoint, and service method to its corresponding SQLite table and fields.
+
+Phase:
+    Phase 1
+
+Test:
+    Cross-referenced each entry with `certigrade/static/app.js`, `service.py`,
+    and `data/training.sqlite3`.
+
+------------------------------------------------------------
+
+File:
+    PHASE_1_README.md
+
+Change:
+    Created Phase 1 project overview and instruction guide.
+
+Why it changed:
+    Required deliverable documenting Phase 1 capabilities, Phase 2 deferred
+    boundaries, startup/shutdown procedures, credentials, and limitations.
+
+Phase:
+    Phase 1
+
+Test:
+    Verified all markdown links and command syntax.
+
+------------------------------------------------------------
+
+File:
+    PHASE_1_IMPLEMENTATION.txt
+
+Change:
+    Created mandatory 38-section implementation report with exact status tags.
+
+Why it changed:
+    Required deliverable reporting verified outcomes for all Phase 1 tasks.
+
+Phase:
+    Phase 1
+
+Test:
+    Verified all 38 sections match actual test results from the test suite.

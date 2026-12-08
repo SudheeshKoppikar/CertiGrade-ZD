@@ -1,0 +1,6 @@
+# Core GUI, database, engine, tests, CSV/XLSX/JSON exports use Python standard library.
+# PDF reports and the network-facing WSGI server use these pinned dependencies.
+reportlab==4.4.9
+waitress==3.0.2
+Pillow==12.3.0
+cryptography==46.0.0
