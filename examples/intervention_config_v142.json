@@ -1,0 +1,79 @@
+{
+  "methods": [
+    "B7"
+  ],
+  "provider": "synthetic",
+  "seed": 42,
+  "near_threshold": 0.9,
+  "packages": {
+    "Q1": {
+      "title": "SYNTHETIC paired-intervention teaching package",
+      "question": "Explain transaction atomicity and isolation.",
+      "max_mark": 10,
+      "exam_date": "2026-09-01",
+      "criteria": [
+        {
+          "id": "c1",
+          "label": "Atomicity and isolation concepts",
+          "concepts": [
+            "atomicity",
+            "isolation"
+          ],
+          "dimension": "accuracy",
+          "max_mark": 10
+        }
+      ],
+      "evidence": [
+        {
+          "id": "atomicity_source",
+          "title": "Artificial training source A",
+          "text": "Atomicity means all or nothing: a transaction completes wholly or rolls back.",
+          "effective_date": "2026-01-01"
+        },
+        {
+          "id": "isolation_source",
+          "title": "Artificial training source B",
+          "text": "Isolation prevents interference between concurrent transactions.",
+          "effective_date": "2026-01-01"
+        }
+      ],
+      "retrieval": {
+        "mode": "bm25",
+        "top_k": 5
+      },
+      "fuzzy": {
+        "teacher_approved": true
+      }
+    }
+  },
+  "policy": {
+    "pass_percent": 40,
+    "grade_thresholds": [
+      40,
+      50,
+      60,
+      70,
+      80,
+      90
+    ],
+    "tolerance": 1
+  },
+  "intervention_audit": {
+    "interventions": [
+      "none",
+      "restricted_top_k",
+      "no_authorized_evidence",
+      "future_dated_sources",
+      "fixture_view_disagreement",
+      "fixture_verifier_unknown"
+    ],
+    "minimum_lexical_coverage": 0.8,
+    "dispersion_threshold": 0.15,
+    "max_extra_views": 2,
+    "max_total_calls": 32,
+    "max_output_tokens": 32768,
+    "max_cases": 100,
+    "max_run_model_calls": 6400,
+    "max_run_output_tokens": 6553600
+  }
+}

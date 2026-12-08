@@ -1,0 +1,6 @@
+[
+  {"id":"complete","answer":"Isolation separates processes. Virtual memory maps addresses."},
+  {"id":"partial","answer":"Isolation separates processes."},
+  {"id":"brief","answer":"Separate process address spaces and virtual-to-physical address mapping."},
+  {"id":"misconception","answer":"Every process can write another process memory and virtual memory removes all address translation."}
+]

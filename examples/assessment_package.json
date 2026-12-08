@@ -1,0 +1,48 @@
+{
+  "title": "Stack concepts and applications - synthetic exercise",
+  "question": "Explain a stack, its main operations, and one practical application.",
+  "max_mark": 10,
+  "exam_date": "2026-09-18",
+  "co": "DEMO-CO1",
+  "bloom": "Understand",
+  "version_label": "synthetic-v1",
+  "criteria": [
+    {
+      "id": "C1",
+      "label": "Definition and LIFO principle",
+      "max_mark": 3,
+      "concepts": [
+        "stack",
+        "last in first out"
+      ],
+      "dimension": "concept"
+    },
+    {
+      "id": "C2",
+      "label": "Push and pop operations",
+      "max_mark": 4,
+      "concepts": [
+        "push",
+        "pop"
+      ],
+      "dimension": "mechanism"
+    },
+    {
+      "id": "C3",
+      "label": "Valid application",
+      "max_mark": 3,
+      "concepts": [
+        "undo"
+      ],
+      "dimension": "application"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "Teacher authored synthetic stack note",
+      "text": "A stack is a last in first out data structure. Push adds an item to the top. Pop removes the most recently added item. An undo operation can use a stack to reverse the most recent action.",
+      "effective_date": "2026-09-01"
+    }
+  ]
+}

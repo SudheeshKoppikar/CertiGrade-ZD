@@ -1,0 +1,186 @@
+{
+  "title": "Synthetic dissertation worked-example package: seven views and two original rule tables",
+  "question": "Explain the ACID properties of a database transaction and explain how write-ahead logging supports crash recovery.",
+  "max_mark": 10,
+  "exam_date": "2026-09-19",
+  "criteria": [
+    {
+      "id": "C1",
+      "label": "Atomicity",
+      "dimension": "A",
+      "max_mark": 1.5,
+      "concepts": [
+        "Atomicity"
+      ]
+    },
+    {
+      "id": "C2",
+      "label": "Consistency",
+      "dimension": "A",
+      "max_mark": 1,
+      "concepts": [
+        "Consistency"
+      ]
+    },
+    {
+      "id": "C3",
+      "label": "Isolation",
+      "dimension": "A",
+      "max_mark": 1.5,
+      "concepts": [
+        "Isolation"
+      ]
+    },
+    {
+      "id": "C4",
+      "label": "Durability",
+      "dimension": "A",
+      "max_mark": 1.5,
+      "concepts": [
+        "Durability"
+      ]
+    },
+    {
+      "id": "C5",
+      "label": "WAL",
+      "dimension": "M",
+      "max_mark": 2,
+      "concepts": [
+        "WAL"
+      ]
+    },
+    {
+      "id": "C6",
+      "label": "Recovery",
+      "dimension": "M",
+      "max_mark": 1.5,
+      "concepts": [
+        "Recovery"
+      ]
+    },
+    {
+      "id": "C7",
+      "label": "Relevance",
+      "dimension": "H",
+      "max_mark": 1,
+      "concepts": [
+        "Relevance"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "Synthetic evidence for arithmetic test only",
+      "effective_date": "2026-01-01",
+      "text": "Atomicity Consistency Isolation Durability WAL Recovery Relevance"
+    }
+  ],
+  "evaluation": {
+    "schema_version": 1,
+    "views": [
+      "criterion-first-v1",
+      "counterexample-first-v1",
+      "evidence-first-v1",
+      "rubric-first-v1",
+      "alternative-answer-v1",
+      "mechanism-check-v1",
+      "consistency-audit-v1"
+    ]
+  },
+  "fuzzy": {
+    "teacher_approved": true,
+    "hierarchy": [
+      [
+        "A",
+        "M"
+      ],
+      "H"
+    ],
+    "rule_schema_version": 2,
+    "node_rules": {
+      "root.L": {
+        "version": "original-AM-v1",
+        "table": [
+          [
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            3,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3,
+            4,
+            4
+          ]
+        ]
+      },
+      "root": {
+        "version": "original-KH-v1",
+        "table": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3,
+            4,
+            4
+          ]
+        ]
+      }
+    },
+    "cnfn_method": "exact_bootstrap",
+    "n_boot": 1000
+  }
+}

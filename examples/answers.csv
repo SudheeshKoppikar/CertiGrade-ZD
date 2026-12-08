@@ -1,0 +1,3 @@
+candidate_code,answer,source_type,transcription_confirmed,idempotency_key
+SYNTHETIC-101,A stack uses last in first out. Push adds an item and pop removes the top. Undo is an application.,typed,false,example-101
+SYNTHETIC-102,"Push adds an item, while pop removes one.",typed,false,example-102

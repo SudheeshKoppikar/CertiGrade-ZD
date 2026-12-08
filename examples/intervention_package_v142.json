@@ -1,0 +1,39 @@
+{
+  "title": "SYNTHETIC paired-intervention teaching package",
+  "question": "Explain transaction atomicity and isolation.",
+  "max_mark": 10,
+  "exam_date": "2026-09-01",
+  "criteria": [
+    {
+      "id": "c1",
+      "label": "Atomicity and isolation concepts",
+      "concepts": [
+        "atomicity",
+        "isolation"
+      ],
+      "dimension": "accuracy",
+      "max_mark": 10
+    }
+  ],
+  "evidence": [
+    {
+      "id": "atomicity_source",
+      "title": "Artificial training source A",
+      "text": "Atomicity means all or nothing: a transaction completes wholly or rolls back.",
+      "effective_date": "2026-01-01"
+    },
+    {
+      "id": "isolation_source",
+      "title": "Artificial training source B",
+      "text": "Isolation prevents interference between concurrent transactions.",
+      "effective_date": "2026-01-01"
+    }
+  ],
+  "retrieval": {
+    "mode": "bm25",
+    "top_k": 5
+  },
+  "fuzzy": {
+    "teacher_approved": true
+  }
+}
